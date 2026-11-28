@@ -7,10 +7,10 @@
       "to": "2026-12-01"
     },
     "Family Fare": {
-      "from": "2026-11-22",
-      "note": "Michigan Thanksgiving ad, starts Sun Nov 22. Source lists no sizes or regular prices; floral left out. Prices vary by store.",
+      "from": "2026-11-29",
+      "note": "Michigan ad Sun Nov 29–Sat Dec 5 (starts tomorrow; the Nov 22–28 ad ends today). Prices need a Yes Rewards card. Source lists no sizes or regular prices; floral and non-food left out.",
       "src": "weeklyadhunters.com/family-fare-weekly-ad-sales/",
-      "to": "2026-11-28"
+      "to": "2026-12-05"
     },
     "Harding's": {
       "from": "2026-11-27",
@@ -31,7 +31,7 @@
       "to": "2026-12-01"
     },
     "Walmart": {
-      "from": "2026-11-27",
+      "from": "2026-11-28",
       "note": "Walmart doesn't publish a weekly ad. These are rollbacks its store pages showed on the date checked; prices change without notice.",
       "src": "walmart.com store pages",
       "to": ""
@@ -1729,105 +1729,105 @@
       "n": "Green Seedless Grapes, From California, Bag (2.25 lbs/Bag Est.)",
       "p": "$3.98",
       "s": "Walmart",
-      "x": "Rollback, was $4.43 · Plainwell (Hastings $4.43) · checked Nov 27"
+      "x": "Rollback, was $4.43 · Plainwell (Hastings $4.43) · checked Nov 28"
     },
     {
       "c": "produce",
       "n": "Red Seedless Grapes, From California, Bag (2.25 lbs/Bag Est.)",
       "p": "$3.76",
       "s": "Walmart",
-      "x": "Rollback · Plainwell · checked Nov 27"
+      "x": "Rollback · Plainwell · checked Nov 28"
     },
     {
       "c": "produce",
       "n": "Fresh Pineapple, Each",
       "p": "$1.98",
       "s": "Walmart",
-      "x": "Rollback, was $2.17 · Plainwell & Hastings · checked Nov 27"
+      "x": "Rollback, was $2.17 · Plainwell & Hastings · checked Nov 28"
     },
     {
       "c": "produce",
       "n": "Fresh Mini Seedless Watermelon, Each",
       "p": "$3.88",
       "s": "Walmart",
-      "x": "Rollback, was $4.48 · Plainwell · checked Nov 27"
+      "x": "Rollback, was $4.48 · Plainwell · checked Nov 28"
     },
     {
       "c": "produce",
       "n": "Marketside Fresh Shredded Iceberg Lettuce, 8 oz Bag",
       "p": "$1.97",
       "s": "Walmart",
-      "x": "Rollback, was $2.32 · Plainwell · checked Nov 27"
+      "x": "Rollback, was $2.32 · Plainwell · checked Nov 28"
     },
     {
       "c": "produce",
       "n": "Fresh Premium Grape Tomato, 10 oz Package",
       "p": "$1.97",
       "s": "Walmart",
-      "x": "Rollback, was $2.97 · Plainwell · checked Nov 27"
+      "x": "Rollback, was $2.97 · Plainwell · checked Nov 28"
     },
     {
       "c": "produce",
       "n": "Fresh Jalapenos, Each",
       "p": "$0.44",
       "s": "Walmart",
-      "x": "Rollback, was $0.49 · Plainwell · checked Nov 27"
+      "x": "Rollback, was $0.49 · Plainwell · checked Nov 28"
     },
     {
       "c": "bakery",
       "n": "Nature's Own Honey Wheat Sandwich Bread, 20 oz Loaf",
       "p": "$3.37",
       "s": "Walmart",
-      "x": "Rollback, was $3.76 · Plainwell · checked Nov 27"
+      "x": "Rollback, was $3.76 · Plainwell · checked Nov 28"
     },
     {
       "c": "produce",
       "n": "Marketside Classic Iceberg Salad, 12 oz Bag",
       "p": "$1.97",
       "s": "Walmart",
-      "x": "Rollback, was $2.32 · Plainwell · checked Nov 27"
+      "x": "Rollback, was $2.32 · Plainwell · checked Nov 28"
     },
     {
       "c": "frozen",
       "n": "Tru Fru Frozen Strawberries in Milk & White Chocolate, 8 oz",
       "p": "$6.47",
       "s": "Walmart",
-      "x": "Rollback, was $7.27 · Plainwell · checked Nov 27"
+      "x": "Rollback, was $7.27 · Plainwell · checked Nov 28"
     },
     {
       "c": "bakery",
       "n": "Nature's Own Perfectly Crafted Brioche Style Hamburger Buns, 8 Count",
       "p": "$3.44",
       "s": "Walmart",
-      "x": "Rollback, was $3.97 · Plainwell · checked Nov 27"
+      "x": "Rollback, was $3.97 · Plainwell · checked Nov 28"
     },
     {
       "c": "produce",
       "n": "Marketside Fruit Duo, 10 oz, Pre-Cut",
       "p": "$4.15",
       "s": "Walmart",
-      "x": "Rollback, was $6.18 · Plainwell · checked Nov 27"
+      "x": "Rollback, was $6.18 · Plainwell · checked Nov 28"
     },
     {
       "c": "produce",
       "n": "Fresh Mandarin Oranges, 3 lb Bag",
       "p": "$4.33",
       "s": "Walmart",
-      "x": "Rollback, was $4.97 · Hastings & Plainwell · checked Nov 27"
+      "x": "Rollback, was $4.97 · Hastings & Plainwell · checked Nov 28"
     },
     {
       "c": "produce",
       "n": "Fresh Whole Russet Potatoes, 5 lb Bag",
       "p": "$2.47",
       "s": "Walmart",
-      "x": "Rollback, was $3.24 · Hastings · checked Nov 27"
+      "x": "Rollback, was $3.24 · Hastings · checked Nov 28"
     },
     {
       "c": "produce",
       "n": "Baby Peeled Carrots, 1 lb Bag",
       "p": "$0.93",
       "s": "Walmart",
-      "x": "Rollback, was $1.32 · Hastings · checked Nov 27"
+      "x": "Rollback, was $1.32 · Hastings · checked Nov 28"
     },
     {
       "c": "dairy",
@@ -1841,56 +1841,56 @@
       "n": "Great Value All-Purpose Enriched Bleached Wheat Flour, 5 lb Bag",
       "p": "From $1.97",
       "s": "Walmart",
-      "x": "Rollback · Hastings & Plainwell · checked Nov 27"
+      "x": "Rollback · Hastings & Plainwell · checked Nov 28"
     },
     {
       "c": "pantry",
       "n": "Duke's Real Mayonnaise, 30 fl oz Jar",
       "p": "From $4.47",
       "s": "Walmart",
-      "x": "Rollback · Hastings · checked Nov 27"
+      "x": "Rollback · Hastings · checked Nov 28"
     },
     {
       "c": "pantry",
       "n": "Miracle Whip Mayo-like Dressing, 30 fl oz Jar",
       "p": "From $4.93",
       "s": "Walmart",
-      "x": "Rollback · Hastings · checked Nov 27"
+      "x": "Rollback · Hastings · checked Nov 28"
     },
     {
       "c": "snacks",
       "n": "Doritos Nacho Cheese Tortilla Chips, 9.25 oz Bag",
       "p": "$3.97",
       "s": "Walmart",
-      "x": "Rollback, was $4.48 · Hastings & Plainwell · checked Nov 27"
+      "x": "Rollback, was $4.48 · Hastings & Plainwell · checked Nov 28"
     },
     {
       "c": "snacks",
       "n": "Doritos Nacho Cheese Tortilla Chips, Party Size, 14.5 oz Bag",
       "p": "$4.94",
       "s": "Walmart",
-      "x": "Rollback, was $5.94 · Hastings & Plainwell · checked Nov 27"
+      "x": "Rollback, was $5.94 · Hastings & Plainwell · checked Nov 28"
     },
     {
       "c": "drinks",
       "n": "Dr Pepper Soda, 12 fl oz, 12 Pack Cans",
       "p": "$5.97",
       "s": "Walmart",
-      "x": "Rollback, was $8.42 · Plainwell ($6.00 Hastings) · checked Nov 27"
+      "x": "Rollback, was $8.42 · Plainwell ($6.00 Hastings) · checked Nov 28"
     },
     {
       "c": "snacks",
       "n": "Fruit Roll-Ups, Fruit by the Foot, Gushers Fruit Flavored Snacks (16 Pouches)",
       "p": "$4.97",
       "s": "Walmart",
-      "x": "Rollback, was $5.78 · Hastings & Plainwell · checked Nov 27"
+      "x": "Rollback, was $5.78 · Hastings & Plainwell · checked Nov 28"
     },
     {
       "c": "dairy",
       "n": "Pillsbury Cinnamon Rolls, Original Icing, 16 Rolls, Value 2-Pack, 24.8 oz",
       "p": "$4.46",
       "s": "Walmart",
-      "x": "Rollback, was $4.96 · Hastings · checked Nov 22"
+      "x": "Rollback, was $4.96 · Hastings · checked Nov 28"
     },
     {
       "c": "pantry",
@@ -1911,14 +1911,14 @@
       "n": "JIFFY Corn Muffin Mix, 8.5 oz Box",
       "p": "$0.50",
       "s": "Walmart",
-      "x": "Rollback, was $0.77 · Plainwell · checked Nov 26"
+      "x": "Rollback, was $0.77 · Plainwell · checked Nov 28"
     },
     {
       "c": "produce",
       "n": "Fresh Whole Celery, Each",
       "p": "$0.97",
       "s": "Walmart",
-      "x": "Rollback · Hastings · checked Nov 27"
+      "x": "Rollback · Hastings · checked Nov 28"
     },
     {
       "c": "deli",
@@ -1960,21 +1960,21 @@
       "n": "Pampers Swaddlers Fragrance Free Baby Diapers Size 4, 66 Count",
       "p": "$9.97",
       "s": "Walmart",
-      "x": "Rollback (shown as From $9.97) · Plainwell · checked Nov 27"
+      "x": "Rollback (shown as From $9.97) · Plainwell · checked Nov 28"
     },
     {
       "c": "drinks",
       "n": "Dr Pepper Soda Pop, 7.5 fl oz, 10 Pack Cans",
       "p": "$4.97",
       "s": "Walmart",
-      "x": "Rollback, was $6.52 · Hastings · checked Nov 24"
+      "x": "Rollback, was $6.52 · Hastings · checked Nov 28"
     },
     {
       "c": "snacks",
       "n": "Great Value Honey Graham Crackers, 14.4 oz, 3 Count",
       "p": "from $1.94",
       "s": "Walmart",
-      "x": "Rollback · Hastings · checked Nov 27"
+      "x": "Rollback · Hastings · checked Nov 28"
     },
     {
       "c": "meat",
@@ -1988,7 +1988,7 @@
       "n": "Dr. Brown's Natural Flow Anti-Colic Options+ Narrow Baby Bottle, 4oz, Slow Flow, 3 Pack",
       "p": "$16.97",
       "s": "Walmart",
-      "x": "Rollback (shown as From $16.97) · Plainwell · checked Nov 24"
+      "x": "Rollback (shown as From $16.97) · Plainwell · checked Nov 28"
     },
     {
       "c": "produce",
@@ -2023,7 +2023,7 @@
       "n": "Fresh Cucumber, Each",
       "p": "$0.73",
       "s": "Walmart",
-      "x": "was $0.76 · Hastings · checked Nov 27"
+      "x": "was $0.76 · Hastings · checked Nov 28"
     },
     {
       "c": "produce",
@@ -2038,1002 +2038,6 @@
       "p": "$0.83",
       "s": "Walmart",
       "x": "was $0.86 · Hastings · checked Nov 27"
-    },
-    {
-      "c": "produce",
-      "n": "Clementine Mandarins",
-      "p": "$1.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Grade A Frozen Young Turkey",
-      "p": "$0.49/lb",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Fresh Young Turkey With Giblets, Non-Basted",
-      "p": "$1.49/lb",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Idaho Russet Potatoes",
-      "p": "$0.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Fresh All-Natural Angus Standing Rib Roast, Bone-In",
-      "p": "$13.99/lb",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Yellow Onions, Foxy Celery or Bluewater Cranberries",
-      "p": "$0.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "dairy",
-      "n": "Kraft Shredded or Chunk Cheese",
-      "p": "$1.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "dairy",
-      "n": "Philadelphia Cream Cheese",
-      "p": "$1.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "dairy",
-      "n": "Butter Quarters or Spreadable",
-      "p": "2 for $4",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Stove Top Stuffing Mix, Heinz HomeStyle Gravy or Ocean Spray Cranberry Sauce",
-      "p": "2 for $4",
-      "s": "Family Fare"
-    },
-    {
-      "c": "frozen",
-      "n": "Marie Callender's Pie, Dolly Parton's Pie or Cheesecake",
-      "p": "$5.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "frozen",
-      "n": "Breyers Ice Cream, Klondike Bars or Sandwiches, or Magnum Bars",
-      "p": "$2.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "drinks",
-      "n": "Coca-Cola, Pepsi or 7-Up Products",
-      "p": "Buy 2, Get 2 Free",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Frozen Self-Basting Turkey",
-      "p": "$1.29/lb",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Bob Evans Pork Sausage Rolls, Breakfast Links or Patties",
-      "p": "$2.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Fresh Express or Taylor Farms Chopped Kits",
-      "p": "Buy 1, Get 1 50% Off",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Michigan Grown Honeycrisp Apples",
-      "p": "$1.99/lb",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Fresh All-Natural Boneless Whole Beef Tenderloin",
-      "p": "$13.99/lb",
-      "s": "Family Fare"
-    },
-    {
-      "c": "deli",
-      "n": "Bob Evans Side Dishes, Twin Pack Singles or Our Family Sliced Bacon",
-      "p": "$3.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Whole White Stuffing Mushrooms",
-      "p": "$3.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Sweet Potatoes",
-      "p": "$0.79/lb",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Frozen Whole Turkey Breast",
-      "p": "Buy 1, Get 1 50% Off",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Smoked Shank Portion Ham, Water Added, Bone-In",
-      "p": "$1.89/lb",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Taylor Farms Cut Vegetable Tray w/ Dip",
-      "p": "$11.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Baby Carrots",
-      "p": "$2.29",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "80% Lean Ground Beef",
-      "p": "$5.99/lb",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Fresh All-Natural Boneless New York Pork Chops",
-      "p": "$3.99/lb",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Pero Family Farms Broccoli Florets, French Green Beans or Trimmed Green Beans",
-      "p": "$6.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Organic Earthbound Farm Salad or Baby Blends",
-      "p": "$3.69",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Fresh All-Natural Boneless Chicken Breast Tenders",
-      "p": "$2.99/lb",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Black Pearl Shrimp or Crab Cocktail Trays or Bevans Shucked Oysters",
-      "p": "$9.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Hard Squash (Acorn, Buttercup, Butternut or Spaghetti)",
-      "p": "$1.29/lb",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Marzetti Vegetable Dips or Snack Packs",
-      "p": "$3.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "deli",
-      "n": "Specialty Cheese (President Brie, Artikaas Gouda, Sartori)",
-      "p": "50% off",
-      "s": "Family Fare"
-    },
-    {
-      "c": "bakery",
-      "n": "King's Hawaiian Rolls",
-      "p": "$3.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "bakery",
-      "n": "Pumpkin Pie",
-      "p": "$8.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "bakery",
-      "n": "Fresh Baked Dinner Rolls",
-      "p": "$3.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Del Monte Canned Green Beans, Corn or Peas",
-      "p": "4 for $5",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Campbell's Cream of Chicken or Mushroom Soup or Gravy",
-      "p": "4 for $5",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "French's Crispy Fried Onions",
-      "p": "$3.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Pepperidge Farm Stuffing",
-      "p": "2 for $6",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Bruce's Cut Yams",
-      "p": "$2.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Swanson Broth or Stock",
-      "p": "2 for $4",
-      "s": "Family Fare"
-    },
-    {
-      "c": "frozen",
-      "n": "Birds Eye Steamfresh Vegetables, Rice Blends or Chopped Spinach",
-      "p": "4 for $5",
-      "s": "Family Fare"
-    },
-    {
-      "c": "bakery",
-      "n": "Aunt Millie's Hawaiian Dinner Rolls",
-      "p": "2 for $6",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Hellmann's Mayonnaise",
-      "p": "$3.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "dairy",
-      "n": "Pillsbury Crescents, Cinnamon Rolls, Grands! Biscuits, Pie Crust, Pizza Crust, French Bread or Dinner Roll Swirls",
-      "p": "Buy 2, Get 1 Free",
-      "s": "Family Fare"
-    },
-    {
-      "c": "dairy",
-      "n": "Daisy Sour Cream",
-      "p": "2 for $5",
-      "s": "Family Fare"
-    },
-    {
-      "c": "frozen",
-      "n": "Rhodes Rolls",
-      "p": "$4.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Nestle Toll House Morsels",
-      "p": "2 for $7",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Granulated Sugar",
-      "p": "$3.29",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Powdered Sugar or Brown Sugar",
-      "p": "$1.89",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Libby's 100% Pure Pumpkin",
-      "p": "2 for $5",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Pillsbury All Purpose Flour",
-      "p": "2 for $6",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Carnation Evaporated Milk",
-      "p": "2 for $3",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Dole Canned Pineapple",
-      "p": "2 for $5",
-      "s": "Family Fare"
-    },
-    {
-      "c": "frozen",
-      "n": "Pillsbury Frozen Pie Crusts",
-      "p": "2 for $6",
-      "s": "Family Fare"
-    },
-    {
-      "c": "frozen",
-      "n": "Sara Lee Fruit Pies, Cheesecake or Cream Pies",
-      "p": "$5.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "dairy",
-      "n": "Reddi Wip Whipped Topping",
-      "p": "$2.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "dairy",
-      "n": "Blue Bonnet Spread",
-      "p": "$4.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Pam Cooking Spray",
-      "p": "2 for $6",
-      "s": "Family Fare"
-    },
-    {
-      "c": "frozen",
-      "n": "Cool Whip Whipped Topping",
-      "p": "2 for $4",
-      "s": "Family Fare"
-    },
-    {
-      "c": "drinks",
-      "n": "Simply Cranberry, Orange, Apple or Grapefruit Juice",
-      "p": "2 for $9",
-      "s": "Family Fare"
-    },
-    {
-      "c": "frozen",
-      "n": "Hudsonville Ice Cream, Extra Indulgent or Ice Cream Bars",
-      "p": "$3.29",
-      "s": "Family Fare"
-    },
-    {
-      "c": "drinks",
-      "n": "Maxwell House Coffee",
-      "p": "$12.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "frozen",
-      "n": "Ore-Ida Frozen Fries, Tater Tots or Hash Browns",
-      "p": "$3.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "deli",
-      "n": "Oscar Mayer Deli Fresh or Carving Board Lunch Meat",
-      "p": "$3.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Kraft Salad Dressing",
-      "p": "$2.29",
-      "s": "Family Fare"
-    },
-    {
-      "c": "snacks",
-      "n": "Nabisco Ritz or Snack Crackers",
-      "p": "$3.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "snacks",
-      "n": "Nabisco Family Size Cookies",
-      "p": "$3.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Kraft Miracle Whip or Mayo",
-      "p": "$4.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "frozen",
-      "n": "Nestle Drumstick Cones, Oreo Ball Top Cones, Lil' Drums or Mini Drums, or Toll House Cookie Sandwiches",
-      "p": "$6.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "drinks",
-      "n": "Gevalia Coffee",
-      "p": "$10.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Kellogg's Cereal",
-      "p": "$2.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "drinks",
-      "n": "Crystal Light Drink Mix or On The Go",
-      "p": "$2.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "frozen",
-      "n": "TGI Fridays Appetizers",
-      "p": "$3.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Eckrich Smoked, Polish or Turkey Rope Sausage or Links, Li'l Smokies or Smok-Y Links",
-      "p": "$1.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "snacks",
-      "n": "Snyder's Pretzel Pieces, Filled Pretzels or Twisted Pretzel Sticks",
-      "p": "$2.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "drinks",
-      "n": "St. Julian Sparkling Juice",
-      "p": "2 for $8",
-      "s": "Family Fare"
-    },
-    {
-      "c": "deli",
-      "n": "Claussen Pickles or Sauerkraut",
-      "p": "$4.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "dairy",
-      "n": "Kraft Singles",
-      "p": "$2.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "drinks",
-      "n": "Gevalia or Maxwell House K-Cups",
-      "p": "$7.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "dairy",
-      "n": "Kraft Cracker Cut or Cubes Cheese or Cracker Barrel Chunk Cheese",
-      "p": "$2.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "frozen",
-      "n": "Smart Ones Entrees",
-      "p": "$1.79",
-      "s": "Family Fare"
-    },
-    {
-      "c": "snacks",
-      "n": "Nabisco Chips Ahoy! Cookies",
-      "p": "$2.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "snacks",
-      "n": "BelVita Breakfast Biscuits",
-      "p": "$2.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "frozen",
-      "n": "Blue Bunny Ice Cream",
-      "p": "$2.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "frozen",
-      "n": "Hanover Frozen Vegetables or Drizzles",
-      "p": "$1.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "frozen",
-      "n": "Bagel Bites",
-      "p": "$2.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "drinks",
-      "n": "CapriSun Juice Drinks, Hydrate or Country Time Lemonade",
-      "p": "$2.79",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Gold Pineapple",
-      "p": "$1.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Little Leaf Salad Blends",
-      "p": "$3.29",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Mustard or Collard Greens",
-      "p": "$0.99/lb",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Sweet or Tart Michigan Apples",
-      "p": "$2.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Taylor Farms Cut Vegetables and Medleys",
-      "p": "$3.29",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Pero French Green Beans, Trimmed Green Beans or Organic Green Beans",
-      "p": "2 for $6",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Taylor Farms Brussels Sprouts",
-      "p": "$3.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Fresh Express Salad Blends",
-      "p": "$4.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Fresh Express Old Fashioned Cole Slaw Mix",
-      "p": "$1.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Organic Local Roots Herbs",
-      "p": "3 for $5",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Litehouse Salad or Slaw Dressing",
-      "p": "$4.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Regal Walnut Halves and Pieces or Chopped Walnuts",
-      "p": "$3.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Regal Pecan Halves or Chopped Pecans",
-      "p": "$6.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "produce",
-      "n": "Chick-Fil-A Salad Dressing by Marzetti",
-      "p": "$4.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Fresh All-Natural Angus Boneless Beef London Broil",
-      "p": "$7.99/lb",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Brats, Sausage or Polish Kielbasa",
-      "p": "$4.99/lb",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Fresh All-Natural Whole Chicken",
-      "p": "$1.49/lb",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Kentucky Legend Boneless Sliced Ham Quarters",
-      "p": "$6.49/lb",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Homestyle Meatballs",
-      "p": "$9.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "deli",
-      "n": "Johnsonville Summer Sausage Rolls or Slices",
-      "p": "$5.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Premium Smithfield Sliced Bacon or Hot Honey",
-      "p": "$5.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "deli",
-      "n": "Hormel Sliced Pepperoni",
-      "p": "$3.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "deli",
-      "n": "Land O'Frost Bistro Favorites Lunch Meat",
-      "p": "$4.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "frozen",
-      "n": "Swaggerty's Farm Breakfast Sandwiches, Kolaches or Pancake Rollers",
-      "p": "$6.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "deli",
-      "n": "All-Natural Honestly Good Lunch Meat",
-      "p": "$3.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Ground Pork or Sausage",
-      "p": "$3.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "frozen",
-      "n": "Bar S Corn Dogs",
-      "p": "$7.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Verlasso Patagonian Salmon Fillets",
-      "p": "$11.99/lb",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Peeled & Deveined Tail-On Large Raw Shrimp",
-      "p": "$8.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "Peeled Tail-On Cooked Shrimp Ring",
-      "p": "$5.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "meat",
-      "n": "TransOcean Imitation Crab Meat or Lobster Chunks",
-      "p": "$3.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "bakery",
-      "n": "Danish Coffee Cake",
-      "p": "$3.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "bakery",
-      "n": "Fresh Baked Rye Bread",
-      "p": "$3.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "deli",
-      "n": "Boar's Head Oven Gold Turkey Breast or Sweet Slice Ham",
-      "p": "$11.99/lb",
-      "s": "Family Fare"
-    },
-    {
-      "c": "deli",
-      "n": "Boar's Head Vermont Cheddar Cheese",
-      "p": "$9.99/lb",
-      "s": "Family Fare"
-    },
-    {
-      "c": "deli",
-      "n": "Pinsa",
-      "p": "$6.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "bakery",
-      "n": "Fresh Baked Gourmet Cookies",
-      "p": "$4.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "bakery",
-      "n": "Donut Holes",
-      "p": "$3.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "deli",
-      "n": "Deli Dips",
-      "p": "$4.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "deli",
-      "n": "Little Entertainer Trays",
-      "p": "$2 Off",
-      "s": "Family Fare"
-    },
-    {
-      "c": "deli",
-      "n": "Traditional Turkey or Ham Dinner",
-      "p": "$54.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "deli",
-      "n": "Grand Holiday Feast",
-      "p": "$129.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "deli",
-      "n": "Deluxe Dinner",
-      "p": "$49.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "deli",
-      "n": "Turkey or Ham Petite Feast",
-      "p": "$29.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "dairy",
-      "n": "Our Family Natural Sliced Cheese",
-      "p": "$1.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "dairy",
-      "n": "Our Family Ricotta Cheese",
-      "p": "$5.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "dairy",
-      "n": "Our Family Chunk Cheese",
-      "p": "$5.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "frozen",
-      "n": "Our Family Texas Style 5 Cheese Garlic Toast or Mozzarella Stuffed Breadsticks",
-      "p": "$2.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "frozen",
-      "n": "Our Family Orange Juice Frozen Concentrate",
-      "p": "$3.59",
-      "s": "Family Fare"
-    },
-    {
-      "c": "drinks",
-      "n": "Our Family Fresh Pressed Apple Juice or Cider",
-      "p": "$4.29",
-      "s": "Family Fare"
-    },
-    {
-      "c": "snacks",
-      "n": "Our Family Mixed Nuts or Cashew Halves",
-      "p": "$5.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "snacks",
-      "n": "Our Family Microwave Popcorn",
-      "p": "$1.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Our Family Vegetable Oil",
-      "p": "$3.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "Our Family Designer Paper Plates",
-      "p": "$3.39",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "Our Family Elegant Plates or Platters",
-      "p": "$5.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Our Family Dry Onion Soup Mix",
-      "p": "$1.09",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "General Mills Cereal",
-      "p": "$2.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "snacks",
-      "n": "Assorted Holiday Candy",
-      "p": "Buy 2, Get 1 Free",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Mrs. Butterworth's or Log Cabin Syrup or Mrs. Butterworth's Pancake & Waffle Mix",
-      "p": "2 for $6",
-      "s": "Family Fare"
-    },
-    {
-      "c": "snacks",
-      "n": "Nature Valley or Fiber One Bars, General Mills Cereal Treats Bars or Mott's Soft Baked Bars",
-      "p": "2 for $5",
-      "s": "Family Fare"
-    },
-    {
-      "c": "snacks",
-      "n": "Russell Stover Chocolates",
-      "p": "$7.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "drinks",
-      "n": "Lavazza Ground Coffee",
-      "p": "$11.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Nature Valley Protein Granola",
-      "p": "$4.79",
-      "s": "Family Fare"
-    },
-    {
-      "c": "snacks",
-      "n": "Betty Crocker Fruit Snacks, Fruit Roll-Ups, Fruit by the Foot, Gushers or Mott's Fruit Snacks",
-      "p": "2 for $5",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Rao's Pasta",
-      "p": "$2.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Rao's Pasta Sauce or Alfredo Sauce",
-      "p": "$6.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Jell-O Pudding or Gelatin Mix, Sugar Free or Kraft Jet-Puffed Marshmallows",
-      "p": "$1.79",
-      "s": "Family Fare"
-    },
-    {
-      "c": "snacks",
-      "n": "Snack Pack Pudding or Gelatin",
-      "p": "2 for $3",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Betty Crocker Boxed Potatoes",
-      "p": "2 for $3",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Barilla Gluten Free, Plus or Legume Pasta, Pasta Sauce or Pesto",
-      "p": "Buy 2, Get 1 Free",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Diamond Shelled Walnuts or Chopped Pecans",
-      "p": "Buy 1, Get 1 Free",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Martha White Muffin Mix or Pillsbury Muffin Mix",
-      "p": "4 for $5",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Annie's Deluxe Macaroni & Cheese Dinner or Organic",
-      "p": "2 for $7",
-      "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Old El Paso or Progresso Pitmaster Soup",
-      "p": "2 for $5",
-      "s": "Family Fare"
-    },
-    {
-      "c": "bakery",
-      "n": "Thomas English Muffins",
-      "p": "2 for $6",
-      "s": "Family Fare"
-    },
-    {
-      "c": "bakery",
-      "n": "Aunt Millie's Stadium Hamburger or Hot Dog Buns, 100% Whole Wheat, Butter Top Wheat or Potato Bread",
-      "p": "2 for $5",
-      "s": "Family Fare"
     },
     {
       "c": "produce",
@@ -3785,7 +2789,903 @@
       "p": "$1.19",
       "s": "Save A Lot",
       "x": "Nov 27–Dec 1"
+    },
+    {
+      "c": "pantry",
+      "n": "Great Value French Fried Onions Salad Topping, 6 oz Resealable Bag",
+      "p": "From $1.00",
+      "s": "Walmart",
+      "x": "Rollback · Plainwell · checked Nov 28"
+    },
+    {
+      "c": "meat",
+      "n": "Angus Boneless Beef Chuck Roast",
+      "p": "$6.99/lb",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "meat",
+      "n": "Assorted Pork Chops",
+      "p": "$1.99/lb",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "meat",
+      "n": "Boneless Skinless Chicken Breast",
+      "p": "$2.49/lb",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "meat",
+      "n": "85% Lean Ground Beef",
+      "p": "$7.49/lb",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "meat",
+      "n": "Angus Boneless Top Sirloin Steak",
+      "p": "$9.99/lb",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "meat",
+      "n": "Boneless Pork Sirloin Roast",
+      "p": "$2.99/lb",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "meat",
+      "n": "Pork T-Bone Chops",
+      "p": "$2.99/lb",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "meat",
+      "n": "Angus Boneless Beef Strips for Stir-Fry",
+      "p": "$8.99/lb",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "meat",
+      "n": "Boneless Pork Cutlets",
+      "p": "$4.99/lb",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "meat",
+      "n": "Kentucky Legend Sliced Bacon",
+      "p": "$5.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "meat",
+      "n": "Jimmy Dean Sliced Bacon",
+      "p": "$4.49",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "meat",
+      "n": "Jennie-O Original Turkey Bacon",
+      "p": "$3.49",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "deli",
+      "n": "Hillshire Farm Thin Sliced Lunch Meat or Italian Meats",
+      "p": "$4.49",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "deli",
+      "n": "Smithfield Thin Sliced Lunch Meat",
+      "p": "$4.49",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "deli",
+      "n": "Buddig Premium Sliced Lunch Meat",
+      "p": "$3.79",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "deli",
+      "n": "Boar's Head Sweet Slice Ham or PitCraft Smoked Turkey",
+      "p": "$11.99/lb",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "deli",
+      "n": "Boar's Head American Cheese",
+      "p": "$9.99/lb",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "deli",
+      "n": "Sliced Pepperoni",
+      "p": "$2.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "meat",
+      "n": "Pork Sausage Breakfast Links or Patties",
+      "p": "$2.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "meat",
+      "n": "Eckrich Family Pack Smoked Sausage or Polish Kielbasa",
+      "p": "$10.49",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "meat",
+      "n": "Nathan's Beef or Cheese Franks",
+      "p": "$5.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "meat",
+      "n": "Homestyle Meatballs",
+      "p": "$6.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "meat",
+      "n": "Kingsford Fully Cooked Entrees",
+      "p": "$7.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "meat",
+      "n": "Kingsford St. Louis Ribs and Burnt Ends Combo Box",
+      "p": "$13.49",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "deli",
+      "n": "Hot & Crispy Chicken Tenders",
+      "p": "$6.99/lb",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "deli",
+      "n": "Pulled Rotisserie Chicken",
+      "p": "$9.99/lb",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "deli",
+      "n": "Pulled Pork",
+      "p": "$5.99/lb",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "deli",
+      "n": "Meal for One",
+      "p": "$6.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "meat",
+      "n": "Salmon Fillets",
+      "p": "$9.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "meat",
+      "n": "Tilapia Fillets",
+      "p": "$4.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "meat",
+      "n": "Pollock Fillets",
+      "p": "$4.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "meat",
+      "n": "Superior Select Medium Cooked Shrimp",
+      "p": "$5.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "produce",
+      "n": "Michigan Fuji, Gala, McIntosh or Pink Lady Apples",
+      "p": "$2.49",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "produce",
+      "n": "Michigan Honeycrisp Apples",
+      "p": "$1.99/lb",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "produce",
+      "n": "Bartlett or Anjou Pears",
+      "p": "$1.99/lb",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Cut Cantaloupe, Pineapple, Watermelon, Mixed Melons or Mixed Grapes",
+      "p": "$5.00",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Cantaloupe",
+      "p": "$3.99 each",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "produce",
+      "n": "Large Navel Oranges",
+      "p": "5 for $5",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "produce",
+      "n": "Red Raspberries, Blackberries, Lemons, Limes or Navel Oranges (mix or match)",
+      "p": "Buy 2, get 1 free",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Express or Taylor Farms Chopped Kits",
+      "p": "Buy 1, get 1 50% off",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "produce",
+      "n": "Taylor Farms Brussels Sprouts or Snap Peas",
+      "p": "2 for $7",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Cut Asparagus Spears",
+      "p": "$5.00",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "produce",
+      "n": "Baby Peeled Carrots",
+      "p": "$1.29",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "produce",
+      "n": "Organic Whole Carrots",
+      "p": "$2.49",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "produce",
+      "n": "Earthbound Farm Organic Salad Mixes or Baby Blends",
+      "p": "$4.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "produce",
+      "n": "Hard Squash",
+      "p": "$1.29/lb",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "produce",
+      "n": "Whole or Sliced White Mushrooms",
+      "p": "2 for $5",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "produce",
+      "n": "Gourmet Fingerling or Baby Potatoes",
+      "p": "$3.69",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "bakery",
+      "n": "Aunt Millie's Live Light! or Whole Grain White Bread, English Muffins or Deli Sub Buns",
+      "p": "2 for $6",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "bakery",
+      "n": "Fresh Baked Sourdough Bread",
+      "p": "$3.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "bakery",
+      "n": "Odom's Tennessee Pride Biscuits",
+      "p": "$6.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "bakery",
+      "n": "Bagels",
+      "p": "$2.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "dairy",
+      "n": "Crescent Rolls",
+      "p": "$2.39",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "dairy",
+      "n": "Cinnamon Rolls",
+      "p": "$2.59",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "bakery",
+      "n": "Fresh Baked Fruit Filled Turnovers",
+      "p": "$4.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "bakery",
+      "n": "Chocolate Dipped Peanut Butter Cookies",
+      "p": "$4.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "bakery",
+      "n": "Entenmann's Little Bites Muffins",
+      "p": "2 for $6",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "bakery",
+      "n": "Cake Slices",
+      "p": "2 for $5",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "bakery",
+      "n": "Brownies or Bars",
+      "p": "$5.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "bakery",
+      "n": "Nonni Biscotti",
+      "p": "$3.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "dairy",
+      "n": "Shredded or Chunk Cheese",
+      "p": "$3.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "dairy",
+      "n": "Challenge Butter",
+      "p": "$3.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "dairy",
+      "n": "Nestle Coffee mate Creamer",
+      "p": "2 for $7",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "dairy",
+      "n": "Dannon Oikos, Light + Fit or Too Good Yogurt",
+      "p": "4 for $5",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "dairy",
+      "n": "Daisy Sour Cream or Dip",
+      "p": "$2.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "dairy",
+      "n": "Squeeze Sour Cream",
+      "p": "$2.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "dairy",
+      "n": "Country Fresh Egg Nog",
+      "p": "$4.49",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "produce",
+      "n": "Marzetti Vegetable Dips or Snack Packs",
+      "p": "$3.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "produce",
+      "n": "Litehouse Salad or Slaw Dressing",
+      "p": "$4.49",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "frozen",
+      "n": "Totino's Pizza Rolls",
+      "p": "Buy 1, get 1 50% off",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "frozen",
+      "n": "Jack's Original Pizza",
+      "p": "Buy 2, get 1 free",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "drinks",
+      "n": "Bolthouse Farms Juices and Smoothies",
+      "p": "$6.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "drinks",
+      "n": "Evolution Fresh Organic Juices",
+      "p": "2 for $7",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Prego Pasta Sauce or Alfredo",
+      "p": "2 for $4",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Hunt's Pasta Sauce",
+      "p": "3 for $5",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Dei Fratelli Tomatoes, Sauce or Puree",
+      "p": "$1.79",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Manwich Sloppy Joe Sauce",
+      "p": "2 for $3",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Salsa",
+      "p": "$3.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Taco or Fajita Seasoning Mix",
+      "p": "$0.79",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Ortega (full line)",
+      "p": "Buy 2, get 1 free",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Mueller's Pasta",
+      "p": "4 for $5",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Rice-A-Roni or Pasta Roni Sides",
+      "p": "2 for $3",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Mac A Roni",
+      "p": "2 for $3",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Cheetos Mac 'n Cheese Dinner",
+      "p": "3 for $4",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "deli",
+      "n": "Reser's Potatoes or Main St. Bistro Sides",
+      "p": "$4.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "frozen",
+      "n": "Frozen Potatoes",
+      "p": "$3.39",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Specialty Potatoes",
+      "p": "$1.39",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "frozen",
+      "n": "Frozen or Steamable Vegetables",
+      "p": "$1.29",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "frozen",
+      "n": "Green Giant Vegetables in Sauce",
+      "p": "4 for $5",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Post Honey Bunches of Oats Cereal or Granola",
+      "p": "$2.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "General Mills Chex Cereal",
+      "p": "2 for $6",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "General Mills Giant Size Cereal or Wilde Terra Granola",
+      "p": "$5.49",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Pillsbury Flour",
+      "p": "2 for $6",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Granulated Sugar",
+      "p": "$3.29",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Powdered Sugar or Brown Sugar",
+      "p": "2 for $4",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Eagle Brand Sweetened Condensed Milk",
+      "p": "2 for $4",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Marshmallows",
+      "p": "$1.29",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Betty Crocker Cookie Mix",
+      "p": "2 for $6",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Betty Crocker Delights Supreme Brownie Mix",
+      "p": "2 for $6",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Hershey's Baking Cocoa",
+      "p": "$5.49",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Vegetable Oil",
+      "p": "$3.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Pure Maple Syrup",
+      "p": "$17.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "drinks",
+      "n": "Hot Cocoa Mix",
+      "p": "$4.39",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "snacks",
+      "n": "Honey Roasted, Spanish or Party Peanuts",
+      "p": "$2.29",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "snacks",
+      "n": "Trail Mix",
+      "p": "$4.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "snacks",
+      "n": "Chewy or Dipped Granola Bars",
+      "p": "$2.39",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "snacks",
+      "n": "Nature Valley or Fiber One Bars or Biscuits",
+      "p": "$5.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "snacks",
+      "n": "Funables Fruity Snacks",
+      "p": "$5.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "snacks",
+      "n": "Act II Microwave Popcorn",
+      "p": "$2.29",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "snacks",
+      "n": "Cretors Popcorn",
+      "p": "$3.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "snacks",
+      "n": "Peanut Butter Filled Pretzel Nuggets",
+      "p": "$7.49",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "snacks",
+      "n": "Pretzel Twists",
+      "p": "$4.29",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "drinks",
+      "n": "Purified or Spring Water",
+      "p": "$3.49",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "drinks",
+      "n": "McCafe or The Original Donut Shop Ground Coffee",
+      "p": "$9.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "snacks",
+      "n": "Christmas Candy",
+      "p": "Buy 2, get 1 free",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "drinks",
+      "n": "Coca-Cola Products",
+      "p": "Buy 2, get 1 free",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5 · plus deposit"
+    },
+    {
+      "c": "drinks",
+      "n": "Pepsi or 7-Up Products",
+      "p": "Buy 2, get 1 free",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5 · plus deposit"
+    },
+    {
+      "c": "drinks",
+      "n": "Alani Energy",
+      "p": "2 for $5",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5 · plus deposit"
+    },
+    {
+      "c": "drinks",
+      "n": "Red Bull Energy Drink",
+      "p": "$22.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5 · plus deposit"
+    },
+    {
+      "c": "drinks",
+      "n": "Poppi",
+      "p": "$6.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5 · plus deposit"
+    },
+    {
+      "c": "drinks",
+      "n": "Polar Seltzer",
+      "p": "$6.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5 · plus deposit"
+    },
+    {
+      "c": "drinks",
+      "n": "Spindrift Soda",
+      "p": "$7.49",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5 · plus deposit"
+    },
+    {
+      "c": "drinks",
+      "n": "Zevia Soda",
+      "p": "$6.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5 · plus deposit"
+    },
+    {
+      "c": "drinks",
+      "n": "Bubbl'r",
+      "p": "2 for $12",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5 · plus deposit"
+    },
+    {
+      "c": "drinks",
+      "n": "Apple Juice",
+      "p": "$3.79",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "deli",
+      "n": "Traditional Ham or Turkey Dinner",
+      "p": "$54.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
+    },
+    {
+      "c": "deli",
+      "n": "Turkey or Ham Petite Feast",
+      "p": "$29.99",
+      "s": "Family Fare",
+      "x": "Nov 29–Dec 5"
     }
   ],
-  "updated": "2026-11-27"
+  "updated": "2026-11-28"
 }

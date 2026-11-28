@@ -2,8 +2,8 @@
   "chains": {
     "Sam's Club": {
       "from": "2026-10-28",
-      "note": "Instant Savings come off automatically at the register — no coupon needed. Membership required. Sam's Club doesn't take manufacturer coupons.",
-      "src": "samsclub.com Instant Savings pages; Krazy Coupon Lady Nov book list",
+      "note": "Instant Savings come off automatically at the register — no coupon needed. Membership required. Sam's Club doesn't take manufacturer coupons. Items marked Dec 2–29 are from the December book.",
+      "src": "samsclub.com Instant Savings pages; Krazy Coupon Lady book lists (Oct 28–Nov 29 and Dec 2–29)",
       "to": "2026-11-29"
     }
   },
@@ -707,7 +707,175 @@
       "p": "$13.98",
       "s": "Sam's Club",
       "x": "reg. $19.98 · Instant Savings, ends Nov 29"
+    },
+    {
+      "c": "pantry",
+      "n": "Campbell's Chicken Noodle Soup, 10.75 oz, 12 ct",
+      "p": "$10.98",
+      "s": "Sam's Club",
+      "x": "reg. $13.88 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "frozen",
+      "n": "Red Baron Deep Dish Pizza, 12 ct",
+      "p": "$11.98",
+      "s": "Sam's Club",
+      "x": "reg. $14.98 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "pantry",
+      "n": "Kellogg's Rice Krispies Cereal, 36.3 oz",
+      "p": "$5.98",
+      "s": "Sam's Club",
+      "x": "reg. $7.98 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "frozen",
+      "n": "Tyson Mega Dino Nuggets, 5 lb",
+      "p": "$12.47",
+      "s": "Sam's Club",
+      "x": "reg. $14.47 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "pantry",
+      "n": "Nutella Hazelnut Spread, 26.5 oz, 2 pk",
+      "p": "$8.98",
+      "s": "Sam's Club",
+      "x": "reg. $12.78 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "pantry",
+      "n": "Bisquick Pancake & Baking Mix, 96 oz",
+      "p": "$5.28",
+      "s": "Sam's Club",
+      "x": "reg. $7.28 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "drinks",
+      "n": "poppi Prebiotic Soda, 12 oz, 18 pk",
+      "p": "$14.98",
+      "s": "Sam's Club",
+      "x": "reg. $19.98 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "meat",
+      "n": "Hillshire Farm Lit'l Smokies, 3 lb",
+      "p": "$6.98",
+      "s": "Sam's Club",
+      "x": "reg. $8.98 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "frozen",
+      "n": "Realgood Lightly Breaded Chicken Breast Chunks, 3 lb",
+      "p": "$14.98",
+      "s": "Sam's Club",
+      "x": "reg. $16.98 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "drinks",
+      "n": "McCafé Dark Roast K-Cup Coffee Pods, 94 ct",
+      "p": "$36.94",
+      "s": "Sam's Club",
+      "x": "reg. $46.94 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "snacks",
+      "n": "Ferrero Rocher Hazelnut Chocolates, 48 ct",
+      "p": "$14.98",
+      "s": "Sam's Club",
+      "x": "reg. $17.98 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "drinks",
+      "n": "Folgers Classic Roast Ground Coffee, 43.5 oz",
+      "p": "$13.88",
+      "s": "Sam's Club",
+      "x": "reg. $17.88 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "snacks",
+      "n": "Hershey's Holiday Candy Assortment, 130 ct",
+      "p": "$11.98",
+      "s": "Sam's Club",
+      "x": "reg. $13.98 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "deli",
+      "n": "Member's Mark Cheese Tray, 32 oz",
+      "p": "$11.96",
+      "s": "Sam's Club",
+      "x": "reg. $13.96 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "snacks",
+      "n": "Club Crackers Snack Stacks, 24 pk",
+      "p": "$7.48",
+      "s": "Sam's Club",
+      "x": "reg. $8.98 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "household",
+      "n": "Gain Liquid Laundry Detergent, 151 oz, 115 loads",
+      "p": "$11.98",
+      "s": "Sam's Club",
+      "x": "reg. $14.98 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Ultra Soft Toilet Paper, 32 ct",
+      "p": "$24.38",
+      "s": "Sam's Club",
+      "x": "reg. $29.38 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Paper Towels, 12 ct",
+      "p": "$20.68",
+      "s": "Sam's Club",
+      "x": "reg. $25.68 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "household",
+      "n": "Persil Liquid Laundry Detergent, 202 oz, 120 loads",
+      "p": "$19.38",
+      "s": "Sam's Club",
+      "x": "reg. $23.38 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "household",
+      "n": "Gain Scent Booster Beads, 28.3 oz",
+      "p": "$11.98",
+      "s": "Sam's Club",
+      "x": "reg. $14.98 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "household",
+      "n": "Finish Quantum Plus Dishwasher Pods, 114 ct",
+      "p": "$14.98",
+      "s": "Sam's Club",
+      "x": "reg. $19.98 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "household",
+      "n": "Tide PODS, 156 ct",
+      "p": "$23.98",
+      "s": "Sam's Club",
+      "x": "reg. $29.98 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "household",
+      "n": "Swiffer Sweeper Dry Cloths, 50 ct",
+      "p": "$12.78",
+      "s": "Sam's Club",
+      "x": "reg. $15.98 · Instant Savings, Dec 2–29"
+    },
+    {
+      "c": "household",
+      "n": "Softsoap Antibacterial Hand Soap, 11.25 oz, 4 pk",
+      "p": "$7.48",
+      "s": "Sam's Club",
+      "x": "reg. $9.48 · Instant Savings, Dec 2–29"
     }
   ],
-  "updated": "2026-11-26"
+  "updated": "2026-11-28"
 }

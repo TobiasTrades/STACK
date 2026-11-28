@@ -14,9 +14,9 @@
     },
     "Target": {
       "from": "2026-11-22",
-      "note": "Black Friday week ad, grocery & household items. Prices may vary by store (Wyoming/Kentwood/Grand Rapids).",
-      "src": "thekrazycouponlady.com/tips/store-hacks/target-weekly-ad",
-      "to": "2026-11-28"
+      "note": "Items marked Nov 22–28 end today; items marked Nov 30–Dec 5 are from the next ad. Prices may vary by store (Wyoming/Kentwood/Grand Rapids). Next ad source shows no regular prices.",
+      "src": "thekrazycouponlady.com (Nov 22–28 ad) + weeklyadhunters.com/target-weekly-ad/ (Nov 30–Dec 5 ad)",
+      "to": "2026-12-05"
     }
   },
   "items": [
@@ -754,7 +754,322 @@
       "p": "$5.99",
       "s": "Target",
       "x": "Circle Card 5% off · Nov 22–28"
+    },
+    {
+      "c": "pantry",
+      "n": "Good & Gather Vegetable Oil, 48 oz",
+      "p": "$3.99",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "pantry",
+      "n": "Good & Gather Pure Vanilla Extract, 2 oz",
+      "p": "$4.19",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "drinks",
+      "n": "Good & Gather Cold Brew Coffee, 48 oz",
+      "p": "$3.99",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "dairy",
+      "n": "Good & Gather Organic Creamer, 32 oz",
+      "p": "$3.99",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "frozen",
+      "n": "Good & Gather Frozen Shrimp",
+      "p": "2 for $16",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "snacks",
+      "n": "Good & Gather Pita Chips",
+      "p": "$3.49",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "snacks",
+      "n": "Good & Gather Nuts",
+      "p": "10% off",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "frozen",
+      "n": "Stouffer's Frozen Meals & Sides",
+      "p": "3 for $9",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "frozen",
+      "n": "Totino's Pizza Rolls, 130 ct",
+      "p": "$10.99",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "dairy",
+      "n": "Tillamook Cheese, 8 oz",
+      "p": "2 for $7",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "pantry",
+      "n": "Annie's Boxed Mac & Cheese",
+      "p": "$1.39",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "pantry",
+      "n": "Kraft & Velveeta Mac & Cheese Cups",
+      "p": "Buy 1, get 1 25% off",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "frozen",
+      "n": "Kodiak Frozen Waffles",
+      "p": "$5.69",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "frozen",
+      "n": "Kodiak Breakfast Sandwiches & Flapjack Puffs",
+      "p": "$6.39",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "dairy",
+      "n": "Chobani Greek Yogurt, 4.5 oz",
+      "p": "4 for $5",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "drinks",
+      "n": "Dunkin' Bagged Coffee",
+      "p": "2 for $9.99 each",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "drinks",
+      "n": "Keurig K-Cup Pods",
+      "p": "2 for $13.99 each",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "pantry",
+      "n": "General Mills Family-Size Cereal",
+      "p": "2 for $9",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "pantry",
+      "n": "Nutella Hazelnut Spread, 13 oz",
+      "p": "2 for $9",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "drinks",
+      "n": "Coca-Cola, Sprite, Coke Zero Soda, 12 pk",
+      "p": "3 for $20",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "snacks",
+      "n": "Frito-Lay Party-Size Snacks & Dips",
+      "p": "2 for $10",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "snacks",
+      "n": "Nature Valley & Gushers Snacks",
+      "p": "2 for $5",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Tide Original Liquid Laundry Detergent, 158 oz",
+      "p": "$24.99",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Tide Free & Gentle Liquid Laundry Detergent, 84 oz",
+      "p": "$12.99",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Tide Evo Detergent Tiles, 42 ct",
+      "p": "$19.99",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Gain Grinchmas Cheer Liquid Laundry Detergent, 81 oz",
+      "p": "$9.99",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Glad ForceFlex Trash Bags, 13 gal, 50 ct",
+      "p": "$13.99",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Ziploc Freezer Bags, 28 ct",
+      "p": "$5.79",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Scotch-Brite Zero Scratch Sponges, 9 pk",
+      "p": "$8.89",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Clorox Disinfecting Wipes, 3 pk, 225 ct",
+      "p": "$12.79",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Clorox ToiletWand Refills",
+      "p": "$12.89",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Febreze Air Freshener, 8.1 oz",
+      "p": "$3.49",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Glade PlugIns Refills, 2 pk",
+      "p": "$5.99",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Ultra Soft Toilet Paper, 12 Mega XL rolls",
+      "p": "$19.99",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "up&up Toilet Paper, 30 pk",
+      "p": "$20.99",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Paper Towels, 6 Triple Rolls",
+      "p": "$16.99",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "up&up Paper Towels, 12 Triple Rolls",
+      "p": "$19.99",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Kleenex Ultra Soft Tissues, 4 pk, 60 ct",
+      "p": "$6.99",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "up&up Facial Tissue, 4 pk, 260 ct",
+      "p": "$6.49",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Chinet Comfort Cups, 16 oz, 18 ct",
+      "p": "$5.59",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Always Discreet Incontinence Underwear, 32 ct",
+      "p": "$19.49",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Rael Organic Menstrual Pads, 16 ct",
+      "p": "$8.19",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Crest 3D White Mini Whitening Pen",
+      "p": "$12.99",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Secret Clinical Antiperspirant, Merry Berry, 2.6 oz",
+      "p": "$13.99",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Oral-B iO Brush Heads, 6 ct",
+      "p": "$44.99",
+      "s": "Target",
+      "x": "Nov 30–Dec 5 ad"
     }
   ],
-  "updated": "2026-11-23"
+  "updated": "2026-11-28"
 }
