@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "b": "Osteo Bi-Flex",
-      "c": "household",
-      "exp": "2026-11-29",
-      "n": "Osteo Bi-Flex supplement, any count",
-      "t": "Newspaper · Save insert (Nov 1 paper)",
-      "u": "https://www.iheartcoupons.net/2026/11/save-11-01-2026.html",
-      "v": "$7 off"
-    },
-    {
       "b": "ThermaCare",
       "c": "household",
       "exp": "2026-12-31",
@@ -2132,8 +2123,17 @@
       "t": "Digital · P&G brandSAVER",
       "u": "https://pgbrandsaver.com/coupons",
       "v": "$2 off"
+    },
+    {
+      "b": "Swiffer Starter Kit",
+      "c": "household",
+      "exp": "2026-12-06",
+      "n": "Swiffer PowerMop starter kit ($8) or WetJet starter kit ($3) (excl. trial/travel)",
+      "t": "Digital · P&G brandSAVER",
+      "u": "https://pgbrandsaver.com/coupons",
+      "v": "$3–$8 off"
     }
   ],
   "note": "Manufacturer coupons from free sites. Digital P&G coupons: clip at pgbrandsaver.com. Newspaper coupons: Sunday paper. Printable: print from the linked page (expiration is printed on the coupon). Expired coupons hide automatically.",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
 }

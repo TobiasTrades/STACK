@@ -2,46 +2,6 @@
   "items": [
     {
       "c": "household",
-      "n": "Bounty Paper Towels Select-A-Size White, 1 Mega Roll, 164 Sheets per Roll",
-      "p": "$4.98",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 22"
-    },
-    {
-      "c": "household",
-      "n": "Bounty Essentials Paper Towels Select-A-Size, 2 Triple Rolls, White, 162 Sheets Per Roll",
-      "p": "$5.12",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 22"
-    },
-    {
-      "c": "household",
-      "n": "Bounty Paper Towels Select-A-Size White, 6 Triple Rolls, 123 Sheets Per Roll",
-      "p": "$16.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 22"
-    },
-    {
-      "c": "household",
-      "n": "Bounty Paper Towels Select-A-Size White, 12 Double Rolls, 82 Sheets per Roll",
-      "p": "$22.46",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 22"
-    },
-    {
-      "c": "household",
-      "n": "Cascade Platinum Plus Dishwasher Pods, Fresh, 57 Count",
-      "p": "$22.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 22"
-    },
-    {
-      "c": "household",
       "n": "Venus ComfortGlide 3 White Tea Razor Blade Refills, 4 Count",
       "p": "$14.98",
       "r": 1,
@@ -647,7 +607,79 @@
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Nov 29"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Essentials Paper Towels Select-A-Size, 2 Triple Rolls, White, 162 Sheets Per Roll",
+      "p": "$5.12",
+      "r": 1,
+      "s": "Walmart",
+      "x": "walmart.com online price checked Nov 30"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Paper Towels Select-A-Size White, 6 Triple Rolls, 123 Sheets Per Roll",
+      "p": "$17.82",
+      "r": 1,
+      "s": "Walmart",
+      "x": "walmart.com online price checked Nov 30"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Paper Towels Select-A-Size White, 12 Double Rolls, 82 Sheets per Roll",
+      "p": "$23.58",
+      "r": 1,
+      "s": "Walmart",
+      "x": "walmart.com online price checked Nov 30"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Paper Towels Select-A-Size White, 6 Mega Rolls, 164 Sheets per Roll",
+      "p": "$20.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "walmart.com online price checked Nov 30 · was $23.58"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Ultra Soft Toilet Paper, 12 Mega XL Rolls",
+      "p": "$21.56",
+      "r": 1,
+      "s": "Walmart",
+      "x": "walmart.com online price checked Nov 30"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Ultra Soft Toilet Paper, 12 Mega XXL Rolls",
+      "p": "$26.48",
+      "r": 1,
+      "s": "Walmart",
+      "x": "walmart.com online price checked Nov 30"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Ultra Strong Toilet Paper 12 Mega XL Rolls, 330 Sheets Per Roll",
+      "p": "$17.96",
+      "r": 1,
+      "s": "Walmart",
+      "x": "walmart.com online price checked Nov 30 · Rollback, was $21.56"
+    },
+    {
+      "c": "household",
+      "n": "Puffs Plus Lotion Facial Tissue, 6 Family Boxes, 124 Tissues Per Box",
+      "p": "$9.98",
+      "r": 1,
+      "s": "Walmart",
+      "x": "walmart.com online price checked Nov 30"
+    },
+    {
+      "c": "household",
+      "n": "Bounce Select a Size Fabric Softener Dryer Sheets, Outdoor Fresh, 400 Count",
+      "p": "$15.27",
+      "r": 1,
+      "s": "Walmart",
+      "x": "walmart.com online price checked Nov 30 · was $18.99"
     }
   ],
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
 }

@@ -8,9 +8,9 @@
     },
     "Dollar General": {
       "from": "2026-11-29",
-      "note": "Holiday prices run through Dec 24 with dates varying by item — confirm in store or the DG app. No readable Nov 29–Dec 5 weekly ad found yet.",
-      "src": "thekrazycouponlady.com DG weekly ad (Nov 22–28) + Dollar General holiday announcement (Nov 5, 2026)",
-      "to": "2026-12-24"
+      "note": "Weekly ad Sun Nov 29–Sat Dec 5; only the featured specials were readable. The holiday 'Spend $15, save $5' deal runs through Dec 24. No '$5 off $25' deal shown this week.",
+      "src": "weeklyad.io/dollar-general (top specials of the Nov 29–Dec 5 ad)",
+      "to": "2026-12-05"
     },
     "Target": {
       "from": "2026-11-30",
@@ -20,76 +20,6 @@
     }
   },
   "items": [
-    {
-      "c": "pantry",
-      "n": "Kraft Mac & Cheese 4 pack",
-      "p": "2 for $7",
-      "s": "Dollar General",
-      "x": "holiday price — dates vary, check store"
-    },
-    {
-      "c": "pantry",
-      "n": "Stove Top Stuffing or Heinz Gravy (mix & match)",
-      "p": "2 for $4",
-      "s": "Dollar General",
-      "x": "holiday price — dates vary, check store"
-    },
-    {
-      "c": "pantry",
-      "n": "Betty Crocker cake mix or frosting",
-      "p": "2 for $3.50",
-      "s": "Dollar General",
-      "x": "holiday price — dates vary, check store"
-    },
-    {
-      "c": "pantry",
-      "n": "Libby's 100% Pure Pumpkin",
-      "p": "$2",
-      "s": "Dollar General",
-      "x": "holiday price — dates vary, check store"
-    },
-    {
-      "c": "pantry",
-      "n": "Jet-Puffed Marshmallows or Crème",
-      "p": "2 for $3",
-      "s": "Dollar General",
-      "x": "holiday price — dates vary, check store"
-    },
-    {
-      "c": "pantry",
-      "n": "Hershey's Cocoa or Baking Chips",
-      "p": "2 for $8",
-      "s": "Dollar General",
-      "x": "holiday price — dates vary, check store"
-    },
-    {
-      "c": "drinks",
-      "n": "Welch's Sparkling Grape Juice",
-      "p": "$3.75",
-      "s": "Dollar General",
-      "x": "holiday price — dates vary, check store"
-    },
-    {
-      "c": "pantry",
-      "n": "Campbell's Cream of Chicken or Mushroom Soup",
-      "p": "$1.00",
-      "s": "Dollar General",
-      "x": "holiday price — dates vary, check store"
-    },
-    {
-      "c": "pantry",
-      "n": "Jell-O, Baker's, Kraft, Jet-Puffed baking items",
-      "p": "Save $2 when you spend $6",
-      "s": "Dollar General",
-      "x": "holiday price — dates vary, check store"
-    },
-    {
-      "c": "pantry",
-      "n": "Clover Valley soups, broth & spices (select)",
-      "p": "$1 each",
-      "s": "Dollar General",
-      "x": "holiday price — dates vary, check store"
-    },
     {
       "c": "pantry",
       "n": "Holiday baking & food items (about 90, e.g. Idahoan, Stove Top, Ocean Spray sauce, Jiffy, Velveeta Shells)",
@@ -754,7 +684,147 @@
       "p": "$44.99",
       "s": "Target",
       "x": "Nov 30–Dec 5 ad"
+    },
+    {
+      "c": "snacks",
+      "n": "Darrell Lea Licorice Twists, 4 oz.",
+      "p": "$1.00",
+      "s": "Dollar General",
+      "x": "Nov 29–Dec 5 ad"
+    },
+    {
+      "c": "frozen",
+      "n": "Nestle Novelties 5-6 ct. or Drumstick 4 ct.",
+      "p": "$4.25",
+      "s": "Dollar General",
+      "x": "Nov 29–Dec 5 ad"
+    },
+    {
+      "c": "meat",
+      "n": "Smithfield Bacon, 12 oz.",
+      "p": "$5.25",
+      "s": "Dollar General",
+      "x": "Nov 29–Dec 5 ad"
+    },
+    {
+      "c": "pantry",
+      "n": "Jiffy Corn Muffin Mix",
+      "p": "$0.75",
+      "s": "Dollar General",
+      "x": "Nov 29–Dec 5 ad"
+    },
+    {
+      "c": "pantry",
+      "n": "Campbell's Cream of Mushroom or Cream of Chicken Soup, 10.5 oz.",
+      "p": "$1.00",
+      "s": "Dollar General",
+      "x": "Nov 29–Dec 5 ad"
+    },
+    {
+      "c": "drinks",
+      "n": "Coca-Cola or Sprite, 16 oz.",
+      "p": "2 for $2",
+      "s": "Dollar General",
+      "x": "Nov 29–Dec 5 ad"
+    },
+    {
+      "c": "pantry",
+      "n": "Clover Valley Sugar, Brown or Powdered",
+      "p": "$2.25",
+      "s": "Dollar General",
+      "x": "Nov 29–Dec 5 ad"
+    },
+    {
+      "c": "snacks",
+      "n": "Clover Valley Tortilla Chips, Chili Cheese or Original Corn Chips, Onion Rings or Cheese Puffs",
+      "p": "$2.50",
+      "s": "Dollar General",
+      "x": "Nov 29–Dec 5 ad"
+    },
+    {
+      "c": "pantry",
+      "n": "Clover Valley Granulated Sugar, 2 lb.",
+      "p": "$2.65",
+      "s": "Dollar General",
+      "x": "Nov 29–Dec 5 ad"
+    },
+    {
+      "c": "dairy",
+      "n": "Clover Valley Dairy Dips or Sour Cream",
+      "p": "$2.75",
+      "s": "Dollar General",
+      "x": "Nov 29–Dec 5 ad"
+    },
+    {
+      "c": "pantry",
+      "n": "Idahoan Mashed Potatoes Buttery Homestyle",
+      "p": "$2.95",
+      "s": "Dollar General",
+      "x": "Nov 29–Dec 5 ad"
+    },
+    {
+      "c": "drinks",
+      "n": "Pepsi or Mountain Dew, 6 pk. bottles",
+      "p": "4 for $15",
+      "s": "Dollar General",
+      "x": "Nov 29–Dec 5 ad"
+    },
+    {
+      "c": "snacks",
+      "n": "Kellogg's Rice Krispies Treats, 16 ct.",
+      "p": "$4.75",
+      "s": "Dollar General",
+      "x": "Nov 29–Dec 5 ad"
+    },
+    {
+      "c": "pantry",
+      "n": "Betty Crocker Cookie Mix 17.5-17.9 oz. or Premium Brownie Mix 16-17.8 oz.",
+      "p": "$6.00",
+      "s": "Dollar General",
+      "x": "Nov 29–Dec 5 ad"
+    },
+    {
+      "c": "drinks",
+      "n": "Donut Shop, McCafe or Green Mountain K-Cups, 10 ct.",
+      "p": "$6.50",
+      "s": "Dollar General",
+      "x": "Nov 29–Dec 5 ad"
+    },
+    {
+      "c": "drinks",
+      "n": "Black Rifle Coffee Company Ground Coffee, 7 oz.",
+      "p": "2 for $15",
+      "s": "Dollar General",
+      "x": "Nov 29–Dec 5 ad"
+    },
+    {
+      "c": "pantry",
+      "n": "Hershey's Cocoa 6 oz. or Baking Chips 10-12 oz.",
+      "p": "$8.00",
+      "s": "Dollar General",
+      "x": "Nov 29–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "LA's Totally Awesome Cleaning Vinegar, 64 oz.",
+      "p": "$1.00",
+      "s": "Dollar General",
+      "x": "Nov 29–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Angel Soft Bath Tissue, Scented or Unscented, 8 Mega rolls",
+      "p": "$5.50",
+      "s": "Dollar General",
+      "x": "Nov 29–Dec 5 ad"
+    },
+    {
+      "c": "household",
+      "n": "Air Wick Scented Oil Refills",
+      "p": "$6.00",
+      "s": "Dollar General",
+      "x": "Nov 29–Dec 5 ad"
     }
   ],
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
 }
