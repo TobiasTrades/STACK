@@ -31,7 +31,7 @@
       "to": "2026-12-01"
     },
     "Walmart": {
-      "from": "2026-11-30",
+      "from": "2026-12-01",
       "note": "Walmart doesn't publish a weekly ad. These are rollbacks its store pages showed on the date checked; prices change without notice.",
       "src": "walmart.com store pages",
       "to": ""
@@ -3369,105 +3369,105 @@
       "n": "Green Seedless Grapes, From California, Bag (2.25 lbs/Bag Est.)",
       "p": "$3.98",
       "s": "Walmart",
-      "x": "Rollback, was $4.43 · Plainwell (Hastings $4.88) · checked Nov 30"
+      "x": "Rollback, was $4.43 · Plainwell (Hastings $4.88) · checked Dec 1"
     },
     {
       "c": "produce",
       "n": "Red Seedless Grapes, From California, Bag (2.25 lbs/Bag Est.)",
       "p": "$3.76",
       "s": "Walmart",
-      "x": "Rollback · Plainwell (Hastings $4.43) · checked Nov 30"
+      "x": "Rollback · Plainwell (Hastings $4.43) · checked Dec 1"
     },
     {
       "c": "produce",
       "n": "Fresh Pineapple, Each",
       "p": "$1.98",
       "s": "Walmart",
-      "x": "Rollback · Plainwell · checked Nov 30"
+      "x": "Rollback · Plainwell (Hastings $2.17) · checked Dec 1"
     },
     {
       "c": "produce",
       "n": "Fresh Mini Seedless Watermelon, Each",
       "p": "$3.88",
       "s": "Walmart",
-      "x": "Rollback, was $4.48 · Plainwell · checked Nov 30"
+      "x": "Rollback, was $4.48 · Plainwell · checked Dec 1"
     },
     {
       "c": "produce",
       "n": "Marketside Fresh Shredded Iceberg Lettuce, 8 oz Bag",
       "p": "$1.97",
       "s": "Walmart",
-      "x": "Rollback, was $2.32 · Plainwell (Hastings $2.46) · checked Nov 30"
+      "x": "Rollback, was $2.32 · Plainwell · checked Dec 1"
     },
     {
       "c": "produce",
       "n": "Fresh Premium Grape Tomato, 10 oz Package",
       "p": "$1.97",
       "s": "Walmart",
-      "x": "Rollback, was $2.97 · Plainwell · checked Nov 30"
+      "x": "Rollback, was $2.97 · Plainwell · checked Dec 1"
     },
     {
       "c": "produce",
       "n": "Fresh Jalapenos, Each",
       "p": "$0.44",
       "s": "Walmart",
-      "x": "Rollback, was $0.49 · Plainwell · checked Nov 30"
+      "x": "Rollback, was $0.49 · Plainwell · checked Dec 1"
     },
     {
       "c": "bakery",
       "n": "Nature's Own Honey Wheat Sandwich Bread, 20 oz Loaf",
       "p": "$3.37",
       "s": "Walmart",
-      "x": "Rollback, was $3.76 · Plainwell · checked Nov 30"
+      "x": "Rollback, was $3.76 · Plainwell · checked Dec 1"
     },
     {
       "c": "produce",
       "n": "Marketside Classic Iceberg Salad, 12 oz Bag",
       "p": "$1.97",
       "s": "Walmart",
-      "x": "Rollback, was $2.32 · Plainwell · checked Nov 30"
+      "x": "Rollback, was $2.32 · Plainwell · checked Dec 1"
     },
     {
       "c": "frozen",
       "n": "Tru Fru Frozen Strawberries in Milk & White Chocolate, 8 oz",
       "p": "$6.47",
       "s": "Walmart",
-      "x": "Rollback, was $7.27 · Plainwell · checked Nov 30"
+      "x": "Rollback, was $7.27 · Plainwell · checked Dec 1"
     },
     {
       "c": "bakery",
       "n": "Nature's Own Perfectly Crafted Brioche Style Hamburger Buns, 8 Count",
       "p": "$3.44",
       "s": "Walmart",
-      "x": "Rollback, was $3.97 · Plainwell · checked Nov 30"
+      "x": "Rollback, was $3.97 · Plainwell · checked Dec 1"
     },
     {
       "c": "produce",
       "n": "Marketside Fruit Duo, 10 oz, Pre-Cut",
       "p": "$4.15",
       "s": "Walmart",
-      "x": "Rollback, was $6.18 · Plainwell · checked Nov 30"
+      "x": "Rollback, was $6.18 · Plainwell · checked Dec 1"
     },
     {
       "c": "produce",
       "n": "Fresh Mandarin Oranges, 3 lb Bag",
       "p": "$4.33",
       "s": "Walmart",
-      "x": "Rollback, was $4.97 · Hastings & Plainwell · checked Nov 30"
+      "x": "Rollback, was $4.97 · Hastings & Plainwell · checked Dec 1"
     },
     {
       "c": "produce",
       "n": "Fresh Whole Russet Potatoes, 5 lb Bag",
       "p": "$2.47",
       "s": "Walmart",
-      "x": "Rollback, was $3.24 · Hastings · checked Nov 30"
+      "x": "Rollback, was $3.24 · Hastings · checked Dec 1"
     },
     {
       "c": "produce",
       "n": "Baby Peeled Carrots, 1 lb Bag",
       "p": "$0.93",
       "s": "Walmart",
-      "x": "Rollback, was $1.32 · Hastings · checked Nov 30"
+      "x": "Rollback, was $1.32 · Hastings · checked Dec 1"
     },
     {
       "c": "dairy",
@@ -3481,14 +3481,14 @@
       "n": "Great Value All-Purpose Enriched Bleached Wheat Flour, 5 lb Bag",
       "p": "From $1.97",
       "s": "Walmart",
-      "x": "Rollback · Hastings & Plainwell · checked Nov 30"
+      "x": "Rollback · Hastings & Plainwell · checked Dec 1"
     },
     {
       "c": "pantry",
       "n": "Miracle Whip Mayo-like Dressing, 30 fl oz Jar",
-      "p": "From $4.93",
+      "p": "$3.97",
       "s": "Walmart",
-      "x": "Rollback · Hastings · checked Nov 30"
+      "x": "Rollback, was $5.76 · Hastings (Plainwell from $4.93) · checked Dec 1"
     },
     {
       "c": "snacks",
@@ -3509,7 +3509,7 @@
       "n": "Dr Pepper Soda, 12 fl oz, 12 Pack Cans",
       "p": "$5.97",
       "s": "Walmart",
-      "x": "Rollback, was $8.42 · Plainwell (Hastings $8.42, no rollback) · checked Nov 30"
+      "x": "Rollback, was $8.42 · Plainwell · checked Dec 1"
     },
     {
       "c": "snacks",
@@ -3530,21 +3530,21 @@
       "n": "Nestle Toll House Milk Chocolate Baking Chips, 11.5 oz Bag",
       "p": "From $3.97",
       "s": "Walmart",
-      "x": "Rollback · Plainwell · checked Nov 30"
+      "x": "Rollback · Hastings & Plainwell · checked Dec 1"
     },
     {
       "c": "pantry",
       "n": "JIFFY Corn Muffin Mix, 8.5 oz Box",
       "p": "$0.50",
       "s": "Walmart",
-      "x": "Rollback, was $0.77 · Hastings & Plainwell · checked Nov 30"
+      "x": "Rollback, was $0.77 · Hastings & Plainwell · checked Dec 1"
     },
     {
       "c": "produce",
       "n": "Fresh Whole Celery, Each",
       "p": "$0.94",
       "s": "Walmart",
-      "x": "was $2.16 · Hastings · checked Nov 30"
+      "x": "was $2.16 · Hastings · checked Dec 1"
     },
     {
       "c": "deli",
@@ -3579,7 +3579,7 @@
       "n": "Pampers Swaddlers Fragrance Free Baby Diapers Size 4, 66 Count",
       "p": "$9.97",
       "s": "Walmart",
-      "x": "Rollback (shown as From $9.97) · Plainwell · checked Nov 30"
+      "x": "Rollback (shown as From $9.97) · Plainwell · checked Dec 1"
     },
     {
       "c": "drinks",
@@ -3594,13 +3594,6 @@
       "p": "from $1.94",
       "s": "Walmart",
       "x": "Rollback · Hastings · checked Nov 28"
-    },
-    {
-      "c": "meat",
-      "n": "73% Lean / 27% Fat Ground Beef, 1 lb Roll",
-      "p": "$4.94",
-      "s": "Walmart",
-      "x": "Rollback, was $6.44 · Plainwell · checked Nov 23"
     },
     {
       "c": "household",
@@ -3618,24 +3611,17 @@
     },
     {
       "c": "produce",
-      "n": "Fresh Green Cabbage, Each",
-      "p": "$2.38",
-      "s": "Walmart",
-      "x": "was $2.68 · Hastings · checked Nov 26"
-    },
-    {
-      "c": "produce",
       "n": "Fresh Cucumber, Each",
       "p": "$0.73",
       "s": "Walmart",
-      "x": "was $0.76 · Hastings · checked Nov 30"
+      "x": "was $0.76 · Hastings · checked Dec 1"
     },
     {
       "c": "produce",
       "n": "Fresh Bulk Yellow Lemons",
       "p": "$0.64",
       "s": "Walmart",
-      "x": "was $0.68 · Hastings · checked Nov 30"
+      "x": "was $0.68 · Hastings · checked Dec 1"
     },
     {
       "c": "produce",
@@ -3663,7 +3649,7 @@
       "n": "Fresh Cantaloupe, Each",
       "p": "$2.88",
       "s": "Walmart",
-      "x": "was $2.97 · Hastings (Plainwell $2.97) · checked Nov 30"
+      "x": "was $2.97 · Hastings (Plainwell $2.97) · checked Dec 1"
     },
     {
       "c": "snacks",
@@ -3677,8 +3663,120 @@
       "n": "Maruchan Ramen Noodle Soup, Chicken Flavor Instant Noodles, 3 oz, pack of 12",
       "p": "$3.58",
       "s": "Walmart",
-      "x": "Rollback, was $4.02 · Plainwell (Hastings was $3.98) · checked Nov 30"
+      "x": "Rollback, was $4.02 · Plainwell (Hastings was $3.98) · checked Dec 1"
+    },
+    {
+      "c": "pantry",
+      "n": "Heinz Tomato Ketchup, 32 oz Bottle",
+      "p": "$3.97",
+      "s": "Walmart",
+      "x": "Rollback, was $5.24 · Hastings · checked Dec 1"
+    },
+    {
+      "c": "pantry",
+      "n": "French's Classic Yellow Mustard, 20 oz Bottle",
+      "p": "$2.17",
+      "s": "Walmart",
+      "x": "Rollback, was $2.78 · Hastings (Plainwell $2.58) · checked Dec 1"
+    },
+    {
+      "c": "pantry",
+      "n": "French's Classic Yellow Mustard, 14 oz Bottle",
+      "p": "$1.68",
+      "s": "Walmart",
+      "x": "Rollback, was $2.18 · Hastings · checked Dec 1"
+    },
+    {
+      "c": "pantry",
+      "n": "Mt. Olive Kosher Dill Pickle Spears, 24 fl oz Jar",
+      "p": "$2.48",
+      "s": "Walmart",
+      "x": "Rollback, was $3.17 · Hastings · checked Dec 1"
+    },
+    {
+      "c": "pantry",
+      "n": "Sweet Baby Ray's Honey Barbecue Sauce, 40 oz",
+      "p": "$3.47",
+      "s": "Walmart",
+      "x": "Rollback, was $3.98 · Hastings · checked Dec 1"
+    },
+    {
+      "c": "pantry",
+      "n": "Sweet Baby Ray's Original BBQ Sauce, 40 oz",
+      "p": "$3.47",
+      "s": "Walmart",
+      "x": "Rollback, was $3.98 · Hastings (Plainwell $4.16) · checked Dec 1"
+    },
+    {
+      "c": "pantry",
+      "n": "Frank's RedHot Buffalo Wings Hot Sauce, 12 fl oz Bottle",
+      "p": "$3.38",
+      "s": "Walmart",
+      "x": "Rollback, was $4.16 · Hastings · checked Dec 1"
+    },
+    {
+      "c": "pantry",
+      "n": "Kraft Real Mayo Mayonnaise, 30 fl oz Jar",
+      "p": "$3.97",
+      "s": "Walmart",
+      "x": "Rollback, was $4.98 · Hastings · checked Dec 1"
+    },
+    {
+      "c": "pantry",
+      "n": "Hunt's Tomato Ketchup, 20 oz Squeeze Bottle",
+      "p": "$1.37",
+      "s": "Walmart",
+      "x": "Rollback, was $1.62 · Hastings (Plainwell $1.67) · checked Dec 1"
+    },
+    {
+      "c": "pantry",
+      "n": "Miracle Whip Mayo-like Dressing, 30 fl oz Jar, 3 pack",
+      "p": "$11.91",
+      "s": "Walmart",
+      "x": "Rollback, was $17.28 · Hastings · checked Dec 1"
+    },
+    {
+      "c": "pantry",
+      "n": "Best Foods Real Mayonnaise, 30 fl oz Jar",
+      "p": "$4.98",
+      "s": "Walmart",
+      "x": "Rollback, was $5.98 · Hastings · checked Dec 1"
+    },
+    {
+      "c": "meat",
+      "n": "Fresh Mega Pack Chicken Wings",
+      "p": "$1.59",
+      "s": "ALDI",
+      "x": "Dec 2–8 ad"
+    },
+    {
+      "c": "pantry",
+      "n": "Chef's Cupboard Condensed Cream of Mushroom",
+      "p": "$0.69",
+      "s": "ALDI",
+      "x": "Dec 2–8 ad"
+    },
+    {
+      "c": "dairy",
+      "n": "Friendly Farms Sour Cream",
+      "p": "$1.75",
+      "s": "ALDI",
+      "x": "Dec 2–8 ad"
+    },
+    {
+      "c": "bakery",
+      "n": "L'Oven Fresh Hawaiian Sweet Rolls",
+      "p": "$1.99",
+      "s": "ALDI",
+      "x": "Dec 2–8 ad"
+    },
+    {
+      "c": "bakery",
+      "n": "Bake House Creations Pie Crusts",
+      "p": "$1.88",
+      "s": "ALDI",
+      "x": "Dec 2–8 ad"
     }
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 }

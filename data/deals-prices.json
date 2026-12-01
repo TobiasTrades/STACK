@@ -2,22 +2,6 @@
   "items": [
     {
       "c": "household",
-      "n": "Venus ComfortGlide 3 White Tea Razor Blade Refills, 4 Count",
-      "p": "$14.98",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 23"
-    },
-    {
-      "c": "household",
-      "n": "Pepto Gas + Bloating Simethicone 250 mg Softgels, 24 Count",
-      "p": "$7.48",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 23 (sold by Walmart.com)"
-    },
-    {
-      "c": "household",
       "n": "Olay Cleansing Melts + Retinol Face Cleanser, 32 count",
       "p": "$9.88",
       "r": 1,
@@ -679,7 +663,63 @@
       "r": 1,
       "s": "Walmart",
       "x": "walmart.com online price checked Nov 30 · was $18.99"
+    },
+    {
+      "c": "household",
+      "n": "Gain Flings Liquid Laundry Detergent, Island Fresh Scent, 16 Count",
+      "p": "$14.19",
+      "r": 1,
+      "s": "Walmart",
+      "x": "walmart.com online price checked Dec 1 · was $16.56 · out of stock online"
+    },
+    {
+      "c": "household",
+      "n": "Prilosec OTC Omeprazole 20mg Acid Reducer, 14 Count",
+      "p": "$10.48",
+      "r": 1,
+      "s": "Walmart",
+      "x": "walmart.com online price checked Dec 1 · out of stock online"
+    },
+    {
+      "c": "household",
+      "n": "Cascade Complete Dishwasher Pods, Lemon, 78 Count",
+      "p": "$19.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "walmart.com online price checked Dec 1 (sold by Walmart.com)"
+    },
+    {
+      "c": "household",
+      "n": "Gillette Antiperspirant and Deodorant for Men, Clear Gel, Cool Wave, 2.85 oz",
+      "p": "$4.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "walmart.com online price checked Dec 1 (sold by Walmart.com)"
+    },
+    {
+      "c": "household",
+      "n": "Herbal Essences Classics Hydrate Coconut Water & Jasmine Shampoo 13.5 fl oz",
+      "p": "$6.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "walmart.com online price checked Dec 1 (sold by Walmart.com)"
+    },
+    {
+      "c": "household",
+      "n": "Puffs Plus Lotion Facial Tissues, 4 Family Boxes, 124 tissues per box",
+      "p": "$6.98",
+      "r": 1,
+      "s": "Walmart",
+      "x": "walmart.com online price checked Dec 1 (sold by Walmart.com) · low stock"
+    },
+    {
+      "c": "household",
+      "n": "Puffs Plus Lotion Facial Tissue, 4 Mega Cube Boxes, 72 tissues per box",
+      "p": "$5.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "walmart.com online price checked Dec 1 · was $6.98"
     }
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 }

@@ -1,61 +1,19 @@
 {
   "chains": {
     "Sam's Club": {
-      "from": "2026-11-30",
+      "from": "2026-12-01",
       "note": "Instant Savings come off automatically at the register — no coupon needed. Membership required. Sam's Club doesn't take manufacturer coupons. The Oct 28–Nov 29 book has ended; items marked Dec 2–29 are from the December book.",
-      "src": "samsclub.com savings pages (Nov 30); Krazy Coupon Lady December book list (Dec 2–29)",
+      "src": "samsclub.com savings pages (Dec 1); Krazy Coupon Lady December book list (Dec 2–29)",
       "to": "2026-12-29"
     }
   },
   "items": [
     {
-      "c": "drinks",
-      "n": "Green Mountain Breakfast Blend K-Cup Pods, 80 ct.",
-      "p": "$34.98",
-      "s": "Sam's Club",
-      "x": "reg. $42.98 · Instant Savings, ends Nov 30"
-    },
-    {
-      "c": "drinks",
-      "n": "Green Mountain Nantucket Blend K-Cup Pods, 80 ct.",
-      "p": "$34.98",
-      "s": "Sam's Club",
-      "x": "reg. $42.98 · Instant Savings, ends Nov 30"
-    },
-    {
-      "c": "drinks",
-      "n": "Newman's Own Organics Special Blend K-Cup Pods, 80 ct.",
-      "p": "$36.98",
-      "s": "Sam's Club",
-      "x": "reg. $44.98 · Instant Savings, ends Nov 30"
-    },
-    {
-      "c": "drinks",
-      "n": "Caribou Blend K-Cup Pods, 80 ct.",
-      "p": "$36.98",
-      "s": "Sam's Club",
-      "x": "reg. $44.98 · Instant Savings, ends Nov 30"
-    },
-    {
-      "c": "drinks",
-      "n": "Krispy Kreme Classic Coffee Pods, 80 ct.",
-      "p": "$36.98",
-      "s": "Sam's Club",
-      "x": "reg. $44.98 · Instant Savings, ends Nov 30"
-    },
-    {
-      "c": "drinks",
-      "n": "Crowd Pleaser Variety Pack Coffee Pods, 80 ct.",
-      "p": "$35.98",
-      "s": "Sam's Club",
-      "x": "reg. $43.98 · Instant Savings, ends Nov 30"
-    },
-    {
       "c": "snacks",
       "n": "PopCorners White Cheddar Popped-Corn Snack, 18 oz.",
-      "p": "$5.98",
+      "p": "$6.38",
       "s": "Sam's Club",
-      "x": "reg. $6.98 · Instant Savings, ends Dec 4 · out of stock online"
+      "x": "reg. $7.38 · Instant Savings, ends Dec 4 · out of stock online"
     },
     {
       "c": "pantry",
@@ -226,82 +184,96 @@
       "x": "reg. $9.48 · Instant Savings, Dec 2–29"
     },
     {
-      "c": "bakery",
-      "n": "Member's Mark All Butter Sandwich Croissants, 12 ct.",
-      "p": "$4.96",
-      "s": "Sam's Club",
-      "x": "reg. $5.96 · Instant Savings (shown on samsclub.com Nov 30; no end date shown)"
-    },
-    {
-      "c": "snacks",
-      "n": "Nature Valley Peanut Butter Dark Chocolate Protein Chewy Bars, 30 ct.",
-      "p": "$11.98",
-      "s": "Sam's Club",
-      "x": "reg. $14.98 · Instant Savings (shown on samsclub.com Nov 30; no end date shown)"
-    },
-    {
-      "c": "snacks",
-      "n": "DJ&A Veggie Crisps Original, 8.8 oz.",
-      "p": "$6.28",
-      "s": "Sam's Club",
-      "x": "reg. $7.78 · Instant Savings (shown on samsclub.com Nov 30; no end date shown)"
-    },
-    {
-      "c": "snacks",
-      "n": "ACT II Butter Lovers Microwave Popcorn, 2.75 oz., 32 pk.",
-      "p": "$8.98",
-      "s": "Sam's Club",
-      "x": "reg. $9.98 · Instant Savings (shown on samsclub.com Nov 30; no end date shown)"
-    },
-    {
-      "c": "snacks",
-      "n": "Chex Mix Traditional Savory Snack Mix, 40 oz.",
-      "p": "$6.98",
-      "s": "Sam's Club",
-      "x": "reg. $7.98 · Instant Savings (shown on samsclub.com Nov 30; no end date shown)"
-    },
-    {
       "c": "pantry",
       "n": "Campbell's Cream of Mushroom Soup, 10.5 oz., 8 pk.",
       "p": "$7.98",
       "s": "Sam's Club",
-      "x": "reg. $8.98 · Instant Savings (shown on samsclub.com Nov 30; no end date shown)"
+      "x": "reg. $8.98 · Instant Savings, ends Dec 27"
+    },
+    {
+      "c": "deli",
+      "n": "Member's Mark Broccoli Cheddar Soup, 32 oz., 2 pk.",
+      "p": "$7.96",
+      "s": "Sam's Club",
+      "x": "reg. $8.96 · Instant Savings, ends Jan 25"
+    },
+    {
+      "c": "deli",
+      "n": "Member's Mark Tomato Basil Soup, 32 oz. tubs, 2 pk.",
+      "p": "$8.86",
+      "s": "Sam's Club",
+      "x": "reg. $9.86 · Instant Savings, ends Jan 25"
+    },
+    {
+      "c": "deli",
+      "n": "Member's Mark Shrimp and Corn Chowder, 24 oz., 2 pk.",
+      "p": "$9.47",
+      "s": "Sam's Club",
+      "x": "reg. $10.47 · Instant Savings, ends Jan 25"
+    },
+    {
+      "c": "deli",
+      "n": "Member's Mark Creamy Chicken and Wild Rice Soup, 24 oz., 2 pk.",
+      "p": "$8.87",
+      "s": "Sam's Club",
+      "x": "reg. $9.87 · Instant Savings, ends Jan 25"
+    },
+    {
+      "c": "deli",
+      "n": "Member's Mark Lobster Bisque",
+      "p": "$9.47",
+      "s": "Sam's Club",
+      "x": "reg. $10.47 · Instant Savings, ends Jan 25"
+    },
+    {
+      "c": "deli",
+      "n": "Member's Mark Lasagna Soup with Beef & Pork, 48 oz., 2 pk.",
+      "p": "$10.87",
+      "s": "Sam's Club",
+      "x": "reg. $11.87 · Instant Savings, ends Jan 25"
     },
     {
       "c": "pantry",
-      "n": "StarKist Chunk Light Tuna in Oil, 5 oz., 12 pk.",
-      "p": "$9.98",
+      "n": "Wholesome Organic Cane Sugar, 6 lbs.",
+      "p": "$7.88",
       "s": "Sam's Club",
-      "x": "reg. $10.98 · Instant Savings (shown on samsclub.com Nov 30; no end date shown)"
+      "x": "reg. $8.88 · Instant Savings, ends Dec 1"
     },
     {
-      "c": "produce",
-      "n": "GoVerden Perfectly Ripe Avocado 2 oz. cups, 16 ct.",
-      "p": "$7.98",
+      "c": "pantry",
+      "n": "Nielsen-Massey Gourmet Pure Vanilla Extract, 8 fl. oz.",
+      "p": "$17.98",
       "s": "Sam's Club",
-      "x": "reg. $8.98 · Instant Savings (shown on samsclub.com Nov 30; no end date shown)"
+      "x": "reg. $22.98 · Instant Savings, ends Dec 1"
     },
     {
-      "c": "snacks",
-      "n": "Mars Minis & Fun Size Chocolate Candy, Variety Pack, 145 pcs.",
-      "p": "$22.68",
+      "c": "pantry",
+      "n": "Nielsen-Massey Gourmet Pure Vanilla Bean Paste, 8 fl. oz.",
+      "p": "$23.98",
       "s": "Sam's Club",
-      "x": "reg. $23.48 · Instant Savings (shown on samsclub.com Nov 30; no end date shown)"
+      "x": "reg. $28.98 · Instant Savings, ends Dec 1"
     },
     {
       "c": "household",
-      "n": "Glad ForceFlex Tall Kitchen Drawstring Trash Bags, Gain Original with Febreze, 13 Gallon, 160 ct.",
-      "p": "$17.98",
+      "n": "Marathon Multifold 1-Ply White Paper Towels, 16 pks., 250 towels/pk",
+      "p": "$32.98",
       "s": "Sam's Club",
-      "x": "reg. $19.98 · Instant Savings (shown on samsclub.com Nov 30; no end date shown)"
+      "x": "reg. $33.98 · Instant Savings (no end date shown, Dec 1)"
     },
     {
-      "c": "dairy",
-      "n": "Kerrygold Salted Irish Butter Sticks, 4 oz., 6 pk.",
-      "p": "$11.22",
+      "c": "household",
+      "n": "Marathon Centerpull Premium 1-Ply White Paper Towels, 6 rolls, 300 sheets/roll",
+      "p": "$38.88",
       "s": "Sam's Club",
-      "x": "reg. $12.22 · Instant Savings (shown on samsclub.com Nov 30; no end date shown)"
+      "x": "reg. $40.98 · Instant Savings (no end date shown, Dec 1)"
+    },
+    {
+      "c": "household",
+      "n": "Febreze PLUG Holiday Air Freshener, 1 Warmer + 5 Refills",
+      "p": "$15.91",
+      "s": "Sam's Club",
+      "x": "reg. $19.98 · Instant Savings (no end date shown, Dec 1)"
     }
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 }
