@@ -2,8 +2,8 @@
   "chains": {
     "Sam's Club": {
       "from": "2026-12-01",
-      "note": "Instant Savings come off automatically at the register — no coupon needed. Membership required. Sam's Club doesn't take manufacturer coupons. The Oct 28–Nov 29 book has ended; items marked Dec 2–29 are from the December book.",
-      "src": "samsclub.com savings pages (Dec 1); Krazy Coupon Lady December book list (Dec 2–29)",
+      "note": "Instant Savings come off automatically at the register — no coupon needed. Membership required. Sam's Club doesn't take manufacturer coupons. December book runs Dec 2–29; items marked 'no was price shown' are prices on Sam's Instant Savings page without a listed regular price.",
+      "src": "samsclub.com savings pages (Dec 2); Krazy Coupon Lady December book list (Dec 2–29)",
       "to": "2026-12-29"
     }
   },
@@ -13,7 +13,7 @@
       "n": "PopCorners White Cheddar Popped-Corn Snack, 18 oz.",
       "p": "$6.38",
       "s": "Sam's Club",
-      "x": "reg. $7.38 · Instant Savings, ends Dec 4 · out of stock online"
+      "x": "reg. $7.38 · Instant Savings, ends Dec 4"
     },
     {
       "c": "pantry",
@@ -233,47 +233,271 @@
       "x": "reg. $11.87 · Instant Savings, ends Jan 25"
     },
     {
-      "c": "pantry",
-      "n": "Wholesome Organic Cane Sugar, 6 lbs.",
-      "p": "$7.88",
-      "s": "Sam's Club",
-      "x": "reg. $8.88 · Instant Savings, ends Dec 1"
-    },
-    {
-      "c": "pantry",
-      "n": "Nielsen-Massey Gourmet Pure Vanilla Extract, 8 fl. oz.",
-      "p": "$17.98",
-      "s": "Sam's Club",
-      "x": "reg. $22.98 · Instant Savings, ends Dec 1"
-    },
-    {
-      "c": "pantry",
-      "n": "Nielsen-Massey Gourmet Pure Vanilla Bean Paste, 8 fl. oz.",
-      "p": "$23.98",
-      "s": "Sam's Club",
-      "x": "reg. $28.98 · Instant Savings, ends Dec 1"
-    },
-    {
       "c": "household",
       "n": "Marathon Multifold 1-Ply White Paper Towels, 16 pks., 250 towels/pk",
       "p": "$32.98",
       "s": "Sam's Club",
-      "x": "reg. $33.98 · Instant Savings (no end date shown, Dec 1)"
+      "x": "reg. $33.98 · Instant Savings (no end date shown, checked Dec 2)"
     },
     {
       "c": "household",
       "n": "Marathon Centerpull Premium 1-Ply White Paper Towels, 6 rolls, 300 sheets/roll",
       "p": "$38.88",
       "s": "Sam's Club",
-      "x": "reg. $40.98 · Instant Savings (no end date shown, Dec 1)"
+      "x": "reg. $40.98 · Instant Savings (no end date shown, checked Dec 2)"
     },
     {
       "c": "household",
       "n": "Febreze PLUG Holiday Air Freshener, 1 Warmer + 5 Refills",
       "p": "$15.91",
       "s": "Sam's Club",
-      "x": "reg. $19.98 · Instant Savings (no end date shown, Dec 1)"
+      "x": "reg. $19.98 · Instant Savings (no end date shown, checked Dec 2)"
+    },
+    {
+      "c": "snacks",
+      "n": "PopCorners Sweet & Salty Kettle Corn Popped-Corn Snack, 18 oz.",
+      "p": "$5.98",
+      "s": "Sam's Club",
+      "x": "reg. $6.98 · Instant Savings, ends Dec 4"
+    },
+    {
+      "c": "meat",
+      "n": "Member's Mark Real Crumbled Bacon, 20 oz.",
+      "p": "$8.98",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "pantry",
+      "n": "Member's Mark Chicken Broth, 32 oz., 6 pk.",
+      "p": "$7.98",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "dairy",
+      "n": "Member's Mark Grated Parmesan Cheese, 24 oz.",
+      "p": "$7.48",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "deli",
+      "n": "Member's Mark Yukon Gold Mashed Potatoes, 32 oz. each, 2 ct.",
+      "p": "$7.87",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "deli",
+      "n": "Member's Mark Loaded Baked Potato Soup, 32 oz., 2 pk.",
+      "p": "$8.54",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "household",
+      "n": "Member's Mark Ultra Premium 3-Ply White Dinner Napkins, 4 pks., 80/pk.",
+      "p": "$12.64",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "household",
+      "n": "Reynolds Kitchens Slow Cooker Liners, 24 ct.",
+      "p": "$10.48",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "household",
+      "n": "Cascade Platinum Plus ActionPacs, Fresh, 82 ct.",
+      "p": "$24.98",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "pantry",
+      "n": "Del Monte Cut Green Beans, 14.5 oz., 8 pk.",
+      "p": "$8.42",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "household",
+      "n": "Downy Unstopables Scent Booster Beads, Fresh, 39.9 oz",
+      "p": "$19.98",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "household",
+      "n": "Member's Mark Half Size Aluminum Steam Table Pans, 30 ct.",
+      "p": "$12.88",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "dairy",
+      "n": "Pillsbury Cinnamon Rolls with Cinnabon Icing, 13 oz., 4 pk.",
+      "p": "$8.83",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "household",
+      "n": "Lysol Disinfectant Spray, Crisp Linen, 19 oz., 3 pk.",
+      "p": "$15.98",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "household",
+      "n": "Downy Liquid Fabric Softener, April Fresh, 150 fl. oz.",
+      "p": "$13.98",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "household",
+      "n": "Ziploc Sandwich Bags, 580 ct.",
+      "p": "$12.98",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "pantry",
+      "n": "NuTrail Keto Nut Granola, Cinnamon Pecan, 22 oz.",
+      "p": "$14.28",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "household",
+      "n": "Bounce Dryer Sheets, Outdoor Fresh, 400 ct.",
+      "p": "$11.72",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "household",
+      "n": "Gain + Oxi Liquid Laundry Detergent, 170 fl. oz. (159 loads)",
+      "p": "$19.98",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "pantry",
+      "n": "Wendy's Chili With Beans, 15 oz., 6 pk.",
+      "p": "$21.98",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "household",
+      "n": "Tide Liquid Laundry Detergent, Original, 170 fl. oz. (152 loads)",
+      "p": "$24.98",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "pantry",
+      "n": "Del Monte Golden Sweet Whole Kernel Corn, 15.25 oz., 8 pk.",
+      "p": "$8.42",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "drinks",
+      "n": "Swiss Miss Milk Chocolate Hot Cocoa Mix, 50 ct.",
+      "p": "$9.68",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "drinks",
+      "n": "Starbucks Pike Place K-Cup Pods, 72 ct.",
+      "p": "$44.98",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "household",
+      "n": "Tide Power PODS + Ultra OXI, 72 ct.",
+      "p": "$25.48",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "snacks",
+      "n": "M&M'S Peanut Milk Chocolate Candy, 62 oz.",
+      "p": "$16.98",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "household",
+      "n": "Ziploc Gallon Freezer Bags, 152 ct.",
+      "p": "$16.48",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "pantry",
+      "n": "Gold Medal All Purpose Flour, 12 lb",
+      "p": "$6.72",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "household",
+      "n": "Downy Light Scent Booster Beads, Ocean Mist, 39.9 oz",
+      "p": "$19.98",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "pantry",
+      "n": "PAM Original Cooking Spray, 12 oz., 2 pk.",
+      "p": "$7.48",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "household",
+      "n": "Reynolds Kitchens Parchment Air Fryer Liners, 150 ct.",
+      "p": "$9.98",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "household",
+      "n": "Bounce Pet Hair & Lint Guard Mega Dryer Sheets, 210 ct.",
+      "p": "$12.98",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "snacks",
+      "n": "Rice Krispies Treats Original, 25 ct.",
+      "p": "$9.48",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "pantry",
+      "n": "Hellmann's Real Mayonnaise, 64 fl. oz.",
+      "p": "$9.98",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
+    },
+    {
+      "c": "pantry",
+      "n": "Hidden Valley Original Ranch Dressing & Seasoning Mix, 16 oz.",
+      "p": "$8.98",
+      "s": "Sam's Club",
+      "x": "Instant Savings page price, checked Dec 2 (no was price shown)"
     }
   ],
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }

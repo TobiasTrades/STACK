@@ -2,115 +2,11 @@
   "items": [
     {
       "c": "household",
-      "n": "Olay Cleansing Melts + Retinol Face Cleanser, 32 count",
-      "p": "$9.88",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 24"
-    },
-    {
-      "c": "household",
-      "n": "Old Spice Super Hydration Body Wash for Men, Gentleman's Blend, Vanilla + Shea Butter, 20 fl oz",
-      "p": "$12.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 24"
-    },
-    {
-      "c": "household",
-      "n": "Oral-B Kid's Electric Rechargeable Toothbrush with Charger for Ages 3+, Extra Soft Bristles",
-      "p": "$24.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 24"
-    },
-    {
-      "c": "household",
       "n": "Dawn Ultra Dishwashing Liquid Dish Soap, Original Scent, 18 fl oz",
       "p": "$2.94",
       "r": 1,
       "s": "Walmart",
       "x": "walmart.com online price checked Nov 25 (sold by Walmart.com)"
-    },
-    {
-      "c": "household",
-      "n": "Tide Liquid Detergent 92–105 oz, Tide PODS 57 ct or Power PODS 32 ct",
-      "p": "$11.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Nov 27–Dec 1 · checked Nov 25"
-    },
-    {
-      "c": "household",
-      "n": "Old Spice or Secret Deodorant 2.6–3.4 oz",
-      "p": "$6.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Nov 27–Dec 1 · checked Nov 25"
-    },
-    {
-      "c": "household",
-      "n": "Charmin Bath Tissue 6 mega rolls or Bounty Paper Towels 2 mega rolls",
-      "p": "$6.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Nov 27–Dec 1 · checked Nov 25"
-    },
-    {
-      "c": "household",
-      "n": "Bounty Paper Towels 6 mega or 8 triple rolls",
-      "p": "$19.49",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Nov 27–Dec 1 · checked Nov 25"
-    },
-    {
-      "c": "household",
-      "n": "Cottonelle Bath Tissue 12 mega rolls, Flushable Wipes 8 pk or Viva Paper Towels 6 double rolls",
-      "p": "$9.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Nov 27–Dec 1 · checked Nov 25"
-    },
-    {
-      "c": "household",
-      "n": "Olay Super Serum Body Wash 20 oz",
-      "p": "$9.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Nov 27–Dec 1 · checked Nov 25"
-    },
-    {
-      "c": "household",
-      "n": "Dove Body Wash 20 oz or Body Scrub 15 oz",
-      "p": "$7.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Nov 27–Dec 1 · checked Nov 25"
-    },
-    {
-      "c": "household",
-      "n": "Old Spice The Spice Alchemist Hand or Body Lotion 20 oz",
-      "p": "$9.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Nov 27–Dec 1 · checked Nov 25"
-    },
-    {
-      "c": "pantry",
-      "n": "Hellmann's Mayonnaise 30 oz",
-      "p": "$4.49",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Nov 27–Dec 1 · checked Nov 25"
-    },
-    {
-      "c": "pantry",
-      "n": "Knorr Pasta or Rice Side 4–5.7 oz",
-      "p": "$1.00",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Nov 27–Dec 1 · checked Nov 25"
     },
     {
       "c": "household",
@@ -719,7 +615,79 @@
       "r": 1,
       "s": "Walmart",
       "x": "walmart.com online price checked Dec 1 · was $6.98"
+    },
+    {
+      "c": "household",
+      "n": "Palmolive Ultra Strength Liquid Dish Soap, 20 fl oz",
+      "p": "$2.68",
+      "r": 1,
+      "s": "Walmart",
+      "x": "walmart.com online price checked Dec 2 (sold by Walmart.com)"
+    },
+    {
+      "c": "household",
+      "n": "Lysol Laundry Sanitizer, Crisp Linen, 41 fl oz",
+      "p": "$7.47",
+      "r": 1,
+      "s": "Walmart",
+      "x": "walmart.com online price checked Dec 2 (sold by Walmart.com)"
+    },
+    {
+      "c": "household",
+      "n": "Tide Liquid Detergent, Pods, Power Pods or evo (select sizes)",
+      "p": "$11.99",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 2–8"
+    },
+    {
+      "c": "household",
+      "n": "Cascade Action Pacs (select sizes)",
+      "p": "$12.99",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 2–8"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Bath Tissue or Bounty Paper Towels (select sizes)",
+      "p": "$6.99",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 2–8"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Essentials Bath Tissue (select sizes)",
+      "p": "$6.79",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 2–8"
+    },
+    {
+      "c": "household",
+      "n": "Cottonelle Bath Tissue (select sizes)",
+      "p": "$6.99",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 2–8"
+    },
+    {
+      "c": "household",
+      "n": "Kleenex Facial Tissue, 4 pk",
+      "p": "$6.49",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 2–8"
+    },
+    {
+      "c": "household",
+      "n": "Brawny Paper Towels (select sizes)",
+      "p": "$5.99",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 2–8"
     }
   ],
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }
