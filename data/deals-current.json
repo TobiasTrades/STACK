@@ -31,7 +31,7 @@
       "to": "2026-12-08"
     },
     "Walmart": {
-      "from": "2026-12-02",
+      "from": "2026-12-03",
       "note": "Walmart doesn't publish a weekly ad. These are rollbacks its store pages showed on the date checked; prices change without notice.",
       "src": "walmart.com store pages",
       "to": ""
@@ -1776,13 +1776,6 @@
     },
     {
       "c": "produce",
-      "n": "Fresh Mandarin Oranges, 3 lb Bag",
-      "p": "$4.33",
-      "s": "Walmart",
-      "x": "Rollback, was $4.97 · Hastings & Plainwell · checked Dec 2"
-    },
-    {
-      "c": "produce",
       "n": "Fresh Whole Russet Potatoes, 5 lb Bag",
       "p": "$2.47",
       "s": "Walmart",
@@ -1796,53 +1789,11 @@
       "x": "Rollback, was $1.32 · Hastings · checked Dec 1"
     },
     {
-      "c": "dairy",
-      "n": "Pillsbury Crescent Rolls, Original, Value 2-Pack, 16 Rolls, 16 oz",
-      "p": "$4.46",
-      "s": "Walmart",
-      "x": "Rollback, was $4.96 · Hastings & Plainwell · checked Nov 26"
-    },
-    {
       "c": "pantry",
       "n": "Great Value All-Purpose Enriched Bleached Wheat Flour, 5 lb Bag",
       "p": "From $1.97",
       "s": "Walmart",
       "x": "Rollback · Plainwell · checked Dec 2"
-    },
-    {
-      "c": "pantry",
-      "n": "Miracle Whip Mayo-like Dressing, 30 fl oz Jar",
-      "p": "$3.97",
-      "s": "Walmart",
-      "x": "Rollback, was $5.76 · Hastings (Plainwell from $4.93) · checked Dec 1"
-    },
-    {
-      "c": "snacks",
-      "n": "Doritos Nacho Cheese Tortilla Chips, 9.25 oz Bag",
-      "p": "$3.97",
-      "s": "Walmart",
-      "x": "Rollback, was $4.48 · Hastings · checked Dec 2"
-    },
-    {
-      "c": "snacks",
-      "n": "Doritos Nacho Cheese Tortilla Chips, Party Size, 14.5 oz Bag",
-      "p": "$4.94",
-      "s": "Walmart",
-      "x": "Rollback, was $5.94 · Hastings · checked Dec 2"
-    },
-    {
-      "c": "drinks",
-      "n": "Dr Pepper Soda, 12 fl oz, 12 Pack Cans",
-      "p": "$5.97",
-      "s": "Walmart",
-      "x": "Rollback, was $8.42 · Plainwell · checked Dec 1"
-    },
-    {
-      "c": "snacks",
-      "n": "Fruit Roll-Ups, Fruit by the Foot, Gushers Fruit Flavored Snacks (16 Pouches)",
-      "p": "$4.97",
-      "s": "Walmart",
-      "x": "Rollback, was $5.78 · Hastings · checked Dec 2"
     },
     {
       "c": "dairy",
@@ -1894,20 +1845,6 @@
       "x": "Rollback (shown as From $9.97) · Plainwell · checked Dec 1"
     },
     {
-      "c": "drinks",
-      "n": "Dr Pepper Soda Pop, 7.5 fl oz, 10 Pack Cans",
-      "p": "$4.97",
-      "s": "Walmart",
-      "x": "Rollback, was $6.52 · Hastings · checked Nov 28"
-    },
-    {
-      "c": "snacks",
-      "n": "Great Value Honey Graham Crackers, 14.4 oz, 3 Count",
-      "p": "from $1.94",
-      "s": "Walmart",
-      "x": "Rollback · Hastings · checked Nov 28"
-    },
-    {
       "c": "household",
       "n": "Dr. Brown's Natural Flow Anti-Colic Options+ Narrow Baby Bottle, 4oz, Slow Flow, 3 Pack",
       "p": "$16.97",
@@ -1916,24 +1853,10 @@
     },
     {
       "c": "produce",
-      "n": "Fresh Yellow Petite Potatoes, 1.5 lb Bag",
-      "p": "$2.75",
-      "s": "Walmart",
-      "x": "was $3.74 · Hastings · checked Nov 26"
-    },
-    {
-      "c": "produce",
       "n": "Fresh Cucumber, Each",
       "p": "$0.73",
       "s": "Walmart",
       "x": "was $0.76 · Hastings · checked Dec 1"
-    },
-    {
-      "c": "produce",
-      "n": "Fresh Bulk Yellow Lemons",
-      "p": "$0.64",
-      "s": "Walmart",
-      "x": "was $0.68 · Hastings · checked Dec 1"
     },
     {
       "c": "produce",
@@ -1957,25 +1880,11 @@
       "x": "Rollback, was $12.40 · Plainwell · checked Nov 29"
     },
     {
-      "c": "produce",
-      "n": "Fresh Cantaloupe, Each",
-      "p": "$2.88",
-      "s": "Walmart",
-      "x": "was $2.97 · Hastings (Plainwell $2.97) · checked Dec 1"
-    },
-    {
       "c": "snacks",
       "n": "Doritos Cool Ranch Tortilla Chips, 9.25 oz Bag",
       "p": "$3.97",
       "s": "Walmart",
       "x": "Rollback, was $4.48 · Plainwell · checked Nov 30"
-    },
-    {
-      "c": "pantry",
-      "n": "Maruchan Ramen Noodle Soup, Chicken Flavor Instant Noodles, 3 oz, pack of 12",
-      "p": "$3.58",
-      "s": "Walmart",
-      "x": "Rollback, was $4.02 · Plainwell · checked Dec 2"
     },
     {
       "c": "pantry",
@@ -1986,38 +1895,10 @@
     },
     {
       "c": "pantry",
-      "n": "French's Classic Yellow Mustard, 20 oz Bottle",
-      "p": "$2.17",
-      "s": "Walmart",
-      "x": "Rollback, was $2.78 · Hastings (Plainwell $2.58) · checked Dec 1"
-    },
-    {
-      "c": "pantry",
-      "n": "French's Classic Yellow Mustard, 14 oz Bottle",
-      "p": "$1.68",
-      "s": "Walmart",
-      "x": "Rollback, was $2.18 · Hastings · checked Dec 1"
-    },
-    {
-      "c": "pantry",
-      "n": "Mt. Olive Kosher Dill Pickle Spears, 24 fl oz Jar",
-      "p": "$2.48",
-      "s": "Walmart",
-      "x": "Rollback, was $3.17 · Hastings · checked Dec 1"
-    },
-    {
-      "c": "pantry",
       "n": "Sweet Baby Ray's Honey Barbecue Sauce, 40 oz",
       "p": "$3.47",
       "s": "Walmart",
       "x": "Rollback, was $3.98 · Hastings · checked Dec 1"
-    },
-    {
-      "c": "pantry",
-      "n": "Sweet Baby Ray's Original BBQ Sauce, 40 oz",
-      "p": "$3.47",
-      "s": "Walmart",
-      "x": "Rollback, was $3.98 · Hastings (Plainwell $4.16) · checked Dec 1"
     },
     {
       "c": "pantry",
@@ -2032,13 +1913,6 @@
       "p": "$3.97",
       "s": "Walmart",
       "x": "Rollback, was $4.98 · Hastings · checked Dec 1"
-    },
-    {
-      "c": "pantry",
-      "n": "Hunt's Tomato Ketchup, 20 oz Squeeze Bottle",
-      "p": "$1.37",
-      "s": "Walmart",
-      "x": "Rollback, was $1.62 · Hastings (Plainwell $1.67) · checked Dec 1"
     },
     {
       "c": "pantry",
@@ -3763,7 +3637,84 @@
       "n": "Assorted Candy, 3-5.7 oz",
       "p": "$1.99",
       "s": "Save A Lot"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Mandarin Oranges, 3 lb Bag",
+      "p": "$4.33",
+      "s": "Walmart",
+      "x": "Rollback, was $4.97 · Hastings & Plainwell · checked Dec 3"
+    },
+    {
+      "c": "pantry",
+      "n": "Maruchan Ramen Noodle Soup, Chicken Flavor Instant Noodles, 3 oz, pack of 12",
+      "p": "$3.58",
+      "s": "Walmart",
+      "x": "Rollback, was $4.02 · Plainwell (Hastings was $3.98) · checked Dec 3"
+    },
+    {
+      "c": "snacks",
+      "n": "Doritos Nacho Cheese Tortilla Chips, 9.25 oz Bag",
+      "p": "$3.97",
+      "s": "Walmart",
+      "x": "Rollback, was $4.48 · Hastings & Plainwell · checked Dec 3"
+    },
+    {
+      "c": "snacks",
+      "n": "Doritos Nacho Cheese Tortilla Chips, Party Size, 14.5 oz Bag",
+      "p": "$4.94",
+      "s": "Walmart",
+      "x": "Rollback, was $5.94 · Hastings & Plainwell · checked Dec 3"
+    },
+    {
+      "c": "snacks",
+      "n": "Fruit Roll-Ups, Fruit by the Foot, Gushers Fruit Flavored Snacks (16 Pouches)",
+      "p": "$4.97",
+      "s": "Walmart",
+      "x": "Rollback, was $5.78 · Hastings & Plainwell · checked Dec 3"
+    },
+    {
+      "c": "drinks",
+      "n": "Dr Pepper Soda, 12 fl oz, 12 Pack Cans",
+      "p": "$5.97",
+      "s": "Walmart",
+      "x": "Rollback, was $8.42 · Plainwell (Hastings $8.42) · checked Dec 3"
+    },
+    {
+      "c": "drinks",
+      "n": "Dr Pepper Soda Pop, 7.5 fl oz, 10 Pack Cans",
+      "p": "$4.97",
+      "s": "Walmart",
+      "x": "Rollback, was $6.52 · Hastings · checked Dec 3"
+    },
+    {
+      "c": "snacks",
+      "n": "Great Value Honey Graham Crackers, 14.4 oz, 3 Count",
+      "p": "From $1.94",
+      "s": "Walmart",
+      "x": "Rollback · Plainwell · checked Dec 3"
+    },
+    {
+      "c": "pantry",
+      "n": "Miracle Whip Mayo-like Dressing, 30 fl oz Jar",
+      "p": "From $4.93",
+      "s": "Walmart",
+      "x": "Rollback · Hastings & Plainwell · checked Dec 3"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Cantaloupe, Each",
+      "p": "$2.88",
+      "s": "Walmart",
+      "x": "was $2.97 · Hastings (Plainwell $2.97) · checked Dec 3"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Bulk Yellow Lemons",
+      "p": "$0.64",
+      "s": "Walmart",
+      "x": "was $0.68 · Hastings · checked Dec 3"
     }
   ],
-  "updated": "2026-12-02"
+  "updated": "2026-12-03"
 }

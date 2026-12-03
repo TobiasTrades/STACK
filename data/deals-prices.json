@@ -2,14 +2,6 @@
   "items": [
     {
       "c": "household",
-      "n": "Dawn Ultra Dishwashing Liquid Dish Soap, Original Scent, 18 fl oz",
-      "p": "$2.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 25 (sold by Walmart.com)"
-    },
-    {
-      "c": "household",
       "n": "Pantene Pro-V Daily Conditioner Moisture Renewal, All Hair Types, 9.0 fl oz",
       "p": "$4.97",
       "r": 1,
@@ -482,14 +474,6 @@
     },
     {
       "c": "household",
-      "n": "Secret Invisible Solid Antiperspirant Deodorant, Powder Fresh, 2.6 oz",
-      "p": "$4.47",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 29"
-    },
-    {
-      "c": "household",
       "n": "Bounty Essentials Paper Towels Select-A-Size, 2 Triple Rolls, White, 162 Sheets Per Roll",
       "p": "$5.12",
       "r": 1,
@@ -687,7 +671,47 @@
       "r": 1,
       "s": "Meijer",
       "x": "Meijer ad sale price Dec 2–8"
+    },
+    {
+      "c": "household",
+      "n": "Secret Outlast Antiperspirant Deodorant for Women, Invisible Solid, Completely Clean, 2.6 oz",
+      "p": "$7.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 3 (sold by Walmart.com) · low stock"
+    },
+    {
+      "c": "household",
+      "n": "Secret Outlast Antiperspirant Deodorant for Women, Invisible Solid, Completely Clean, 2.6 oz, Twin Pack",
+      "p": "$11.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 3 (sold by Walmart.com)"
+    },
+    {
+      "c": "household",
+      "n": "Secret Invisible Solid Antiperspirant Deodorant Stick, Powder Fresh, 2.6 oz",
+      "p": "$4.47",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 3 (sold by Walmart.com)"
+    },
+    {
+      "c": "household",
+      "n": "Gain Flings 3-in-1 Oxi Boost and Febreze Laundry Detergent Pacs, Original Scent, 14 Count",
+      "p": "$3.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 3 · delivery out of stock, pickup check store"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Platinum Dish Soap Liquid, Fresh Rain, 32.7 oz",
+      "p": "$4.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "reg. $5.94 · shelf price checked Dec 3 · delivery out of stock, pickup check store"
     }
   ],
-  "updated": "2026-12-02"
+  "updated": "2026-12-03"
 }
