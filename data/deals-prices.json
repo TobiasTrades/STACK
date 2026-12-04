@@ -2,94 +2,6 @@
   "items": [
     {
       "c": "household",
-      "n": "Pantene Pro-V Daily Conditioner Moisture Renewal, All Hair Types, 9.0 fl oz",
-      "p": "$4.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 26"
-    },
-    {
-      "c": "household",
-      "n": "Pantene Pro-V Heat Primer Thermal Heat Protectant Spray, 7.2 fl oz",
-      "p": "$6.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 26"
-    },
-    {
-      "c": "household",
-      "n": "Pantene Volume and Body Mousse, 6.6 fl oz",
-      "p": "$7.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 26"
-    },
-    {
-      "c": "household",
-      "n": "Pantene Pro-V Volume Shampoo and Conditioner Set 10.4 fl oz + 9.0 fl oz",
-      "p": "$8.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 26"
-    },
-    {
-      "c": "household",
-      "n": "Pantene Pro-V Shampoo Daily Moisture Renewal, 27.7 oz",
-      "p": "$9.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 26"
-    },
-    {
-      "c": "household",
-      "n": "Pantene Pro-V Miracle Rescue Deep Repair Conditioner, 8.0 fl oz",
-      "p": "$12.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 26"
-    },
-    {
-      "c": "household",
-      "n": "Pantene Pro-V Miracle Rescue Intensive Bond Repairing Hair Mask, 10.1 fl oz",
-      "p": "$12.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 26"
-    },
-    {
-      "c": "household",
-      "n": "Pantene Abundant & Strong Conditioner 8 oz",
-      "p": "$14.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 26"
-    },
-    {
-      "c": "household",
-      "n": "Pantene Gold Series Thermal Heat Protector, 6.4 fl oz",
-      "p": "$7.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 26"
-    },
-    {
-      "c": "household",
-      "n": "Pantene Pro-V Strong Hold Level 4 Hairspray, 7 oz",
-      "p": "$14.89",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 26"
-    },
-    {
-      "c": "household",
-      "n": "Olay Super Serum Body Wash for Extra Dry Skin, 18.5 fl oz",
-      "p": "$16.48",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 26 · out of stock online"
-    },
-    {
-      "c": "household",
       "n": "Ivory Body Wash, Mild & Gentle, Water Lily Scent, 35 fl oz",
       "p": "$6.97",
       "r": 1,
@@ -711,7 +623,23 @@
       "r": 1,
       "s": "Walmart",
       "x": "reg. $5.94 · shelf price checked Dec 3 · delivery out of stock, pickup check store"
+    },
+    {
+      "c": "household",
+      "n": "Pantene Pro-V Daily Moisture Renewal Shampoo, All Hair Types, 10.4 fl oz",
+      "p": "$4.52",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 4 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Pantene Pro-V Repair & Protect Shampoo and Conditioner Set, 10.4 fl oz + 9.0 fl oz",
+      "p": "$8.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 4 · walmart.com"
     }
   ],
-  "updated": "2026-12-03"
+  "updated": "2026-12-04"
 }
