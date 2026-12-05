@@ -2,70 +2,6 @@
   "items": [
     {
       "c": "household",
-      "n": "Ivory Body Wash, Mild & Gentle, Water Lily Scent, 35 fl oz",
-      "p": "$6.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 27 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Native Men's Body Wash, Cherry Oak & Vanilla, Sulfate Free, 18 fl oz",
-      "p": "$10.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 27 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Olay Fresh Radiance Body Wash, Peach and Cherry Blossom, 22 fl oz",
-      "p": "$6.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 27 · walmart.com · Rollback, was $7.97"
-    },
-    {
-      "c": "household",
-      "n": "Olay Fresh Radiance Body Wash, Watermelon and Agave, 35 fl oz",
-      "p": "$10.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 27 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Old Spice Body Wash for men, Holiday Edition, Lumbersnack, 16 oz",
-      "p": "$7.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 27 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Old Spice Men's Body Wash Timber with Sandalwood, 30 fl oz",
-      "p": "$10.47",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 27 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Dawn Ultra Dishwashing Liquid, Original Scent, 18 fl oz",
-      "p": "$2.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 27 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Mr. Clean All Purpose Cleaner, 2X Concentrated, Unstopable Fresh, 23 fl oz",
-      "p": "$4.14",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 27 · walmart.com"
-    },
-    {
-      "c": "household",
       "n": "Swiffer Hair Magnet Dry Refills, Gain Scent, 32 Count",
       "p": "$9.94",
       "r": 1,
@@ -639,7 +575,111 @@
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Dec 4 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Ultra Dishwashing Liquid, Original Scent, 18 fl oz",
+      "p": "$2.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 5 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Ivory Body Wash, Mild & Gentle, Water Lily Scent, 35 fl oz",
+      "p": "$7.32",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 5 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Ivory Mild & Gentle Body Wash, Original Scent, 12 fl oz",
+      "p": "$7.58",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 5 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Ivory Deeply Moisturizing Body Wash, Notes of Vanilla Scent, 27 fl oz",
+      "p": "$7.32",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 5 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Olay Nourishing Body Wash for Women, Hyaluronic Acid, 20 fl oz",
+      "p": "$10.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 5 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Old Spice Body Wash for Men, Swagger Cedarwood, 33.4 fl oz",
+      "p": "$10.47",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 5 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Native Body Wash, Coconut & Vanilla, 36 fl oz",
+      "p": "$15.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 5 · walmart.com · was $17.97"
+    },
+    {
+      "c": "household",
+      "n": "Old Spice Antiperspirant Deodorant for Men, Invisible Solid Stick, Volcano with Charcoal, 2.6 oz",
+      "p": "$7.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 5 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Old Spice Antiperspirant Deodorant for Men, Sweat Defense, Pure Sport Plus, 2.6 oz",
+      "p": "$7.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 5 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Old Spice Antiperspirant & Deodorant, Fiji with Palm Tree, 2.6 oz",
+      "p": "$7.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 5 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Old Spice Antiperspirant and Deodorant for Men, Red Collection, Swagger Scent, 0.5 oz",
+      "p": "$7.39",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 5 · walmart.com · was $9.00"
+    },
+    {
+      "c": "household",
+      "n": "Old Spice High Endurance Antiperspirant and Deodorant Invisible Dry Spray, Fresh Scent 4.3 oz",
+      "p": "$8.39",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 5 · walmart.com · was $10.00"
+    },
+    {
+      "c": "household",
+      "n": "Old Spice Antiperspirant Deodorant Stick, Timber with Sandalwood, 2.6 oz, 2 Pack",
+      "p": "$13.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 5 · walmart.com"
     }
   ],
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
 }

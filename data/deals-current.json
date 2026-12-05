@@ -12,6 +12,12 @@
       "src": "weeklyadhunters.com/family-fare-weekly-ad-sales/",
       "to": "2026-12-05"
     },
+    "Harding's": {
+      "from": "2026-12-04",
+      "note": "Harding's weekly ad Fri Dec 4–Thu Dec 10. Source lists no regular prices; beer, wine, floral and pet food left out.",
+      "src": "hardings.weeklyad.us.com",
+      "to": "2026-12-10"
+    },
     "Meijer": {
       "from": "2026-12-02",
       "note": "Meijer weekly ad Dec 2–8 (preview list; sizes not shown for most items).",
@@ -25,7 +31,7 @@
       "to": "2026-12-08"
     },
     "Walmart": {
-      "from": "2026-12-04",
+      "from": "2026-12-05",
       "note": "Walmart doesn't publish a weekly ad. These are rollbacks its store pages showed on the date checked; prices change without notice.",
       "src": "walmart.com store pages",
       "to": ""
@@ -996,21 +1002,21 @@
       "n": "Fresh Whole Russet Potatoes, 5 lb Bag",
       "p": "$2.47",
       "s": "Walmart",
-      "x": "Rollback, was $3.24 · Hastings & Plainwell · checked Dec 4"
+      "x": "Rollback, was $3.24 · Hastings & Plainwell · checked Dec 5"
     },
     {
       "c": "produce",
       "n": "Baby Peeled Carrots, 1 lb Bag",
       "p": "$0.93",
       "s": "Walmart",
-      "x": "Rollback, was $1.32 · Hastings & Plainwell · checked Dec 4"
+      "x": "Rollback, was $1.32 · Hastings & Plainwell · checked Dec 5"
     },
     {
       "c": "pantry",
       "n": "Great Value All-Purpose Enriched Bleached Wheat Flour, 5 lb Bag",
       "p": "From $1.97",
       "s": "Walmart",
-      "x": "Rollback · Plainwell · checked Dec 4"
+      "x": "Rollback · Plainwell · checked Dec 5"
     },
     {
       "c": "dairy",
@@ -1024,7 +1030,7 @@
       "n": "Nestle Toll House Milk Chocolate Baking Chips, 11.5 oz Bag",
       "p": "From $3.97",
       "s": "Walmart",
-      "x": "Rollback · Plainwell · checked Dec 4"
+      "x": "Rollback · Plainwell · checked Dec 5"
     },
     {
       "c": "pantry",
@@ -1059,14 +1065,14 @@
       "n": "Pampers Swaddlers Fragrance Free Baby Diapers Size 4, 66 Count",
       "p": "$9.97",
       "s": "Walmart",
-      "x": "Rollback (shown as From $9.97) · Plainwell · checked Dec 1"
+      "x": "Rollback (shown as From $9.97) · Plainwell · checked Dec 5"
     },
     {
       "c": "household",
       "n": "Dr. Brown's Natural Flow Anti-Colic Options+ Narrow Baby Bottle, 4oz, Slow Flow, 3 Pack",
       "p": "$16.97",
       "s": "Walmart",
-      "x": "Rollback (shown as From $16.97) · Plainwell · checked Nov 30"
+      "x": "Rollback (shown as From $16.97) · Plainwell · checked Dec 5"
     },
     {
       "c": "produce",
@@ -1081,13 +1087,6 @@
       "p": "$0.83",
       "s": "Walmart",
       "x": "was $0.86 · Hastings · checked Nov 30"
-    },
-    {
-      "c": "pantry",
-      "n": "Great Value French Fried Onions Salad Topping, 6 oz Resealable Bag",
-      "p": "From $1.00",
-      "s": "Walmart",
-      "x": "Rollback · Plainwell · checked Nov 28"
     },
     {
       "c": "meat",
@@ -2860,14 +2859,14 @@
       "n": "Fresh Mandarin Oranges, 3 lb Bag",
       "p": "$4.33",
       "s": "Walmart",
-      "x": "Rollback, was $4.97 · Hastings & Plainwell · checked Dec 4"
+      "x": "Rollback, was $4.97 · Hastings & Plainwell · checked Dec 5"
     },
     {
       "c": "pantry",
       "n": "Maruchan Ramen Noodle Soup, Chicken Flavor Instant Noodles, 3 oz, pack of 12",
       "p": "$3.58",
       "s": "Walmart",
-      "x": "Rollback, was $4.02 · Plainwell · checked Dec 4"
+      "x": "Rollback, was $4.02 · Plainwell · checked Dec 5"
     },
     {
       "c": "snacks",
@@ -2916,7 +2915,7 @@
       "n": "Miracle Whip Mayo-like Dressing, 30 fl oz Jar",
       "p": "From $4.93",
       "s": "Walmart",
-      "x": "Rollback · Hastings & Plainwell · checked Dec 4"
+      "x": "Rollback · Hastings & Plainwell · checked Dec 5"
     },
     {
       "c": "produce",
@@ -2931,7 +2930,794 @@
       "p": "$0.64",
       "s": "Walmart",
       "x": "was $0.68 · Hastings · checked Dec 3"
+    },
+    {
+      "c": "meat",
+      "n": "73% Lean / 27% Fat Ground Beef, 1 lb Roll",
+      "p": "$4.94",
+      "s": "Walmart",
+      "x": "Rollback, was $6.44 · Plainwell · checked Dec 5"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Iceberg Lettuce, Each",
+      "p": "$2.25",
+      "s": "Walmart",
+      "x": "was $2.57 · Plainwell · checked Dec 5"
+    },
+    {
+      "c": "household",
+      "n": "Boudreaux's Butt Paste Maximum Strength Diaper Rash Cream, 4 oz Tube",
+      "p": "$7.47",
+      "s": "Walmart",
+      "x": "was $9.85 · Plainwell · checked Dec 5"
+    },
+    {
+      "c": "bakery",
+      "n": "Artisan Sourdough Bread, 24 oz",
+      "p": "$4.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "bakery",
+      "n": "Lender's Bagels",
+      "p": "2 for $5",
+      "s": "Harding's"
+    },
+    {
+      "c": "bakery",
+      "n": "Decadent Coffee Cake, 14 oz",
+      "p": "$4.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "bakery",
+      "n": "Fudge Iced Brownies, 16 oz",
+      "p": "$5.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "bakery",
+      "n": "Hamburger or Hot Dog Buns, 8 ct., 12 oz",
+      "p": "$2.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "dairy",
+      "n": "Our Family Jumbo Biscuits",
+      "p": "3 for $7",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "Our Family Baking Nuts",
+      "p": "25% off",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "Graham Cracker Pie Crust or Evaporated Milk",
+      "p": "2 for $4",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "Pie Crust",
+      "p": "$2.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "frozen",
+      "n": "Whipped Topping",
+      "p": "2 for $5",
+      "s": "Harding's"
+    },
+    {
+      "c": "drinks",
+      "n": "7-Up Products, 2 liter",
+      "p": "Buy 1, Get 1 Free",
+      "s": "Harding's"
+    },
+    {
+      "c": "drinks",
+      "n": "Coca-Cola Products, 12 pk, 12 oz. cans",
+      "p": "$7.99",
+      "s": "Harding's",
+      "x": "plus deposit"
+    },
+    {
+      "c": "drinks",
+      "n": "Coca-Cola Products, 8 pk, 12 oz. btls or Body Armor 6 pk, 16 oz.",
+      "p": "$6.99",
+      "s": "Harding's",
+      "x": "plus deposit"
+    },
+    {
+      "c": "drinks",
+      "n": "Faygo Soda Pop, 8 pk, 12 oz. cans",
+      "p": "$3.99",
+      "s": "Harding's",
+      "x": "plus deposit"
+    },
+    {
+      "c": "drinks",
+      "n": "Starbucks Iced Coffee, Espresso or Cold Brew",
+      "p": "$6.49",
+      "s": "Harding's"
+    },
+    {
+      "c": "drinks",
+      "n": "Juicy Juice, 64 oz. or 8 pk, 6.75 oz. boxes",
+      "p": "2 for $7",
+      "s": "Harding's"
+    },
+    {
+      "c": "drinks",
+      "n": "Monster, Full Throttle, Nos, Bang or Reign, 16 oz.",
+      "p": "3 for $7",
+      "s": "Harding's",
+      "x": "plus deposit"
+    },
+    {
+      "c": "drinks",
+      "n": "Our Family Orange Juice or Minute Maid 59 oz.",
+      "p": "$3.89",
+      "s": "Harding's"
+    },
+    {
+      "c": "drinks",
+      "n": "Pepsi Products, 8 pk, 12 oz. btls or 10 pk, 7.5 oz. mini cans",
+      "p": "2 for $11",
+      "s": "Harding's",
+      "x": "plus deposit"
+    },
+    {
+      "c": "drinks",
+      "n": "Pepsi Products, 6 pk, 16.9 oz. btls or Propel 6 pk",
+      "p": "Buy 2, Get 1 Free",
+      "s": "Harding's",
+      "x": "plus deposit"
+    },
+    {
+      "c": "drinks",
+      "n": "Our Family Purified or Spring Water, 24 pk, 16.9 oz. btls",
+      "p": "$0.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "Chef Boyardee Canned Pasta, 14.5-15 oz.",
+      "p": "Buy 1, Get 1 Free",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "General Mills Cereal, 10.5-14 oz.",
+      "p": "Buy 1, Get 1 Free",
+      "s": "Harding's"
+    },
+    {
+      "c": "frozen",
+      "n": "Tyson Breaded Chicken, 21-29 oz.",
+      "p": "$4.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "frozen",
+      "n": "Tyson Chicken Patties",
+      "p": "$6.99",
+      "s": "Harding's",
+      "x": "without coupon"
+    },
+    {
+      "c": "dairy",
+      "n": "Our Family 1% or Skim White Milk, gallon",
+      "p": "$3.49",
+      "s": "Harding's"
+    },
+    {
+      "c": "dairy",
+      "n": "Dannon Yogurt (Activia, Probiotic Dailies, Danimals, Oikos, Too Good) pk.",
+      "p": "$5.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "dairy",
+      "n": "Philadelphia Cream Cheese",
+      "p": "$5.69",
+      "s": "Harding's"
+    },
+    {
+      "c": "dairy",
+      "n": "Starbucks Creamer",
+      "p": "$4.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "dairy",
+      "n": "Land O Lakes Butter, 13-16 oz.",
+      "p": "Buy 1, Get 1 Free",
+      "s": "Harding's"
+    },
+    {
+      "c": "dairy",
+      "n": "Eggland's Best Large White Eggs or Hard Cooked Peeled Eggs",
+      "p": "$4.49",
+      "s": "Harding's"
+    },
+    {
+      "c": "dairy",
+      "n": "Kemps Protein Milk",
+      "p": "$3.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "dairy",
+      "n": "Our Family Shredded or Chunk Cheese, 6-8 oz.",
+      "p": "Buy 1, Get 1 Free",
+      "s": "Harding's"
+    },
+    {
+      "c": "deli",
+      "n": "Harding's 10-Piece Dark Meat Fried Chicken",
+      "p": "$8.99",
+      "s": "Harding's",
+      "x": "5 thighs & 5 drumsticks"
+    },
+    {
+      "c": "deli",
+      "n": "Boursin Cheese Spread, 5.2 oz.",
+      "p": "$5.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "deli",
+      "n": "Dietz & Watson Chicken Breast, per lb",
+      "p": "$9.99/lb",
+      "s": "Harding's"
+    },
+    {
+      "c": "deli",
+      "n": "Our Own Cole Slaw, per lb",
+      "p": "$2.99/lb",
+      "s": "Harding's"
+    },
+    {
+      "c": "deli",
+      "n": "Eckrich Franks, Bologna or Cotto Salami, 10-12 oz.",
+      "p": "$0.99",
+      "s": "Harding's",
+      "x": "with coupon; $1.99 without coupon"
+    },
+    {
+      "c": "deli",
+      "n": "Dietz & Watson Ham, per lb",
+      "p": "$9.99/lb",
+      "s": "Harding's"
+    },
+    {
+      "c": "deli",
+      "n": "Dietz & Watson Pre-Sliced Cheese, 8 oz.",
+      "p": "$3.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "deli",
+      "n": "Eckrich Roast Beef, per lb",
+      "p": "$11.99/lb",
+      "s": "Harding's"
+    },
+    {
+      "c": "frozen",
+      "n": "Marie Callender's Entrees, 11.5-14 oz. or Pot Pies 15 oz.",
+      "p": "$3.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "frozen",
+      "n": "Stouffer's Entrees, 8.38-12.88 oz.",
+      "p": "3 for $9",
+      "s": "Harding's"
+    },
+    {
+      "c": "frozen",
+      "n": "P.F. Chang's Frozen Entrees, 18-22 oz.",
+      "p": "$6.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "frozen",
+      "n": "Birds Eye Seasoned Rice or Vegetables, 8-14.4 oz.",
+      "p": "Buy 1, Get 1 Free",
+      "s": "Harding's"
+    },
+    {
+      "c": "frozen",
+      "n": "Birds Eye Voila! Family Size, 42 oz.",
+      "p": "$6.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "bakery",
+      "n": "Aunt Millie's Bagels 6 ct. or Swirl Bread 16 oz",
+      "p": "$3.79",
+      "s": "Harding's"
+    },
+    {
+      "c": "bakery",
+      "n": "Aunt Millie's Bread, 20-22 oz.",
+      "p": "$1.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "Ben's Original Ready Rice, 6-8.8 oz.",
+      "p": "2 for $5",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "Old El Paso Birria Taco Kit",
+      "p": "40% off",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "Kellogg's Cereal, 19.2-29.5 oz.",
+      "p": "$5.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "snacks",
+      "n": "Kellogg's Pop-Tarts, 8 ct.",
+      "p": "$2.79",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "La Choy Full Line",
+      "p": "25% off",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "Maxwell House Coffee, 9.9-11.5 oz. or K-Cups/ground 10-11 oz.",
+      "p": "$8.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "Mid's Pasta Sauce, 28 oz.",
+      "p": "$3.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "No Yolks Noodles, 12 oz.",
+      "p": "2 for $5",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "Ocean Spray Cranberry Sauce, 14 oz.",
+      "p": "2 for $5",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "Our Family Cooking Oil, 40-48 oz",
+      "p": "$4.49",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "Our Family Cooking Spray, 6 oz.",
+      "p": "$2.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "Our Family Granulated Sugar 4 lb or Flour 5 lb",
+      "p": "$2.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "Our Family Powdered or Brown Sugar, 2 lb",
+      "p": "$2.29",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "P.F. Chang's Asian Sauces, 13.5-14.2 oz.",
+      "p": "$4.49",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "Red Gold Tomatoes or Sauce, 14.5-15 oz.",
+      "p": "3 for $4",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "Wish-Bone Salad Dressing, 15 oz.",
+      "p": "$2.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "household",
+      "n": "Crest Mouthwash",
+      "p": "$8.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "household",
+      "n": "Crest Toothpaste",
+      "p": "$4.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "household",
+      "n": "Oral-B Toothbrush",
+      "p": "$4.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "household",
+      "n": "Scope Mouthwash",
+      "p": "$4.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "household",
+      "n": "TopCare Naproxen All Day Pain Relief",
+      "p": "$3.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "household",
+      "n": "TopCare Omeprazole Acid Reducer",
+      "p": "$14.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "household",
+      "n": "Arm & Hammer Liquid Laundry Detergent",
+      "p": "$6.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "household",
+      "n": "Bounce Dryer Sheets, Gain Liquid Detergent or Gain Flings! Pacs",
+      "p": "$10.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Ultra Dish Soap",
+      "p": "$2.89",
+      "s": "Harding's"
+    },
+    {
+      "c": "household",
+      "n": "Downy Liquid Fabric Softener",
+      "p": "$5.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "household",
+      "n": "Finish Powerball Tabs",
+      "p": "$11.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "household",
+      "n": "Tide Liquid Detergent or Tide Pods",
+      "p": "$20.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "frozen",
+      "n": "Our Family Premium Ice Cream, 48 oz.",
+      "p": "2 for $5",
+      "s": "Harding's"
+    },
+    {
+      "c": "meat",
+      "n": "Frick's All Natural Petite Whole Ham, per lb",
+      "p": "$4.99/lb",
+      "s": "Harding's"
+    },
+    {
+      "c": "meat",
+      "n": "Hart Authentic Entrees, 22-32 oz.",
+      "p": "$5.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "meat",
+      "n": "Curly's Baby Back Ribs, 24 oz.",
+      "p": "$9.99",
+      "s": "Harding's",
+      "x": "limit 2 with digital coupon"
+    },
+    {
+      "c": "meat",
+      "n": "Tender Ridge Angus Beef Stew Meat, per lb",
+      "p": "$5.99/lb",
+      "s": "Harding's"
+    },
+    {
+      "c": "meat",
+      "n": "Boneless Beef Cube Steak, per lb",
+      "p": "$7.99/lb",
+      "s": "Harding's"
+    },
+    {
+      "c": "meat",
+      "n": "Boneless Beef English Roast, per lb",
+      "p": "$5.49/lb",
+      "s": "Harding's"
+    },
+    {
+      "c": "meat",
+      "n": "Boneless Beef New York Strip Steak, per lb",
+      "p": "$14.99/lb",
+      "s": "Harding's"
+    },
+    {
+      "c": "meat",
+      "n": "Our Family Chicken Thighs Family Pack, per lb",
+      "p": "$1.99/lb",
+      "s": "Harding's"
+    },
+    {
+      "c": "meat",
+      "n": "Johnsonville Fresh Sausage Links or Patties, 12 oz.",
+      "p": "$3.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "meat",
+      "n": "Harding's Ground Beef from Chuck, per lb",
+      "p": "$4.99/lb",
+      "s": "Harding's"
+    },
+    {
+      "c": "meat",
+      "n": "Harding's Homemade Ground Pork Sausage, per lb",
+      "p": "$2.99/lb",
+      "s": "Harding's"
+    },
+    {
+      "c": "meat",
+      "n": "Smithfield Marinated Pork Loin or Tenderloin, 18.4-23 oz.",
+      "p": "$6.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "deli",
+      "n": "Land O'Frost Premium Lunch Meat, 16 oz.",
+      "p": "$5.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "meat",
+      "n": "Purnell's Sausage Rolls, 16 oz",
+      "p": "$3.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "meat",
+      "n": "Hormel Sliced Bacon, 12-16 oz.",
+      "p": "$4.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "meat",
+      "n": "Eckrich Smoked Sausage, 10-14 oz.",
+      "p": "$2.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "meat",
+      "n": "Harding's All-Natural Whole Pork Butt Roast or Steak, per lb",
+      "p": "$1.99/lb",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "Our Family Spices or Seasonings, full line",
+      "p": "Buy 1, Get 1 Free",
+      "s": "Harding's"
+    },
+    {
+      "c": "household",
+      "n": "Our Family Coated White Paper Plates",
+      "p": "$4.79",
+      "s": "Harding's"
+    },
+    {
+      "c": "household",
+      "n": "Quilted Northern Bath Tissue or Brawny Paper Towels",
+      "p": "$7.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "pantry",
+      "n": "Creamette Pasta 12-16 oz. or Bertolli Pasta Sauce 15-24 oz.",
+      "p": "Buy 1, Get 1 Free",
+      "s": "Harding's"
+    },
+    {
+      "c": "frozen",
+      "n": "Totino's Party Pizza, 10.2-10.9 oz.",
+      "p": "2 for $4",
+      "s": "Harding's"
+    },
+    {
+      "c": "frozen",
+      "n": "DiGiorno Thin Crust Pizza 16.9-29.3 oz. or Tombstone 12 oz.",
+      "p": "$5.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "frozen",
+      "n": "McCain Frozen Potatoes 20-26 oz. or Onion Rings 14 oz.",
+      "p": "2 for $7",
+      "s": "Harding's"
+    },
+    {
+      "c": "produce",
+      "n": "Avocados, each",
+      "p": "3 for $5",
+      "s": "Harding's"
+    },
+    {
+      "c": "produce",
+      "n": "Our Family Baby Bella Mushrooms, 8 oz",
+      "p": "2 for $5",
+      "s": "Harding's"
+    },
+    {
+      "c": "produce",
+      "n": "Celery Hearts",
+      "p": "2 for $6",
+      "s": "Harding's"
+    },
+    {
+      "c": "produce",
+      "n": "Halos Clementines, 3 lb. bag",
+      "p": "$3.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "produce",
+      "n": "Honeycrisp Apples, per lb",
+      "p": "$2.49/lb",
+      "s": "Harding's"
+    },
+    {
+      "c": "produce",
+      "n": "Little Leaf Salad Greens, 4 oz",
+      "p": "2 for $6",
+      "s": "Harding's"
+    },
+    {
+      "c": "produce",
+      "n": "Organic Navel Oranges, 3 lb. bag",
+      "p": "$4.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "produce",
+      "n": "Petite Baby Carrots, 12 oz. bag",
+      "p": "2 for $5",
+      "s": "Harding's"
+    },
+    {
+      "c": "meat",
+      "n": "AquaStar Salmon Side, 1.25 lb",
+      "p": "$9.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "frozen",
+      "n": "SeaPak Breaded Seafood, 8.2-16 oz",
+      "p": "$9.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "meat",
+      "n": "Wholey Peeled & Deveined Cooked Shrimp, 16 oz",
+      "p": "$8.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "snacks",
+      "n": "Act II Microwave Popcorn",
+      "p": "2 for $7",
+      "s": "Harding's"
+    },
+    {
+      "c": "snacks",
+      "n": "Doritos or Ruffles Potato Chips",
+      "p": "2 for $8",
+      "s": "Harding's"
+    },
+    {
+      "c": "snacks",
+      "n": "Hostess Snack Cakes, 8.17-16.5 oz.",
+      "p": "Buy 1, Get 1 Free",
+      "s": "Harding's"
+    },
+    {
+      "c": "snacks",
+      "n": "Kellogg's Family Size Crackers or Toasteds",
+      "p": "$5.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "snacks",
+      "n": "Kodiak Granola Bars",
+      "p": "$4.49",
+      "s": "Harding's"
+    },
+    {
+      "c": "snacks",
+      "n": "Little Debbie Snack Cakes",
+      "p": "$2.49",
+      "s": "Harding's"
+    },
+    {
+      "c": "snacks",
+      "n": "Nabisco Family Size Cookies or Crackers",
+      "p": "$5.49",
+      "s": "Harding's"
+    },
+    {
+      "c": "snacks",
+      "n": "Nabisco Premium Saltines or Soup & Oyster Crackers",
+      "p": "$3.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "snacks",
+      "n": "Our Family Dry Roasted or Honey Roasted Peanuts",
+      "p": "$2.79",
+      "s": "Harding's"
+    },
+    {
+      "c": "snacks",
+      "n": "Our Family Kettle Chips",
+      "p": "2 for $5",
+      "s": "Harding's"
+    },
+    {
+      "c": "snacks",
+      "n": "Pringles Potato Crisps",
+      "p": "2 for $5",
+      "s": "Harding's"
+    },
+    {
+      "c": "frozen",
+      "n": "José Olé Taquitos, 16.2-22.5 oz.",
+      "p": "$6.99",
+      "s": "Harding's"
+    },
+    {
+      "c": "frozen",
+      "n": "Our Family Whipped Topping 8 oz or Steamable Vegetables 10-12 oz",
+      "p": "2 for $3",
+      "s": "Harding's"
+    },
+    {
+      "c": "frozen",
+      "n": "Our Family Frozen Waffles or Pancakes, 10-12 ct.",
+      "p": "2 for $5",
+      "s": "Harding's"
     }
   ],
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
 }
