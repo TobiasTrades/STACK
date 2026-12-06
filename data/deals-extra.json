@@ -7,26 +7,13 @@
       "to": "2026-12-20"
     },
     "Dollar General": {
-      "from": "2026-11-29",
-      "note": "Weekly ad Sun Nov 29–Sat Dec 5; only the featured specials were readable. The holiday 'Spend $15, save $5' deal runs through Dec 24. No '$5 off $25' deal shown this week.",
-      "src": "weeklyad.io/dollar-general (top specials of the Nov 29–Dec 5 ad)",
-      "to": "2026-12-05"
-    },
-    "Target": {
-      "from": "2026-11-30",
-      "note": "Next ad Nov 30–Dec 5. Prices may vary by store (Wyoming/Kentwood/Grand Rapids). Source shows no regular prices.",
-      "src": "weeklyadhunters.com/target-weekly-ad/",
-      "to": "2026-12-05"
+      "from": "2026-12-06",
+      "note": "Weekly ad Sun Dec 6–Sat Dec 12. No '$5 off $25' deal shown this week. Prices and availability vary by store.",
+      "src": "weeklyadhunters.com/dollar-general-weekly-ad/, weeklyad.io/dollar-general",
+      "to": "2026-12-12"
     }
   },
   "items": [
-    {
-      "c": "pantry",
-      "n": "Holiday baking & food items (about 90, e.g. Idahoan, Stove Top, Ocean Spray sauce, Jiffy, Velveeta Shells)",
-      "p": "Spend $15, save $5",
-      "s": "Dollar General",
-      "x": "holiday deal, Nov 8–Dec 24"
-    },
     {
       "c": "snacks",
       "n": "Ghirardelli Premium Assorted Chocolates 21.4 oz",
@@ -371,460 +358,656 @@
       "x": "Dec book · Nov 16–Dec 20"
     },
     {
-      "c": "pantry",
-      "n": "Good & Gather Vegetable Oil, 48 oz",
-      "p": "$3.99",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "pantry",
-      "n": "Good & Gather Pure Vanilla Extract, 2 oz",
-      "p": "$4.19",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "drinks",
-      "n": "Good & Gather Cold Brew Coffee, 48 oz",
-      "p": "$3.99",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "dairy",
-      "n": "Good & Gather Organic Creamer, 32 oz",
-      "p": "$3.99",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "frozen",
-      "n": "Good & Gather Frozen Shrimp",
-      "p": "2 for $16",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
       "c": "snacks",
-      "n": "Good & Gather Pita Chips",
-      "p": "$3.49",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "snacks",
-      "n": "Good & Gather Nuts",
-      "p": "10% off",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "frozen",
-      "n": "Stouffer's Frozen Meals & Sides",
-      "p": "3 for $9",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "frozen",
-      "n": "Totino's Pizza Rolls, 130 ct",
-      "p": "$10.99",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "dairy",
-      "n": "Tillamook Cheese, 8 oz",
-      "p": "2 for $7",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "pantry",
-      "n": "Annie's Boxed Mac & Cheese",
-      "p": "$1.39",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "pantry",
-      "n": "Kraft & Velveeta Mac & Cheese Cups",
-      "p": "Buy 1, get 1 25% off",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "frozen",
-      "n": "Kodiak Frozen Waffles",
-      "p": "$5.69",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "frozen",
-      "n": "Kodiak Breakfast Sandwiches & Flapjack Puffs",
-      "p": "$6.39",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "dairy",
-      "n": "Chobani Greek Yogurt, 4.5 oz",
-      "p": "4 for $5",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "drinks",
-      "n": "Dunkin' Bagged Coffee",
-      "p": "2 for $9.99 each",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "drinks",
-      "n": "Keurig K-Cup Pods",
-      "p": "2 for $13.99 each",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "pantry",
-      "n": "General Mills Family-Size Cereal",
-      "p": "2 for $9",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "pantry",
-      "n": "Nutella Hazelnut Spread, 13 oz",
-      "p": "2 for $9",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "drinks",
-      "n": "Coca-Cola, Sprite, Coke Zero Soda, 12 pk",
-      "p": "3 for $20",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "snacks",
-      "n": "Frito-Lay Party-Size Snacks & Dips",
-      "p": "2 for $10",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "snacks",
-      "n": "Nature Valley & Gushers Snacks",
-      "p": "2 for $5",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "Tide Original Liquid Laundry Detergent, 158 oz",
-      "p": "$24.99",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "Tide Free & Gentle Liquid Laundry Detergent, 84 oz",
-      "p": "$12.99",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "Tide Evo Detergent Tiles, 42 ct",
-      "p": "$19.99",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "Gain Grinchmas Cheer Liquid Laundry Detergent, 81 oz",
-      "p": "$9.99",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "Glad ForceFlex Trash Bags, 13 gal, 50 ct",
-      "p": "$13.99",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "Ziploc Freezer Bags, 28 ct",
-      "p": "$5.79",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "Scotch-Brite Zero Scratch Sponges, 9 pk",
-      "p": "$8.89",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "Clorox Disinfecting Wipes, 3 pk, 225 ct",
-      "p": "$12.79",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "Clorox ToiletWand Refills",
-      "p": "$12.89",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "Febreze Air Freshener, 8.1 oz",
-      "p": "$3.49",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "Glade PlugIns Refills, 2 pk",
-      "p": "$5.99",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "Charmin Ultra Soft Toilet Paper, 12 Mega XL rolls",
-      "p": "$19.99",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "up&up Toilet Paper, 30 pk",
-      "p": "$20.99",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "Bounty Paper Towels, 6 Triple Rolls",
-      "p": "$16.99",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "up&up Paper Towels, 12 Triple Rolls",
-      "p": "$19.99",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "Kleenex Ultra Soft Tissues, 4 pk, 60 ct",
-      "p": "$6.99",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "up&up Facial Tissue, 4 pk, 260 ct",
-      "p": "$6.49",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "Chinet Comfort Cups, 16 oz, 18 ct",
-      "p": "$5.59",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "Always Discreet Incontinence Underwear, 32 ct",
-      "p": "$19.49",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "Rael Organic Menstrual Pads, 16 ct",
-      "p": "$8.19",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "Crest 3D White Mini Whitening Pen",
-      "p": "$12.99",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "Secret Clinical Antiperspirant, Merry Berry, 2.6 oz",
-      "p": "$13.99",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "Oral-B iO Brush Heads, 6 ct",
-      "p": "$44.99",
-      "s": "Target",
-      "x": "Nov 30–Dec 5 ad"
-    },
-    {
-      "c": "snacks",
-      "n": "Darrell Lea Licorice Twists, 4 oz.",
+      "n": "TGI Fridays Potato Skins, 3.25 oz",
       "p": "$1.00",
       "s": "Dollar General",
-      "x": "Nov 29–Dec 5 ad"
+      "x": "everyday price · Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "True Living Disinfecting Bleach, 121 oz",
+      "p": "$5.50",
+      "s": "Dollar General",
+      "x": "reg. $6.50 · with DG coupon · Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "True Living Vinegar or Glass Cleaner, 32 oz",
+      "p": "$2.00",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "snacks",
+      "n": "Clover Valley Tortilla Chips, Corn Chips, Onion Rings or Cheese Puffs, 6–13 oz",
+      "p": "$2.50",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "snacks",
+      "n": "Snack Factory Pretzel Crisps, 7.2 oz",
+      "p": "$3.25",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "drinks",
+      "n": "Pepsi or Mountain Dew, 6 pk bottles",
+      "p": "3 for $13",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "True Living Essential Paper Towels, 6 rolls",
+      "p": "$4.75",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "snacks",
+      "n": "Clover Valley Beef Jerky, 2.4 oz",
+      "p": "$4.95",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "drinks",
+      "n": "Coca-Cola, Sprite or Fanta, 12 pk cans",
+      "p": "3 for $16",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "True Living Premium Bath Tissue, 18 triple rolls",
+      "p": "$8.00",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Angel Soft Bath Tissue, 16 mega rolls",
+      "p": "$10.00",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
     },
     {
       "c": "frozen",
-      "n": "Nestle Novelties 5-6 ct. or Drumstick 4 ct.",
-      "p": "$4.25",
+      "n": "Red Baron Pizza",
+      "p": "$10.00",
       "s": "Dollar General",
-      "x": "Nov 29–Dec 5 ad"
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Kraft Jet-Puffed Mini Marshmallows, Creme or Bits",
+      "p": "2 for $3",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Hershey's Baking Morsels or Cocoa",
+      "p": "2 for $8",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Libby's 100% Pure Pumpkin, 15 oz",
+      "p": "$2.00",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Swanson Chicken or Beef Broth, 32 oz",
+      "p": "2 for $4",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Crisco All-Vegetable Shortening, 16 oz",
+      "p": "$4.00",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "drinks",
+      "n": "Welch's Sparkling Juice, 25.4 oz",
+      "p": "$3.75",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Heinz Gravy 12 oz or Stove Top Stuffing Mix 6 oz",
+      "p": "2 for $4",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Campbell's Cream of Mushroom or Chicken, 10.5 oz",
+      "p": "$1.00",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "JELL-O No Bake Cheesecake, 11 oz",
+      "p": "2 for $6",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "snacks",
+      "n": "Wheat Thins or Triscuit Original, 6–6.4 oz",
+      "p": "Buy 1 Get 1 Free",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Pompeian Light Taste Olive Oil, 24 oz",
+      "p": "Buy 1 Get 1 Free",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Clover Valley Cranberry Sauce, 14 oz",
+      "p": "$1.65",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Kraft Mac & Cheese, 4 pk 7.25 oz",
+      "p": "$4.00",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Clover Valley Corn or Green Beans, 14.5–15.25 oz",
+      "p": "$0.85",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Idahoan Buttery Homestyle Potatoes, 8 oz",
+      "p": "$2.95",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Bruce's Canned Yams, 29 oz",
+      "p": "$2.85",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Clover Valley Brown Sugar, 32 oz",
+      "p": "$2.25",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "French's Fried Onions",
+      "p": "$2.75",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Pillsbury Funfetti Cake Mix or Frosting",
+      "p": "Buy 1 Get 1 Free",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Bull's-Eye BBQ Sauce, 17.5 oz",
+      "p": "Buy 2 Get 2 Free",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Post Cereal, 10–14.75 oz",
+      "p": "Buy 1 Get 1 Free",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "drinks",
+      "n": "Dasani Water, 24 pk",
+      "p": "$4.75",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "drinks",
+      "n": "Dr Pepper, 7UP, Canada Dry, Sunkist or A&W, 2 Liter",
+      "p": "3 for $5",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "drinks",
+      "n": "Dr Pepper, Sunkist, Canada Dry, 7UP or A&W, 6 pk bottles",
+      "p": "3 for $14",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "drinks",
+      "n": "Core Hydration Water, 6 pk 16.9 oz",
+      "p": "$4.95",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "drinks",
+      "n": "Snapple, 6 pk 16 oz",
+      "p": "$4.95",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Kellogg's Cereal, large size 13.2–20.9 oz",
+      "p": "3 for $9",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "General Mills Cereal, 8.9–12 oz",
+      "p": "2 for $6",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "dairy",
+      "n": "Philadelphia Cream Cheese, 8 oz",
+      "p": "2 for $5",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
     },
     {
       "c": "meat",
-      "n": "Smithfield Bacon, 12 oz.",
+      "n": "Smithfield Breakfast Sausage Roll, 16 oz",
+      "p": "$4.75",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "meat",
+      "n": "Smithfield Bacon, 12 oz",
       "p": "$5.25",
       "s": "Dollar General",
-      "x": "Nov 29–Dec 5 ad"
-    },
-    {
-      "c": "pantry",
-      "n": "Jiffy Corn Muffin Mix",
-      "p": "$0.75",
-      "s": "Dollar General",
-      "x": "Nov 29–Dec 5 ad"
-    },
-    {
-      "c": "pantry",
-      "n": "Campbell's Cream of Mushroom or Cream of Chicken Soup, 10.5 oz.",
-      "p": "$1.00",
-      "s": "Dollar General",
-      "x": "Nov 29–Dec 5 ad"
+      "x": "Dec 6–12"
     },
     {
       "c": "drinks",
-      "n": "Coca-Cola or Sprite, 16 oz.",
-      "p": "2 for $2",
+      "n": "Dunkin' K-Cups, 10 ct",
+      "p": "2 for $13",
       "s": "Dollar General",
-      "x": "Nov 29–Dec 5 ad"
+      "x": "Dec 6–12"
     },
     {
-      "c": "pantry",
-      "n": "Clover Valley Sugar, Brown or Powdered",
-      "p": "$2.25",
+      "c": "drinks",
+      "n": "Folgers or Café Bustelo K-Cups, 10 ct",
+      "p": "2 for $10",
       "s": "Dollar General",
-      "x": "Nov 29–Dec 5 ad"
+      "x": "Dec 6–12"
     },
     {
-      "c": "snacks",
-      "n": "Clover Valley Tortilla Chips, Chili Cheese or Original Corn Chips, Onion Rings or Cheese Puffs",
-      "p": "$2.50",
+      "c": "drinks",
+      "n": "Folgers Ground Coffee, 12 oz",
+      "p": "$9.95",
       "s": "Dollar General",
-      "x": "Nov 29–Dec 5 ad"
+      "x": "Dec 6–12"
     },
     {
-      "c": "pantry",
-      "n": "Clover Valley Granulated Sugar, 2 lb.",
-      "p": "$2.65",
+      "c": "drinks",
+      "n": "Donut Shop or McCafé K-Cups, 20 ct",
+      "p": "$10.95",
       "s": "Dollar General",
-      "x": "Nov 29–Dec 5 ad"
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "drinks",
+      "n": "Maxwell House Ground Coffee 9.9–11 oz or K-Cups 10 ct",
+      "p": "$6.00",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
     },
     {
       "c": "dairy",
-      "n": "Clover Valley Dairy Dips or Sour Cream",
-      "p": "$2.75",
+      "n": "Clover Valley Half & Half, 32 oz",
+      "p": "$3.25",
       "s": "Dollar General",
-      "x": "Nov 29–Dec 5 ad"
+      "x": "Dec 6–12"
     },
     {
       "c": "pantry",
-      "n": "Idahoan Mashed Potatoes Buttery Homestyle",
-      "p": "$2.95",
+      "n": "Mrs. Butterworth's Pancake Mix or Syrup",
+      "p": "2 for $6",
       "s": "Dollar General",
-      "x": "Nov 29–Dec 5 ad"
-    },
-    {
-      "c": "drinks",
-      "n": "Pepsi or Mountain Dew, 6 pk. bottles",
-      "p": "4 for $15",
-      "s": "Dollar General",
-      "x": "Nov 29–Dec 5 ad"
+      "x": "Dec 6–12"
     },
     {
       "c": "snacks",
-      "n": "Kellogg's Rice Krispies Treats, 16 ct.",
-      "p": "$4.75",
+      "n": "Hostess Donettes, 9.5–11.25 oz",
+      "p": "$2.75",
       "s": "Dollar General",
-      "x": "Nov 29–Dec 5 ad"
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "dairy",
+      "n": "Clover Valley Lactose Free Milk, 64 oz",
+      "p": "$3.95",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
     },
     {
       "c": "pantry",
-      "n": "Betty Crocker Cookie Mix 17.5-17.9 oz. or Premium Brownie Mix 16-17.8 oz.",
-      "p": "$6.00",
-      "s": "Dollar General",
-      "x": "Nov 29–Dec 5 ad"
-    },
-    {
-      "c": "drinks",
-      "n": "Donut Shop, McCafe or Green Mountain K-Cups, 10 ct.",
-      "p": "$6.50",
-      "s": "Dollar General",
-      "x": "Nov 29–Dec 5 ad"
-    },
-    {
-      "c": "drinks",
-      "n": "Black Rifle Coffee Company Ground Coffee, 7 oz.",
-      "p": "2 for $15",
-      "s": "Dollar General",
-      "x": "Nov 29–Dec 5 ad"
-    },
-    {
-      "c": "pantry",
-      "n": "Hershey's Cocoa 6 oz. or Baking Chips 10-12 oz.",
-      "p": "$8.00",
-      "s": "Dollar General",
-      "x": "Nov 29–Dec 5 ad"
-    },
-    {
-      "c": "household",
-      "n": "LA's Totally Awesome Cleaning Vinegar, 64 oz.",
+      "n": "Clover Valley Chicken Broth, 32 oz",
       "p": "$1.00",
       "s": "Dollar General",
-      "x": "Nov 29–Dec 5 ad"
+      "x": "Dec 6–12"
     },
     {
-      "c": "household",
-      "n": "Angel Soft Bath Tissue, Scented or Unscented, 8 Mega rolls",
-      "p": "$5.50",
+      "c": "pantry",
+      "n": "Progresso Soup, 18.5–19 oz",
+      "p": "3 for $6",
       "s": "Dollar General",
-      "x": "Nov 29–Dec 5 ad"
+      "x": "Dec 6–12"
     },
     {
-      "c": "household",
-      "n": "Air Wick Scented Oil Refills",
+      "c": "pantry",
+      "n": "Rice-A-Roni or Pasta Roni",
+      "p": "4 for $5",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Kraft Deluxe Mac & Cheese or Velveeta Shells & Cheese",
+      "p": "$2.50",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "frozen",
+      "n": "Tombstone Pizza, 19.3–21.2 oz",
+      "p": "2 for $10",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "dairy",
+      "n": "Clover Valley Cheese, 6–8 oz",
+      "p": "$2.50",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "frozen",
+      "n": "Farm Rich Snacks, 9–10 oz",
+      "p": "$4.95",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "frozen",
+      "n": "Grown in Idaho Frozen Potatoes, 24–28 oz",
+      "p": "$5.00",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Hellmann's Real Mayonnaise, 24 oz",
+      "p": "$3.50",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Hidden Valley Original Ranch, 16 oz",
+      "p": "$3.50",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "dairy",
+      "n": "Daisy Sour Cream, 8 oz",
+      "p": "$1.50",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Kraft Salad Dressing, 16 oz",
+      "p": "2 for $5",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "snacks",
+      "n": "Takis, 8–9.9 oz",
+      "p": "2 for $6",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "snacks",
+      "n": "Jack Link's Beef Jerky, 2.6–2.85 oz",
+      "p": "$4.85",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "snacks",
+      "n": "Clover Valley Mixed Nuts, 14.75 oz",
       "p": "$6.00",
       "s": "Dollar General",
-      "x": "Nov 29–Dec 5 ad"
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "frozen",
+      "n": "Edy's Frozen Dessert, 48 oz",
+      "p": "$3.95",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "frozen",
+      "n": "Häagen-Dazs Ice Cream 14 oz or Bars 3 ct",
+      "p": "$4.00",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Gain Liquid Detergent, Fabric Softener or Sheets (small sizes)",
+      "p": "3 for $10",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Purex Liquid Laundry Detergent, 128–199 oz",
+      "p": "$7.00",
+      "s": "Dollar General",
+      "x": "reg. $12.00 · Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Tide PODS 57 ct, Power PODS or Liquid 92 oz, or Downy Beads",
+      "p": "$12.95",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Arm & Hammer Liquid Laundry Detergent, 45.5–67 oz",
+      "p": "$3.00",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Downy or Gain Liquid Fabric Softener, 140 oz",
+      "p": "$9.95",
+      "s": "Dollar General",
+      "x": "reg. $10.95 · Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Persil Liquid Laundry Detergent, 63 oz",
+      "p": "$7.95",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Suavitel Fabric Softener, 25 oz",
+      "p": "2 for $5",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Arm & Hammer Power Paks, 42 ct",
+      "p": "$7.00",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Febreze Fabric Refresher, 14.8 oz",
+      "p": "$2.25",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Febreze Air Mist",
+      "p": "$1.50",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Glad Kitchen or Trash Bags, 13 gal 20–22 ct",
+      "p": "$5.50",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Palmolive Ultra Dish Liquid, 18 oz",
+      "p": "$1.25",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Dish Liquid, 11.8–15.5 oz",
+      "p": "2 for $4.50",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Clorox Disinfecting Wipes, 3 pk 75 ct",
+      "p": "$12.25",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Mr. Clean Multi-Surface Cleaner, 41 oz",
+      "p": "$4.00",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Swiffer Refills or Power Mop Liquid",
+      "p": "$8.00",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Kleenex Facial Tissue, 60 ct",
+      "p": "3 for $5",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Brawny 3-Ply Paper Towels, 6 Double Rolls",
+      "p": "$9.75",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Scott Bath Tissue 1000 Sheets, 8 rolls",
+      "p": "$8.75",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Bath Tissue 6 Mega or Bounty Paper Towels 4 Doubles Plus",
+      "p": "$8.95",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Ultra Strong 12 Mega XL or Bounty 6 Triple Plus",
+      "p": "$17.95",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Puffs Facial Tissue Cubes, 4 pk",
+      "p": "$4.95",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Dial or Tone Body Wash, 16–32 oz",
+      "p": "Buy 1 Get 1 50% off",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Luvs Super Diapers, sizes 3–8",
+      "p": "$20.50",
+      "s": "Dollar General",
+      "x": "Dec 6–12"
     }
   ],
-  "updated": "2026-12-04"
+  "updated": "2026-12-06"
 }

@@ -2,54 +2,6 @@
   "items": [
     {
       "c": "household",
-      "n": "Swiffer Hair Magnet Dry Refills, Gain Scent, 32 Count",
-      "p": "$9.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 28 (sold by Walmart.com)"
-    },
-    {
-      "c": "household",
-      "n": "Lysol Disinfectant Spray, Lemon Breeze, 19 oz",
-      "p": "$8.36",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 28 (sold by Walmart.com)"
-    },
-    {
-      "c": "household",
-      "n": "Finish Jet-Dry Rinse Aid, Dishwasher Rinse Agent, 8.45 oz",
-      "p": "$4.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 28 (sold by Walmart.com)"
-    },
-    {
-      "c": "household",
-      "n": "Gain Plus Flings Laundry Detergent Pacs, Original Scent, 18 Count",
-      "p": "$9.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 28 (sold by Walmart.com)"
-    },
-    {
-      "c": "household",
-      "n": "Lysol Air Sanitizer Spray, Lavender Sky Scent, 10 oz",
-      "p": "$6.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 28 (sold by Walmart.com) · was $8.00"
-    },
-    {
-      "c": "household",
-      "n": "Mr. Clean Magic Eraser Original Cleaning Pads, 2 Ct",
-      "p": "$2.05",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 28 · out of stock online"
-    },
-    {
-      "c": "household",
       "n": "Tide PODS Laundry Detergent Soap Pacs, Spring Meadow Scent, 16 Count",
       "p": "$4.97",
       "r": 1,
@@ -679,7 +631,215 @@
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Dec 5 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Tide PODS Laundry Detergent 57 ct",
+      "p": "$12.95",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Tide Liquid Laundry Detergent 92 oz",
+      "p": "$12.95",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Downy Unstopables In-Wash Scent Beads",
+      "p": "$12.95",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Gain Liquid Fabric Softener 140 oz",
+      "p": "$9.95",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Downy Liquid Fabric Softener 140 oz",
+      "p": "$9.95",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Persil Liquid Laundry Detergent 63 oz",
+      "p": "$7.95",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Purex Liquid Laundry Detergent 128-199 oz",
+      "p": "$7.00",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Febreze Fabric Refresher 14.8 oz",
+      "p": "$2.25",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Febreze Air Mist Air Freshener",
+      "p": "$1.50",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Palmolive Ultra Dish Liquid 18 oz",
+      "p": "$1.25",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Dish Soap 11.8-15.5 oz (2 for $4.50)",
+      "p": "$2.25",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Mr. Clean Multi-Surface Cleaner 41 oz",
+      "p": "$4.00",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Swiffer Refills",
+      "p": "$8.00",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Clorox Disinfecting Wipes 3 pk 75 ct",
+      "p": "$12.25",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Toilet Paper 6 Mega Rolls",
+      "p": "$8.95",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Paper Towels 4 Double Plus Rolls",
+      "p": "$8.95",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Puffs Facial Tissue Cubes 4 pk",
+      "p": "$4.95",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Kleenex Facial Tissue 60 ct (3 for $5)",
+      "p": "$1.67",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Scott Toilet Paper 1000 Sheets 8 rolls",
+      "p": "$8.75",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Brawny Paper Towels 6 Double Rolls",
+      "p": "$9.75",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Angel Soft Toilet Paper 16 Mega Rolls",
+      "p": "$10.00",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "pantry",
+      "n": "Hidden Valley Original Ranch Dressing 16 oz",
+      "p": "$3.50",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Glad Trash Bags 13 gal 20-22 ct",
+      "p": "$5.50",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Quilted Northern Ultra Toilet Paper 6 Mega Rolls",
+      "p": "$6.99",
+      "r": 1,
+      "s": "Family Fare",
+      "x": "Family Fare ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Brawny Paper Towels 2 or 4 ct",
+      "p": "$6.99",
+      "r": 1,
+      "s": "Family Fare",
+      "x": "Family Fare ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Arm & Hammer Liquid Laundry Detergent 100.5-105 oz",
+      "p": "$9.99",
+      "r": 1,
+      "s": "Family Fare",
+      "x": "Family Fare ad price Dec 6–12"
     }
   ],
-  "updated": "2026-12-05"
+  "updated": "2026-12-06"
 }
