@@ -2,19 +2,11 @@
   "items": [
     {
       "c": "household",
-      "n": "Tide PODS Laundry Detergent Soap Pacs, Spring Meadow Scent, 16 Count",
-      "p": "$4.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 29 · out of stock on page"
-    },
-    {
-      "c": "household",
       "n": "Tide PODS Laundry Detergent Pacs with a Touch of Downy Freshness, 11 Count",
       "p": "$4.97",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · walmart.com"
     },
     {
       "c": "household",
@@ -22,15 +14,15 @@
       "p": "$9.94",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · walmart.com"
     },
     {
       "c": "household",
       "n": "Tide PODS Liquid Laundry Detergent Packs, Spring Meadow Scent, 31 Count",
-      "p": "$10.59",
+      "p": "$9.99",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · walmart.com"
     },
     {
       "c": "household",
@@ -38,7 +30,7 @@
       "p": "$12.97",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · walmart.com"
     },
     {
       "c": "household",
@@ -46,15 +38,15 @@
       "p": "$12.97",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · walmart.com"
     },
     {
       "c": "household",
-      "n": "Tide PODS Laundry Detergent Soap Pacs, Free and Gentle, 57 Count",
-      "p": "$14.97",
+      "n": "Tide PODS Ultra OXI Laundry Detergent Pacs, Free and Gentle, 57 Count",
+      "p": "$19.94",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · walmart.com"
     },
     {
       "c": "household",
@@ -62,7 +54,7 @@
       "p": "$19.94",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · walmart.com"
     },
     {
       "c": "household",
@@ -70,7 +62,7 @@
       "p": "$19.94",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · walmart.com"
     },
     {
       "c": "household",
@@ -78,7 +70,7 @@
       "p": "$21.24",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29 · was $26.75"
+      "x": "shelf price checked Dec 7 · walmart.com · was $24.99"
     },
     {
       "c": "household",
@@ -86,7 +78,23 @@
       "p": "$23.15",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29 · was $27.24 · low stock"
+      "x": "shelf price checked Dec 7 · walmart.com · was $27.24"
+    },
+    {
+      "c": "household",
+      "n": "Tide PODS Free & Gentle Laundry Detergent, 102 Count",
+      "p": "$24.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 7 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Tide Odor Defense + Oxi Laundry Detergent Pacs, Original Scent, 63 Count",
+      "p": "$20.18",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 7 · walmart.com · was $27.24"
     },
     {
       "c": "household",
@@ -94,7 +102,7 @@
       "p": "$20.94",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · walmart.com"
     },
     {
       "c": "household",
@@ -102,7 +110,7 @@
       "p": "$19.94",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · walmart.com"
     },
     {
       "c": "household",
@@ -110,167 +118,127 @@
       "p": "$19.94",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · walmart.com"
     },
     {
       "c": "household",
-      "n": "Crest Cavity Protection Toothpaste, Regular Paste, 5.7 oz",
-      "p": "$2.12",
+      "n": "Tide Liquid Laundry Detergent Plus a Boost of Ultra Downy, April Fresh, 117 fl oz, 83 Loads",
+      "p": "$19.94",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · walmart.com"
     },
     {
       "c": "household",
-      "n": "Crest Cavity Protection Toothpaste Gel, Cool Mint, 5.7 oz",
-      "p": "$2.27",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 29"
-    },
-    {
-      "c": "household",
-      "n": "Crest Plus Baking Soda & Peroxide Whitening Toothpaste, Fresh Mint, 2.4 oz",
-      "p": "$1.00",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 29"
-    },
-    {
-      "c": "household",
-      "n": "Crest 3D White Advanced Whitening Toothpaste, Radiant Mint, 2.4 oz",
-      "p": "$3.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 29"
-    },
-    {
-      "c": "household",
-      "n": "Crest Pro-Health Toothpaste, Clean Mint, 4.3 oz",
-      "p": "$3.93",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 29"
-    },
-    {
-      "c": "household",
-      "n": "Crest Pro-Health Gum Detoxify Deep Clean Toothpaste, Mint, 4.8 oz",
-      "p": "$8.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 29"
-    },
-    {
-      "c": "household",
-      "n": "Crest Pro-Health Gum and Enamel Repair Toothpaste, Advanced Whitening, 2.6 oz",
-      "p": "$4.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 29"
-    },
-    {
-      "c": "household",
-      "n": "Crest 3DWhite Brilliance Deep Stain Remover Toothpaste, Dazzling Mint, 2.1 oz",
-      "p": "$8.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 29"
-    },
-    {
-      "c": "household",
-      "n": "Crest 3DWhite Brilliance Deep Stain Remover Toothpaste, Dazzling Mint, 3.1 oz",
-      "p": "$11.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 29"
-    },
-    {
-      "c": "household",
-      "n": "Crest Premium Plus Scope Toothpaste, Minty Fresh, 5.2 oz",
-      "p": "$3.93",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Nov 29"
-    },
-    {
-      "c": "household",
-      "n": "Crest Complete Plus Scope Liquid Gel Toothpaste, 4.6 oz",
+      "n": "Crest Complete Plus Scope Minty Fresh Liquid Gel Toothpaste, 4.6 oz",
       "p": "$2.98",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · walmart.com"
     },
     {
       "c": "household",
-      "n": "Crest Kids Advanced Fluoride Toothpaste, Bubblegum, 4.2 oz",
+      "n": "Crest Kids Cavity Protection Toothpaste, Sparkle Fun, 4.6 oz",
+      "p": "$2.47",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 7 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Crest Kids Sugar Bacteria Shield Fluoride Toothpaste, Strawberry, 4.1 oz",
       "p": "$4.17",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · walmart.com"
     },
     {
       "c": "household",
-      "n": "Downy Intense Fabric Softener, Endless Spring, 24 fl oz, 32 Loads",
-      "p": "$2.97",
+      "n": "Crest Pro-Health Advanced Deep Clean Mint Toothpaste, 5.1 oz",
+      "p": "$4.97",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · walmart.com"
     },
     {
       "c": "household",
-      "n": "Downy Intense Fabric Softener Liquid, Floral Scent, 77 fl oz, 105 Loads",
+      "n": "Crest 3D White Brilliance Vibrant Peppermint Whitening Toothpaste, 4.6 oz",
       "p": "$7.97",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · walmart.com · Rollback, was $9.12"
     },
     {
       "c": "household",
-      "n": "Downy Calm Liquid Fabric Softener, White Tea and Bergamot, 56 fl oz, 83 Loads",
-      "p": "$9.97",
+      "n": "Crest 3D White Advanced Whitening Toothpaste, Radiant Mint, 0.85 oz Travel Size",
+      "p": "$1.47",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · walmart.com"
     },
     {
       "c": "household",
-      "n": "Downy Calm Liquid Fabric Softener, Lavender & Vanilla Bean, 93 fl oz, 138 Loads",
-      "p": "$12.97",
+      "n": "Crest 3D White Deep Stain Remover Toothpaste, Ultra White, 3.1 oz, 2 Pack",
+      "p": "$15.97",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · walmart.com · Rollback, was $19.97"
     },
     {
       "c": "household",
-      "n": "Downy Gentle Soft + Fresh Fabric Softener Liquid, Ocean Mist, 93 fl oz, 138 Loads",
-      "p": "$12.97",
+      "n": "Crest Pro-Health Complete Clean Mouthwash, Alcohol-Free, Clean Mint, 250 mL",
+      "p": "$3.12",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · walmart.com"
     },
     {
       "c": "household",
-      "n": "Downy Liquid Fabric Softener, April Fresh, 140 fl oz, 190 Loads",
-      "p": "$12.97",
+      "n": "Crest Cavity Protection Liquid Gel Toothpaste, Cool Mint, 6.4 oz",
+      "p": "$2.27",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · walmart.com · out of stock on page"
     },
     {
       "c": "household",
-      "n": "Downy Rinse Out Odor Laundry Rinse, Cool Cotton Scent, 36.7 fl oz",
-      "p": "$9.97",
+      "n": "A+D Medicated Rash Ointment 1.5 oz",
+      "p": "$4.97",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · Plainwell store page"
     },
     {
       "c": "household",
-      "n": "Downy Rinse Out Odor Laundry Rinse, Cool Cotton Scent, 48 fl oz",
-      "p": "$12.97",
+      "n": "Infants' Tylenol Acetaminophen Liquid Medicine, Grape, 2 fl oz",
+      "p": "From $9.97",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Nov 29"
+      "x": "shelf price checked Dec 7 · Plainwell store page"
+    },
+    {
+      "c": "household",
+      "n": "Huggies Natural Care Sensitive Fragrance-Free Baby Wipes, 3 Packs, 168 Wipes",
+      "p": "From $7.27",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 7 · Plainwell store page"
+    },
+    {
+      "c": "household",
+      "n": "Vaseline Advanced Repair Body Lotion, Unscented, 20.3 fl oz",
+      "p": "From $7.98",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 7 · Plainwell store page"
+    },
+    {
+      "c": "household",
+      "n": "Dreft Bundle of Bliss Baby Gift Set with Laundry Detergent and Stain Remover, 16 Loads",
+      "p": "$19.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 7 · Plainwell store page"
     },
     {
       "c": "household",
@@ -841,5 +809,5 @@
       "x": "Family Fare ad price Dec 6–12"
     }
   ],
-  "updated": "2026-12-06"
+  "updated": "2026-12-07"
 }

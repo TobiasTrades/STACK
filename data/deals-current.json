@@ -31,13 +31,20 @@
       "to": "2026-12-08"
     },
     "Walmart": {
-      "from": "2026-12-06",
+      "from": "2026-12-07",
       "note": "Walmart doesn't publish a weekly ad. These are rollbacks its store pages showed on the date checked; prices change without notice.",
       "src": "walmart.com store pages",
       "to": ""
     }
   },
   "items": [
+    {
+      "c": "drinks",
+      "n": "Great Value Purified Drinking Water, 16.9 fl oz Bottles, 40 Count Pack",
+      "p": "$5.37",
+      "s": "Walmart",
+      "x": "Rollback, was $5.97 · Hastings & Plainwell · checked Dec 7"
+    },
     {
       "c": "produce",
       "n": "Fresh Pineapple, Each",
@@ -51,13 +58,6 @@
       "p": "$3.88",
       "s": "Walmart",
       "x": "Rollback, was $4.48 · Plainwell · checked Dec 1"
-    },
-    {
-      "c": "produce",
-      "n": "Marketside Fresh Shredded Iceberg Lettuce, 8 oz Bag",
-      "p": "$1.97",
-      "s": "Walmart",
-      "x": "Rollback, was $2.32 · Plainwell · checked Dec 1"
     },
     {
       "c": "produce",
@@ -113,21 +113,21 @@
       "n": "Fresh Whole Russet Potatoes, 5 lb Bag",
       "p": "$2.47",
       "s": "Walmart",
-      "x": "Rollback, was $3.24 · Hastings & Plainwell · checked Dec 6"
+      "x": "Rollback, was $3.24 · Hastings & Plainwell · checked Dec 7"
     },
     {
       "c": "produce",
       "n": "Baby Peeled Carrots, 1 lb Bag",
       "p": "$0.93",
       "s": "Walmart",
-      "x": "Rollback, was $1.32 · Hastings & Plainwell · checked Dec 6"
+      "x": "Rollback, was $1.32 · Hastings & Plainwell · checked Dec 7"
     },
     {
       "c": "pantry",
       "n": "Great Value All-Purpose Enriched Bleached Wheat Flour, 5 lb Bag",
       "p": "From $1.97",
       "s": "Walmart",
-      "x": "Rollback · Plainwell · checked Dec 6"
+      "x": "Rollback · Plainwell · checked Dec 7"
     },
     {
       "c": "dairy",
@@ -141,7 +141,7 @@
       "n": "Nestle Toll House Milk Chocolate Baking Chips, 11.5 oz Bag",
       "p": "From $3.97",
       "s": "Walmart",
-      "x": "Rollback · Plainwell · checked Dec 6"
+      "x": "Rollback · Plainwell · checked Dec 7"
     },
     {
       "c": "pantry",
@@ -151,18 +151,11 @@
       "x": "Rollback, was $0.77 · Hastings & Plainwell · checked Dec 1"
     },
     {
-      "c": "produce",
-      "n": "Fresh Whole Celery, Each",
-      "p": "$0.94",
-      "s": "Walmart",
-      "x": "was $2.16 · Hastings (Plainwell $1.46) · checked Dec 4"
-    },
-    {
       "c": "deli",
       "n": "Claussen Kosher Dill Pickle Sandwich Slices, 20 fl oz Jar",
       "p": "$4.93",
       "s": "Walmart",
-      "x": "Rollback, was $5.48 · Hastings · checked Dec 6"
+      "x": "Rollback, was $5.48 · Hastings · checked Dec 7"
     },
     {
       "c": "produce",
@@ -176,28 +169,21 @@
       "n": "Pampers Swaddlers Fragrance Free Baby Diapers Size 4, 66 Count",
       "p": "$9.97",
       "s": "Walmart",
-      "x": "Rollback (shown as From $9.97) · Plainwell · checked Dec 6"
+      "x": "Rollback (shown as From $9.97) · Plainwell · checked Dec 7"
     },
     {
       "c": "household",
       "n": "Dr. Brown's Natural Flow Anti-Colic Options+ Narrow Baby Bottle, 4oz, Slow Flow, 3 Pack",
       "p": "$16.97",
       "s": "Walmart",
-      "x": "Rollback (shown as From $16.97) · Plainwell · checked Dec 5"
+      "x": "Rollback (shown as From $16.97) · Plainwell · checked Dec 7"
     },
     {
       "c": "produce",
       "n": "Fresh Cucumber, Each",
       "p": "$0.73",
       "s": "Walmart",
-      "x": "was $0.76 · Hastings · checked Dec 6"
-    },
-    {
-      "c": "produce",
-      "n": "Fresh Green Bell Pepper, Each",
-      "p": "$0.83",
-      "s": "Walmart",
-      "x": "was $0.86 · Hastings · checked Nov 30"
+      "x": "was $0.76 · Hastings (Plainwell $0.76) · checked Dec 7"
     },
     {
       "c": "meat",
@@ -268,6 +254,111 @@
       "p": "From $1.00",
       "s": "Walmart",
       "x": "Rollback · Plainwell · checked Dec 2"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Mandarin Oranges, 3 lb Bag",
+      "p": "$4.33",
+      "s": "Walmart",
+      "x": "Rollback, was $4.97 · Hastings & Plainwell · checked Dec 7"
+    },
+    {
+      "c": "pantry",
+      "n": "Maruchan Ramen Noodle Soup, Chicken Flavor Instant Noodles, 3 oz, pack of 12",
+      "p": "$3.58",
+      "s": "Walmart",
+      "x": "Rollback, was $4.02 · Plainwell · checked Dec 7"
+    },
+    {
+      "c": "snacks",
+      "n": "Doritos Nacho Cheese Tortilla Chips, 9.25 oz Bag",
+      "p": "$3.97",
+      "s": "Walmart",
+      "x": "Rollback, was $4.48 · Hastings & Plainwell · checked Dec 7"
+    },
+    {
+      "c": "snacks",
+      "n": "Doritos Nacho Cheese Tortilla Chips, Party Size, 14.5 oz Bag",
+      "p": "$4.94",
+      "s": "Walmart",
+      "x": "Rollback, was $5.94 · Hastings & Plainwell · checked Dec 7"
+    },
+    {
+      "c": "snacks",
+      "n": "Fruit Roll-Ups, Fruit by the Foot, Gushers Fruit Flavored Snacks (16 Pouches)",
+      "p": "$4.97",
+      "s": "Walmart",
+      "x": "Rollback, was $5.78 · Hastings & Plainwell · checked Dec 7"
+    },
+    {
+      "c": "drinks",
+      "n": "Dr Pepper Soda, 12 fl oz, 12 Pack Cans",
+      "p": "$5.97",
+      "s": "Walmart",
+      "x": "Rollback, was $8.42 · Plainwell (Hastings $8.42) · checked Dec 7"
+    },
+    {
+      "c": "drinks",
+      "n": "Dr Pepper Soda Pop, 7.5 fl oz, 10 Pack Cans",
+      "p": "$4.97",
+      "s": "Walmart",
+      "x": "Rollback, was $6.52 · Hastings (out of stock) · checked Dec 4"
+    },
+    {
+      "c": "snacks",
+      "n": "Great Value Honey Graham Crackers, 14.4 oz, 3 Count",
+      "p": "From $1.94",
+      "s": "Walmart",
+      "x": "Rollback · Plainwell · checked Dec 3"
+    },
+    {
+      "c": "pantry",
+      "n": "Miracle Whip Mayo-like Dressing, 30 fl oz Jar",
+      "p": "From $4.93",
+      "s": "Walmart",
+      "x": "Rollback · Hastings · checked Dec 7"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Bulk Yellow Lemons",
+      "p": "$0.64",
+      "s": "Walmart",
+      "x": "was $0.68 · Hastings (Plainwell $0.68) · checked Dec 7"
+    },
+    {
+      "c": "meat",
+      "n": "73% Lean / 27% Fat Ground Beef, 1 lb Roll",
+      "p": "$4.94",
+      "s": "Walmart",
+      "x": "Rollback, was $6.44 · Plainwell · checked Dec 7"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Iceberg Lettuce, Each",
+      "p": "$2.25",
+      "s": "Walmart",
+      "x": "was $2.57 · Plainwell (Hastings $2.37) · checked Dec 7"
+    },
+    {
+      "c": "household",
+      "n": "Boudreaux's Butt Paste Maximum Strength Diaper Rash Cream, 4 oz Tube",
+      "p": "$7.47",
+      "s": "Walmart",
+      "x": "was $9.85 · Plainwell · checked Dec 6"
+    },
+    {
+      "c": "pantry",
+      "n": "Nestle Toll House Semi Sweet Chocolate Baking Chips, 12 oz Bag",
+      "p": "$3.97",
+      "s": "Walmart",
+      "x": "was $4.96 · Plainwell · checked Dec 6"
+    },
+    {
+      "c": "household",
+      "n": "Clorox ToiletWand All in One Toilet Cleaning System, ToiletWand, Storage Caddy and 6 Refills",
+      "p": "From $11.54",
+      "s": "Walmart",
+      "x": "Rollback · Hastings · checked Dec 7"
     },
     {
       "c": "produce",
@@ -1966,104 +2057,6 @@
       "s": "Save A Lot"
     },
     {
-      "c": "produce",
-      "n": "Fresh Mandarin Oranges, 3 lb Bag",
-      "p": "$4.33",
-      "s": "Walmart",
-      "x": "Rollback, was $4.97 · Hastings & Plainwell · checked Dec 6"
-    },
-    {
-      "c": "pantry",
-      "n": "Maruchan Ramen Noodle Soup, Chicken Flavor Instant Noodles, 3 oz, pack of 12",
-      "p": "$3.58",
-      "s": "Walmart",
-      "x": "Rollback, was $4.02 · Plainwell (Hastings was $3.98) · checked Dec 6"
-    },
-    {
-      "c": "snacks",
-      "n": "Doritos Nacho Cheese Tortilla Chips, 9.25 oz Bag",
-      "p": "$3.97",
-      "s": "Walmart",
-      "x": "Rollback, was $4.48 · Plainwell · checked Dec 6"
-    },
-    {
-      "c": "snacks",
-      "n": "Doritos Nacho Cheese Tortilla Chips, Party Size, 14.5 oz Bag",
-      "p": "$4.94",
-      "s": "Walmart",
-      "x": "Rollback, was $5.94 · Hastings & Plainwell · checked Dec 6"
-    },
-    {
-      "c": "snacks",
-      "n": "Fruit Roll-Ups, Fruit by the Foot, Gushers Fruit Flavored Snacks (16 Pouches)",
-      "p": "$4.97",
-      "s": "Walmart",
-      "x": "Rollback, was $5.78 · Plainwell · checked Dec 6"
-    },
-    {
-      "c": "drinks",
-      "n": "Dr Pepper Soda, 12 fl oz, 12 Pack Cans",
-      "p": "$5.97",
-      "s": "Walmart",
-      "x": "Rollback, was $8.42 · Plainwell · checked Dec 6"
-    },
-    {
-      "c": "drinks",
-      "n": "Dr Pepper Soda Pop, 7.5 fl oz, 10 Pack Cans",
-      "p": "$4.97",
-      "s": "Walmart",
-      "x": "Rollback, was $6.52 · Hastings (out of stock) · checked Dec 4"
-    },
-    {
-      "c": "snacks",
-      "n": "Great Value Honey Graham Crackers, 14.4 oz, 3 Count",
-      "p": "From $1.94",
-      "s": "Walmart",
-      "x": "Rollback · Plainwell · checked Dec 3"
-    },
-    {
-      "c": "pantry",
-      "n": "Miracle Whip Mayo-like Dressing, 30 fl oz Jar",
-      "p": "From $4.93",
-      "s": "Walmart",
-      "x": "Rollback · Hastings & Plainwell · checked Dec 6"
-    },
-    {
-      "c": "produce",
-      "n": "Fresh Cantaloupe, Each",
-      "p": "$2.88",
-      "s": "Walmart",
-      "x": "was $2.97 · Hastings (Plainwell $2.97) · checked Dec 4"
-    },
-    {
-      "c": "produce",
-      "n": "Fresh Bulk Yellow Lemons",
-      "p": "$0.64",
-      "s": "Walmart",
-      "x": "was $0.68 · Hastings · checked Dec 3"
-    },
-    {
-      "c": "meat",
-      "n": "73% Lean / 27% Fat Ground Beef, 1 lb Roll",
-      "p": "$4.94",
-      "s": "Walmart",
-      "x": "Rollback, was $6.44 · Hastings & Plainwell · checked Dec 6"
-    },
-    {
-      "c": "produce",
-      "n": "Fresh Iceberg Lettuce, Each",
-      "p": "$2.25",
-      "s": "Walmart",
-      "x": "was $2.57 · Plainwell · checked Dec 6"
-    },
-    {
-      "c": "household",
-      "n": "Boudreaux's Butt Paste Maximum Strength Diaper Rash Cream, 4 oz Tube",
-      "p": "$7.47",
-      "s": "Walmart",
-      "x": "was $9.85 · Plainwell · checked Dec 6"
-    },
-    {
       "c": "bakery",
       "n": "Artisan Sourdough Bread, 24 oz",
       "p": "$4.99",
@@ -3716,14 +3709,7 @@
       "n": "Arm & Hammer Liquid Laundry Detergent 100.5–105 oz, Fabric Rinse 50 oz or Power Paks 42 ct",
       "p": "$9.99",
       "s": "Family Fare"
-    },
-    {
-      "c": "pantry",
-      "n": "Nestle Toll House Semi Sweet Chocolate Baking Chips, 12 oz Bag",
-      "p": "$3.97",
-      "s": "Walmart",
-      "x": "was $4.96 · Plainwell · checked Dec 6"
     }
   ],
-  "updated": "2026-12-06"
+  "updated": "2026-12-07"
 }
