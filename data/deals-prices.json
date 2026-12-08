@@ -242,78 +242,6 @@
     },
     {
       "c": "household",
-      "n": "Bounty Essentials Paper Towels Select-A-Size, 2 Triple Rolls, White, 162 Sheets Per Roll",
-      "p": "$5.12",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 30"
-    },
-    {
-      "c": "household",
-      "n": "Bounty Paper Towels Select-A-Size White, 6 Triple Rolls, 123 Sheets Per Roll",
-      "p": "$17.82",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 30"
-    },
-    {
-      "c": "household",
-      "n": "Bounty Paper Towels Select-A-Size White, 12 Double Rolls, 82 Sheets per Roll",
-      "p": "$23.58",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 30"
-    },
-    {
-      "c": "household",
-      "n": "Bounty Paper Towels Select-A-Size White, 6 Mega Rolls, 164 Sheets per Roll",
-      "p": "$20.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 30 · was $23.58"
-    },
-    {
-      "c": "household",
-      "n": "Charmin Ultra Soft Toilet Paper, 12 Mega XL Rolls",
-      "p": "$21.56",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 30"
-    },
-    {
-      "c": "household",
-      "n": "Charmin Ultra Soft Toilet Paper, 12 Mega XXL Rolls",
-      "p": "$26.48",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 30"
-    },
-    {
-      "c": "household",
-      "n": "Charmin Ultra Strong Toilet Paper 12 Mega XL Rolls, 330 Sheets Per Roll",
-      "p": "$17.96",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 30 · Rollback, was $21.56"
-    },
-    {
-      "c": "household",
-      "n": "Puffs Plus Lotion Facial Tissue, 6 Family Boxes, 124 Tissues Per Box",
-      "p": "$9.98",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 30"
-    },
-    {
-      "c": "household",
-      "n": "Bounce Select a Size Fabric Softener Dryer Sheets, Outdoor Fresh, 400 Count",
-      "p": "$15.27",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Nov 30 · was $18.99"
-    },
-    {
-      "c": "household",
       "n": "Gain Flings Liquid Laundry Detergent, Island Fresh Scent, 16 Count",
       "p": "$14.19",
       "r": 1,
@@ -807,7 +735,47 @@
       "r": 1,
       "s": "Family Fare",
       "x": "Family Fare ad price Dec 6–12"
+    },
+    {
+      "c": "household",
+      "n": "Gain Flings 3-in-1 Oxi Boost and Febreze Laundry Detergent Pacs, Original Scent, 14 Count",
+      "p": "$3.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 8 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Old Spice Antiperspirant Deodorant for Men, NFL Collection, 2.6 oz",
+      "p": "$6.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 8 · walmart.com Rollback, was $8.97"
+    },
+    {
+      "c": "household",
+      "n": "Old Spice Body Wash for Men, NFL Collection, 24 fl oz",
+      "p": "$6.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 8 · walmart.com Rollback, was $8.97"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Ultra Dishwashing Liquid Dish Soap Refill Jug, Strawberry Fields, 67 fl oz",
+      "p": "$8.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 8 · walmart.com Rollback, was $9.94"
+    },
+    {
+      "c": "household",
+      "n": "Oral-B Pro-Health CrossAction Manual Toothbrush, Soft, 2 Count",
+      "p": "$6.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 8 · walmart.com Rollback, was $8.97"
     }
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }

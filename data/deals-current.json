@@ -31,9 +31,9 @@
       "to": "2026-12-08"
     },
     "Walmart": {
-      "from": "2026-12-07",
+      "from": "2026-12-08",
       "note": "Walmart doesn't publish a weekly ad. These are rollbacks its store pages showed on the date checked; prices change without notice.",
-      "src": "walmart.com store pages",
+      "src": "walmart.com store pages, walmart.com/rollback",
       "to": ""
     }
   },
@@ -3709,7 +3709,210 @@
       "n": "Arm & Hammer Liquid Laundry Detergent 100.5–105 oz, Fabric Rinse 50 oz or Power Paks 42 ct",
       "p": "$9.99",
       "s": "Family Fare"
+    },
+    {
+      "c": "snacks",
+      "n": "Planters Lightly Salted Deluxe Mixed Nuts, 15.25 oz Can",
+      "p": "$10.98",
+      "s": "Walmart",
+      "x": "Rollback, was $12.22 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "drinks",
+      "n": "Great Value Sport Hydration Beverage, Variety Pack, 12 fl oz, 18 Count",
+      "p": "$6.98",
+      "s": "Walmart",
+      "x": "Rollback, was $7.98 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "snacks",
+      "n": "Lay's Wavy Potato Chips, Original Flavor, 7.75 oz Bag",
+      "p": "$2.50",
+      "s": "Walmart",
+      "x": "Rollback, was $2.97 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "snacks",
+      "n": "Lay's Classic Potato Chips, 8 oz Bag",
+      "p": "$2.50",
+      "s": "Walmart",
+      "x": "Rollback, was $2.97 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "drinks",
+      "n": "Ocean Spray Cran-Watermelon Cranberry Watermelon Juice Drink, 64 fl oz Bottle",
+      "p": "$2.98",
+      "s": "Walmart",
+      "x": "Rollback, was $3.67 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "drinks",
+      "n": "Ocean Spray Cran X Passion Fruit Juice Drink, 64 fl oz Bottle",
+      "p": "$2.98",
+      "s": "Walmart",
+      "x": "Rollback, was $3.67 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "drinks",
+      "n": "Manzanita Sol Apple Soda, 12 oz Cans, 24 Count",
+      "p": "$12.57",
+      "s": "Walmart",
+      "x": "Rollback, was $14.62 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "drinks",
+      "n": "Free Rein Coffee Company Caramel Protein Pods, 10 Count",
+      "p": "$10.77",
+      "s": "Walmart",
+      "x": "Rollback, was $11.97 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "drinks",
+      "n": "Green Mountain Coffee Hazelnut Flavored K-Cup Pods, Light Roast, 24 Count",
+      "p": "$13.97",
+      "s": "Walmart",
+      "x": "Rollback, was $21.50 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "pantry",
+      "n": "McCormick Kosher Pumpkin Pie Spice, 1.12 oz Bottle",
+      "p": "$4.88",
+      "s": "Walmart",
+      "x": "Rollback, was $5.42 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "snacks",
+      "n": "Ghirardelli Premium Dark Orange Dark Chocolate Bar, 3.5 oz Bar",
+      "p": "$4.97",
+      "s": "Walmart",
+      "x": "Rollback, was $5.78 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "snacks",
+      "n": "Zero White Fudge, Caramel, Peanut, Almond Nougat King Size Candy Bar, 3.4 oz",
+      "p": "$2.50",
+      "s": "Walmart",
+      "x": "Rollback, was $2.78 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "household",
+      "n": "Great Value Wet & Dry Mop Sweeper Kit with 10 Cloth Refills",
+      "p": "$9.97",
+      "s": "Walmart",
+      "x": "Rollback, was $11.98 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "household",
+      "n": "Nauzene Upset Stomach & Nausea Relief Ginger Honey Flavor Chews, 42 Count",
+      "p": "$6.00",
+      "s": "Walmart",
+      "x": "Rollback, was $7.34 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "household",
+      "n": "Airborne 1000mg Vitamin C Effervescent Tablets, Zesty Orange, 10 Count",
+      "p": "$7.32",
+      "s": "Walmart",
+      "x": "Rollback, was $8.37 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "household",
+      "n": "Colgate Kids Power Toothbrush, Minions, 1 Pack",
+      "p": "$5.00",
+      "s": "Walmart",
+      "x": "Rollback, was $6.24 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "household",
+      "n": "Oral-B Pro-Health CrossAction Toothbrush, Soft, NFL team, 2 Count",
+      "p": "$6.97",
+      "s": "Walmart",
+      "x": "Rollback, was $8.97 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "household",
+      "n": "Old Spice Body Wash for Men, NFL Collection, 24 fl oz",
+      "p": "$6.97",
+      "s": "Walmart",
+      "x": "Rollback, was $8.97 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "household",
+      "n": "Old Spice Antiperspirant Deodorant for Men, NFL Collection, 2.6 oz",
+      "p": "$6.97",
+      "s": "Walmart",
+      "x": "Rollback, was $8.97 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Ultra Dishwashing Liquid Refill Jug, Strawberry Fields, 67 fl oz",
+      "p": "$8.94",
+      "s": "Walmart",
+      "x": "Rollback, was $9.94 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "snacks",
+      "n": "Mounds Coconut and Dark Chocolatey King Size Candy Bars, 3.5 oz",
+      "p": "$2.50",
+      "s": "Walmart",
+      "x": "Rollback, was $2.78 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "snacks",
+      "n": "Almond Joy Coconut and Almond King Size Candy Bars, 3.22 oz",
+      "p": "$2.50",
+      "s": "Walmart",
+      "x": "Rollback, was $2.78 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "snacks",
+      "n": "Reese's Milk Chocolate King Size Peanut Butter Cups, 2.8 oz",
+      "p": "$2.50",
+      "s": "Walmart",
+      "x": "Rollback, was $2.78 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "snacks",
+      "n": "Reese's Sticks King Size Candy Bar, 3 oz",
+      "p": "$2.50",
+      "s": "Walmart",
+      "x": "Rollback, was $2.78 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "snacks",
+      "n": "Reese's Big Cup King Size Peanut Butter Cups, 2.8 oz",
+      "p": "$2.50",
+      "s": "Walmart",
+      "x": "Rollback, was $2.78 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "drinks",
+      "n": "OLIPOP Prebiotic Soda, Classic Grape, 12 fl oz, 4 Pack",
+      "p": "$7.88",
+      "s": "Walmart",
+      "x": "Rollback, was $9.22 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "drinks",
+      "n": "La Colombe Liberty Blend Medium Roast Ground Coffee, 12 oz Tin",
+      "p": "$11.48",
+      "s": "Walmart",
+      "x": "Rollback, was $12.76 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "dairy",
+      "n": "Nestle Carnation Caramel Flavored Evaporated Milk, 12 fl oz",
+      "p": "$1.48",
+      "s": "Walmart",
+      "x": "Rollback, was $1.72 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
+    },
+    {
+      "c": "drinks",
+      "n": "Green Mountain Coffee Nantucket Blend Medium Roast K-Cup Pods, 60 Count",
+      "p": "$33.97",
+      "s": "Walmart",
+      "x": "Rollback, was $38.32 · walmart.com rollbacks (online price; confirm at Hastings/Plainwell) · checked Dec 8"
     }
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }
