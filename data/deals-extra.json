@@ -11,6 +11,12 @@
       "note": "Weekly ad Sun Dec 6–Sat Dec 12. No '$5 off $25' deal shown this week. Prices and availability vary by store.",
       "src": "weeklyadhunters.com/dollar-general-weekly-ad/, weeklyad.io/dollar-general",
       "to": "2026-12-12"
+    },
+    "Target": {
+      "from": "2026-12-06",
+      "note": "Target weekly ad Sun Dec 6–Sat Dec 12 (text list is partial; prices may vary by store).",
+      "src": "weeklyad.io/target",
+      "to": "2026-12-12"
     }
   },
   "items": [
@@ -1007,7 +1013,75 @@
       "p": "$20.50",
       "s": "Dollar General",
       "x": "Dec 6–12"
+    },
+    {
+      "c": "produce",
+      "n": "Good & Gather Sun Beams Mandarin Oranges, 3 lb",
+      "p": "$4.39",
+      "s": "Target"
+    },
+    {
+      "c": "dairy",
+      "n": "Good & Gather Cream Cheese, 8 oz",
+      "p": "$1.69",
+      "s": "Target"
+    },
+    {
+      "c": "dairy",
+      "n": "Good & Gather Shredded Cheese, 8 oz",
+      "p": "$1.99",
+      "s": "Target"
+    },
+    {
+      "c": "dairy",
+      "n": "Good & Gather Salted Butter, 1 lb",
+      "p": "$3.19",
+      "s": "Target"
+    },
+    {
+      "c": "drinks",
+      "n": "Good & Gather Orange Juice, 52 oz",
+      "p": "$4.19",
+      "s": "Target"
+    },
+    {
+      "c": "drinks",
+      "n": "LaCroix Sparkling Water, 8 pk",
+      "p": "3 for $11",
+      "s": "Target"
+    },
+    {
+      "c": "dairy",
+      "n": "Chobani Greek Yogurt, 4 pk (select)",
+      "p": "2 for $10",
+      "s": "Target"
+    },
+    {
+      "c": "drinks",
+      "n": "Folgers Canned Coffee (select)",
+      "p": "$10.99",
+      "s": "Target"
+    },
+    {
+      "c": "household",
+      "n": "Febreze Air Mist Cranberry Crumble, 8.81 oz",
+      "p": "$3.99",
+      "s": "Target",
+      "x": "Buy 1, Get 1 25% off air care"
+    },
+    {
+      "c": "household",
+      "n": "Lysol Air Sanitizer Spray Apple Cinnamon, 10 oz",
+      "p": "$6.99",
+      "s": "Target",
+      "x": "Buy 1, Get 1 25% off air care"
+    },
+    {
+      "c": "household",
+      "n": "up&up Aluminum Turkey Roasting Pan, 1 ct",
+      "p": "$5.39",
+      "s": "Target"
     }
   ],
-  "updated": "2026-12-06"
+  "updated": "2026-12-09"
 }

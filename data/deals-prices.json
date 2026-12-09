@@ -242,62 +242,6 @@
     },
     {
       "c": "household",
-      "n": "Gain Flings Liquid Laundry Detergent, Island Fresh Scent, 16 Count",
-      "p": "$14.19",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Dec 1 · was $16.56 · out of stock online"
-    },
-    {
-      "c": "household",
-      "n": "Prilosec OTC Omeprazole 20mg Acid Reducer, 14 Count",
-      "p": "$10.48",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Dec 1 · out of stock online"
-    },
-    {
-      "c": "household",
-      "n": "Cascade Complete Dishwasher Pods, Lemon, 78 Count",
-      "p": "$19.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Dec 1 (sold by Walmart.com)"
-    },
-    {
-      "c": "household",
-      "n": "Gillette Antiperspirant and Deodorant for Men, Clear Gel, Cool Wave, 2.85 oz",
-      "p": "$4.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Dec 1 (sold by Walmart.com)"
-    },
-    {
-      "c": "household",
-      "n": "Herbal Essences Classics Hydrate Coconut Water & Jasmine Shampoo 13.5 fl oz",
-      "p": "$6.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Dec 1 (sold by Walmart.com)"
-    },
-    {
-      "c": "household",
-      "n": "Puffs Plus Lotion Facial Tissues, 4 Family Boxes, 124 tissues per box",
-      "p": "$6.98",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Dec 1 (sold by Walmart.com) · low stock"
-    },
-    {
-      "c": "household",
-      "n": "Puffs Plus Lotion Facial Tissue, 4 Mega Cube Boxes, 72 tissues per box",
-      "p": "$5.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Dec 1 · was $6.98"
-    },
-    {
-      "c": "household",
       "n": "Palmolive Ultra Strength Liquid Dish Soap, 20 fl oz",
       "p": "$2.68",
       "r": 1,
@@ -311,62 +255,6 @@
       "r": 1,
       "s": "Walmart",
       "x": "walmart.com online price checked Dec 2 (sold by Walmart.com)"
-    },
-    {
-      "c": "household",
-      "n": "Tide Liquid Detergent, Pods, Power Pods or evo (select sizes)",
-      "p": "$11.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 2–8"
-    },
-    {
-      "c": "household",
-      "n": "Cascade Action Pacs (select sizes)",
-      "p": "$12.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 2–8"
-    },
-    {
-      "c": "household",
-      "n": "Charmin Bath Tissue or Bounty Paper Towels (select sizes)",
-      "p": "$6.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 2–8"
-    },
-    {
-      "c": "household",
-      "n": "Charmin Essentials Bath Tissue (select sizes)",
-      "p": "$6.79",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 2–8"
-    },
-    {
-      "c": "household",
-      "n": "Cottonelle Bath Tissue (select sizes)",
-      "p": "$6.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 2–8"
-    },
-    {
-      "c": "household",
-      "n": "Kleenex Facial Tissue, 4 pk",
-      "p": "$6.49",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 2–8"
-    },
-    {
-      "c": "household",
-      "n": "Brawny Paper Towels (select sizes)",
-      "p": "$5.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 2–8"
     },
     {
       "c": "household",
@@ -775,7 +663,135 @@
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Dec 8 · walmart.com Rollback, was $8.97"
+    },
+    {
+      "c": "household",
+      "n": "Tide Liquid Laundry Detergent 73–84 oz, PODS 32–42 ct or Power PODS 25 ct",
+      "p": "$12.99",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 9–15 ($7.99 after $5 mPerks)"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Ultra Bath Tissue 12 Mega Rolls",
+      "p": "$14.99",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 9–15 ($12.99 after $2 mPerks)"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Paper Towels 6 Triple Rolls",
+      "p": "$16.99",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 9–15 ($14.99 after $2 mPerks)"
+    },
+    {
+      "c": "household",
+      "n": "Cascade Action Pacs Platinum Plus 47 ct, Platinum 59 ct or Complete 78 ct dishwasher detergent",
+      "p": "$15.99",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 9–15 ($12.99 after $3 mPerks)"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Platinum Dish Soap (select sizes)",
+      "p": "$3.99",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 9–15"
+    },
+    {
+      "c": "household",
+      "n": "Gain Liquid Laundry Detergent or Flings (select sizes)",
+      "p": "$11.99",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 9–15"
+    },
+    {
+      "c": "household",
+      "n": "Downy or Gain Liquid Fabric Softener, Beads or Bounce Sheets (select sizes)",
+      "p": "$9.99",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 9–15"
+    },
+    {
+      "c": "household",
+      "n": "Secret or Old Spice Deodorant 2.6–4.1 oz",
+      "p": "$7.00",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 9–15 (2 for $14)"
+    },
+    {
+      "c": "household",
+      "n": "Old Spice Body Wash 30–35 fl oz",
+      "p": "$10.49",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 9–15 ($8.49 after $2 mPerks)"
+    },
+    {
+      "c": "household",
+      "n": "Olay or Old Spice Body Wash 18–24 fl oz",
+      "p": "$6.00",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 9–15 (2 for $12)"
+    },
+    {
+      "c": "household",
+      "n": "Pantene Abundant & Strong Shampoo or Conditioner 8–13.5 fl oz",
+      "p": "$14.99",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 9–15 ($10.99 after $4 mPerks)"
+    },
+    {
+      "c": "household",
+      "n": "Vicks PainQuil 12 fl oz",
+      "p": "$8.99",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 9–15 ($5.99 after $3 mPerks)"
+    },
+    {
+      "c": "household",
+      "n": "Mr. Clean All Purpose Cleaner or Magic Eraser",
+      "p": "$3.99",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 9–15"
+    },
+    {
+      "c": "household",
+      "n": "Swiffer Sweeper Refills, PowerMop Pads or WetJet Pads",
+      "p": "$7.99",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 9–15"
+    },
+    {
+      "c": "household",
+      "n": "Finish Dishwasher Pods or Jet-Dry Rinse Aid",
+      "p": "$8.99",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 9–15"
+    },
+    {
+      "c": "household",
+      "n": "Dove Men Body Wash 26–30 fl oz or Bar Soap 6 ct",
+      "p": "$10.99",
+      "r": 1,
+      "s": "Meijer",
+      "x": "Meijer ad sale price Dec 9–15 ($9.99 after $1 mPerks)"
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }
