@@ -242,22 +242,6 @@
     },
     {
       "c": "household",
-      "n": "Palmolive Ultra Strength Liquid Dish Soap, 20 fl oz",
-      "p": "$2.68",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Dec 2 (sold by Walmart.com)"
-    },
-    {
-      "c": "household",
-      "n": "Lysol Laundry Sanitizer, Crisp Linen, 41 fl oz",
-      "p": "$7.47",
-      "r": 1,
-      "s": "Walmart",
-      "x": "walmart.com online price checked Dec 2 (sold by Walmart.com)"
-    },
-    {
-      "c": "household",
       "n": "Secret Outlast Antiperspirant Deodorant for Women, Invisible Solid, Completely Clean, 2.6 oz",
       "p": "$7.97",
       "r": 1,
@@ -791,7 +775,279 @@
       "r": 1,
       "s": "Meijer",
       "x": "Meijer ad sale price Dec 9–15 ($9.99 after $1 mPerks)"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Platinum Plus Liquid Dish Soap, 51.5 oz",
+      "p": "$9.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com · Rollback, was $11.84"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Platinum Plus Dish Soap, 13.6 oz EZ-Squeeze Bottle",
+      "p": "$4.14",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Ultra Liquid Dish Soap, Original, 5.8 oz",
+      "p": "$1.00",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Powerwash Spray Dish Soap Starter Kit, 16 fl oz",
+      "p": "$5.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Ultra Dish Soap Refill Jug, Original, 67 fl oz",
+      "p": "$8.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com · Rollback, was $9.94"
+    },
+    {
+      "c": "household",
+      "n": "Gain Plus Liquid Laundry Detergent, Moonlight Breeze, 133 fl oz, 101 Loads",
+      "p": "$17.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Gain Plus Liquid Laundry Detergent, Moonlight Breeze, 170 fl oz, 129 Loads",
+      "p": "$21.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Tide evo Laundry Detergent Tiles, Original, 42 Count",
+      "p": "$19.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Cascade Platinum Plus Dishwasher Detergent Pods, 62 Count",
+      "p": "$24.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Cascade Complete Dishwasher Detergent Liquid Gel, 120 fl oz",
+      "p": "$11.48",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Essentials Paper Towels Select-A-Size, 2 Triple Rolls",
+      "p": "$5.12",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Paper Towels Select-A-Size Print, 2 Triple Rolls",
+      "p": "$7.32",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Paper Towels Select-A-Size, 6 Triple Rolls",
+      "p": "$17.82",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Toilet Paper Ultra Strong, 12 Mega Rolls",
+      "p": "$14.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Toilet Paper Ultra Strong, 12 Mega XL Rolls",
+      "p": "$17.96",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com · Rollback, was $21.56"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Ultra Soft Toilet Paper, 24 Mega Rolls",
+      "p": "$27.52",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Mr. Clean All Purpose Cleaner, Fresh Pine, 41 fl oz",
+      "p": "$5.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Febreze Air Freshener Spray, Baked Cinnamon Apple, 8.1 oz",
+      "p": "$3.44",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Febreze Fabric Refresher, Cranberry Crumble, 23.6 oz",
+      "p": "$6.24",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Downy Wrinkle Releaser Fabric Spray, Crisp Linen, Travel Size, 3 fl oz",
+      "p": "$1.50",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com · was $4.92"
+    },
+    {
+      "c": "household",
+      "n": "Dreft Newborn Liquid Laundry Detergent, 46 fl oz, 32 Loads",
+      "p": "$18.99",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com · was $24.94"
+    },
+    {
+      "c": "household",
+      "n": "Persil Advanced Clean Oxi+Odor Fighter Liquid Laundry Detergent, 126 fl oz",
+      "p": "$20.12",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Purex Liquid Laundry Detergent, Fresh Mountain Breeze, 66 fl oz",
+      "p": "$5.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Kleenex Ultra Soft Facial Tissues, 4 Pack",
+      "p": "$5.88",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com · Rollback, was $6.98"
+    },
+    {
+      "c": "household",
+      "n": "Kleenex On-The-Go Travel Tissues, 3 Pack",
+      "p": "$1.50",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Finish Quantum Free & Clear Dishwasher Pods, 84 Count",
+      "p": "$22.98",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Clorox Disinfecting Wipes, 75 Count, 3 Pack",
+      "p": "$12.78",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Lysol Disinfecting Wipes, 80 Count, 4 Pack",
+      "p": "$14.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Scott 1000 Toilet Paper, 12 Rolls",
+      "p": "$9.87",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com · Rollback, was $10.97"
+    },
+    {
+      "c": "household",
+      "n": "Angel Soft Toilet Paper, 9 Mega Rolls",
+      "p": "$7.48",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Cottonelle Ultra Soft Toilet Paper, 36 Mega Rolls",
+      "p": "$26.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Reynolds Kitchens Parchment Paper, 50 sq ft",
+      "p": "$4.14",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Palmolive Ultra Dish Soap, Winter Mint, 20 fl oz",
+      "p": "$2.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com · Rollback, was $3.48"
+    },
+    {
+      "c": "household",
+      "n": "Windex Fast Shine Foam Glass Cleaner, 19 oz",
+      "p": "$2.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 10 · walmart.com"
     }
   ],
-  "updated": "2026-12-09"
+  "updated": "2026-12-10"
 }
