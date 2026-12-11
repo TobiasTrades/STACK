@@ -339,10 +339,6 @@
       "n": "Culver's",
       "s": [
         {
-          "date": "2026-12-10",
-          "t": "Flavor of the Day: Turtle Dove"
-        },
-        {
           "date": "2026-12-11",
           "t": "Flavor of the Day: Double Strawberry"
         },
@@ -357,6 +353,10 @@
         {
           "date": "2026-12-14",
           "t": "Flavor of the Day: Caramel Peanut Buttercup"
+        },
+        {
+          "date": "2026-12-15",
+          "t": "Flavor of the Day: Mint Cookie"
         }
       ],
       "t": "Wayland"
@@ -598,10 +598,6 @@
       "n": "Culver's",
       "s": [
         {
-          "date": "2026-12-10",
-          "t": "Flavor of the Day: OREO® Cookie Overload"
-        },
-        {
           "date": "2026-12-11",
           "t": "Flavor of the Day: Georgia Peach"
         },
@@ -653,5 +649,5 @@
       "t": "Hickory Corners"
     }
   ],
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
 }

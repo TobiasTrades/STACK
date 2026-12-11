@@ -242,46 +242,6 @@
     },
     {
       "c": "household",
-      "n": "Secret Outlast Antiperspirant Deodorant for Women, Invisible Solid, Completely Clean, 2.6 oz",
-      "p": "$7.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 3 (sold by Walmart.com) · low stock"
-    },
-    {
-      "c": "household",
-      "n": "Secret Outlast Antiperspirant Deodorant for Women, Invisible Solid, Completely Clean, 2.6 oz, Twin Pack",
-      "p": "$11.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 3 (sold by Walmart.com)"
-    },
-    {
-      "c": "household",
-      "n": "Secret Invisible Solid Antiperspirant Deodorant Stick, Powder Fresh, 2.6 oz",
-      "p": "$4.47",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 3 (sold by Walmart.com)"
-    },
-    {
-      "c": "household",
-      "n": "Gain Flings 3-in-1 Oxi Boost and Febreze Laundry Detergent Pacs, Original Scent, 14 Count",
-      "p": "$3.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 3 · delivery out of stock, pickup check store"
-    },
-    {
-      "c": "household",
-      "n": "Dawn Platinum Dish Soap Liquid, Fresh Rain, 32.7 oz",
-      "p": "$4.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "reg. $5.94 · shelf price checked Dec 3 · delivery out of stock, pickup check store"
-    },
-    {
-      "c": "household",
       "n": "Pantene Pro-V Daily Moisture Renewal Shampoo, All Hair Types, 10.4 fl oz",
       "p": "$4.52",
       "r": 1,
@@ -1047,7 +1007,71 @@
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Dec 10 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Colgate Toothpaste",
+      "p": "$4.99",
+      "r": 1,
+      "s": "Harding's",
+      "x": "Harding's ad price Dec 11–17"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Ultra Liquid Dish Soap",
+      "p": "$5.99",
+      "r": 1,
+      "s": "Harding's",
+      "x": "Harding's ad price Dec 11–17"
+    },
+    {
+      "c": "household",
+      "n": "Cascade Action Pacs",
+      "p": "$5.49",
+      "r": 1,
+      "s": "Harding's",
+      "x": "Harding's ad price Dec 11–17"
+    },
+    {
+      "c": "household",
+      "n": "Glad Trash Bags",
+      "p": "$10.99",
+      "r": 1,
+      "s": "Harding's",
+      "x": "Harding's ad price Dec 11–17"
+    },
+    {
+      "c": "household",
+      "n": "Angel Soft Bath Tissue or Sparkle Paper Towels",
+      "p": "$5.99",
+      "r": 1,
+      "s": "Harding's",
+      "x": "Harding's ad price Dec 11–17"
+    },
+    {
+      "c": "household",
+      "n": "Vicks ZzzQuil Sleep-Aid",
+      "p": "$9.99",
+      "r": 1,
+      "s": "Harding's",
+      "x": "Harding's ad price Dec 11–17"
+    },
+    {
+      "c": "household",
+      "n": "Vicks Pure Zzzs",
+      "p": "$7.99",
+      "r": 1,
+      "s": "Harding's",
+      "x": "Harding's ad price Dec 11–17"
+    },
+    {
+      "c": "household",
+      "n": "Jergens Lotion",
+      "p": "$7.49",
+      "r": 1,
+      "s": "Harding's",
+      "x": "Harding's ad price Dec 11–17"
     }
   ],
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
 }

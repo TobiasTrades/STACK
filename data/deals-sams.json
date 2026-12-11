@@ -3,7 +3,7 @@
     "Sam's Club": {
       "from": "2026-12-01",
       "note": "Instant Savings come off automatically at the register — no coupon needed. Membership required. Sam's Club doesn't take manufacturer coupons.",
-      "src": "samsclub.com Instant Savings page (Dec 5, 8, 10); Krazy Coupon Lady December book list (Dec 2–29)",
+      "src": "samsclub.com Instant Savings pages (Dec 5–11); Krazy Coupon Lady December book list (Dec 2–29)",
       "to": "2026-12-29"
     }
   },
@@ -189,6 +189,13 @@
       "p": "$9.47",
       "s": "Sam's Club",
       "x": "reg. $10.47 · Instant Savings, ends Jan 25"
+    },
+    {
+      "c": "pantry",
+      "n": "Member's Mark Broccoli Cheddar Soup, 32 oz., 2 pk.",
+      "p": "$7.96",
+      "s": "Sam's Club",
+      "x": "reg. $8.96 · Instant Savings, ends Jan 25"
     },
     {
       "c": "deli",
@@ -429,5 +436,5 @@
       "x": "reg. $10.98 · Instant Savings, ends Dec 29"
     }
   ],
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
 }
