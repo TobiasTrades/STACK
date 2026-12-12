@@ -242,22 +242,6 @@
     },
     {
       "c": "household",
-      "n": "Pantene Pro-V Daily Moisture Renewal Shampoo, All Hair Types, 10.4 fl oz",
-      "p": "$4.52",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 4 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Pantene Pro-V Repair & Protect Shampoo and Conditioner Set, 10.4 fl oz + 9.0 fl oz",
-      "p": "$8.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 4 · walmart.com"
-    },
-    {
-      "c": "household",
       "n": "Dawn Ultra Dishwashing Liquid, Original Scent, 18 fl oz",
       "p": "$2.94",
       "r": 1,
@@ -603,10 +587,10 @@
     {
       "c": "household",
       "n": "Oral-B Pro-Health CrossAction Manual Toothbrush, Soft, 2 Count",
-      "p": "$6.97",
+      "p": "$5.97",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Dec 8 · walmart.com Rollback, was $8.97"
+      "x": "shelf price checked Dec 12 · walmart.com Rollback, was $8.97"
     },
     {
       "c": "household",
@@ -1071,7 +1055,71 @@
       "r": 1,
       "s": "Harding's",
       "x": "Harding's ad price Dec 11–17"
+    },
+    {
+      "c": "household",
+      "n": "Bounce Dryer Sheets, Outdoor Fresh, 80 Count",
+      "p": "$8.50",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 12 · walmart.com · was $11.28"
+    },
+    {
+      "c": "household",
+      "n": "Secret Invisible Solid Antiperspirant Deodorant Stick, Powder Fresh, 2.6 oz",
+      "p": "$4.47",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 12 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Secret Outlast Antiperspirant Deodorant, Invisible Solid, Completely Clean, 2.6 oz",
+      "p": "$7.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 12 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Vicks DayQuil Cold and Flu Liquicaps, 24 Count",
+      "p": "$10.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 12 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Gillette Clear Gel Antiperspirant and Deodorant for Men, Cool Wave, 2.85 oz",
+      "p": "$4.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 12 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Old Spice Antiperspirant Deodorant for Men, NFL Collection, Vince Lombardi, 2.6 oz",
+      "p": "$6.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 12 · walmart.com Rollback, was $7.97"
+    },
+    {
+      "c": "household",
+      "n": "Olay Cozy Caramel Body Wash, Limited Edition, 22 fl oz",
+      "p": "$7.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 12 · walmart.com Rollback, was $8.97"
+    },
+    {
+      "c": "household",
+      "n": "Old Spice 2 in 1 Shampoo and Conditioner, NFL Collection, 21.9 fl oz",
+      "p": "$7.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 12 · walmart.com Rollback, was $8.97"
     }
   ],
-  "updated": "2026-12-11"
+  "updated": "2026-12-12"
 }
