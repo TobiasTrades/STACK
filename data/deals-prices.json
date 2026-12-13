@@ -2,6 +2,254 @@
   "items": [
     {
       "c": "household",
+      "n": "Tide Liquid Laundry Detergent 55-63 oz or Tide PODS 18-31 ct",
+      "p": "$11.99",
+      "r": 1,
+      "s": "Family Fare",
+      "x": "Family Fare ad price Dec 13–19 ($9.99 with $2 digital coupon)"
+    },
+    {
+      "c": "household",
+      "n": "Palmolive Dish Soap 20 oz",
+      "p": "$2.99",
+      "r": 1,
+      "s": "Family Fare",
+      "x": "Family Fare ad price Dec 13–19 ($1.99 with $1 digital coupon)"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Dish Soap 38 oz or Dawn Platinum 32.7 oz",
+      "p": "$6.49",
+      "r": 1,
+      "s": "Family Fare",
+      "x": "Family Fare ad price Dec 13–19 ($5.99 with $0.50 digital coupon)"
+    },
+    {
+      "c": "household",
+      "n": "Cascade Action Pacs 9-16 ct",
+      "p": "$6.49",
+      "r": 1,
+      "s": "Family Fare",
+      "x": "Family Fare ad price Dec 13–19"
+    },
+    {
+      "c": "household",
+      "n": "Purex Liquid Laundry Detergent 40-43.5 oz",
+      "p": "$4.99",
+      "r": 1,
+      "s": "Family Fare",
+      "x": "Family Fare ad price Dec 13–19"
+    },
+    {
+      "c": "household",
+      "n": "Persil Liquid Laundry Detergent 34 oz",
+      "p": "$6.99",
+      "r": 1,
+      "s": "Family Fare",
+      "x": "Family Fare ad price Dec 13–19"
+    },
+    {
+      "c": "household",
+      "n": "Snuggle Fabric Softener 39.4 oz",
+      "p": "$6.49",
+      "r": 1,
+      "s": "Family Fare",
+      "x": "Family Fare ad price Dec 13–19"
+    },
+    {
+      "c": "household",
+      "n": "Snuggle Dryer Sheets 120 ct",
+      "p": "$6.49",
+      "r": 1,
+      "s": "Family Fare",
+      "x": "Family Fare ad price Dec 13–19"
+    },
+    {
+      "c": "household",
+      "n": "all Liquid Laundry Detergent 30 oz or Mighty Pacs 19 ct",
+      "p": "$8.49",
+      "r": 1,
+      "s": "Family Fare",
+      "x": "Family Fare ad price Dec 13–19"
+    },
+    {
+      "c": "household",
+      "n": "Sensodyne Toothpaste 3.4 oz",
+      "p": "$6.99",
+      "r": 1,
+      "s": "Family Fare",
+      "x": "Family Fare ad price Dec 13–19"
+    },
+    {
+      "c": "household",
+      "n": "Colgate Max Fresh Toothpaste 6-6.3 oz or Optic White 3.8-4.2 oz",
+      "p": "$4.99",
+      "r": 1,
+      "s": "Family Fare",
+      "x": "Family Fare ad price Dec 13–19"
+    },
+    {
+      "c": "household",
+      "n": "Aleve Caplets 80-90 ct",
+      "p": "$12.99",
+      "r": 1,
+      "s": "Family Fare",
+      "x": "Family Fare ad price Dec 13–19"
+    },
+    {
+      "c": "household",
+      "n": "Vicks DayQuil or NyQuil 16-24 oz or 48 ct",
+      "p": "$18.99",
+      "r": 1,
+      "s": "Family Fare",
+      "x": "Family Fare ad price Dec 13–19"
+    },
+    {
+      "c": "household",
+      "n": "Angel Soft Bath Tissue or Sparkle Paper Towels",
+      "p": "$5.99",
+      "r": 1,
+      "s": "Family Fare",
+      "x": "Family Fare ad price Dec 13–19"
+    },
+    {
+      "c": "household",
+      "n": "Duracell AA or AAA Batteries 8 ct",
+      "p": "$8.99",
+      "r": 1,
+      "s": "Family Fare",
+      "x": "Family Fare ad price Dec 13–19"
+    },
+    {
+      "c": "household",
+      "n": "Angel Soft Bath Tissue 8 Mega Rolls",
+      "p": "$5.50",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 13–19"
+    },
+    {
+      "c": "household",
+      "n": "Brawny Paper Towels 2 Double Rolls",
+      "p": "$9.00",
+      "r": 1,
+      "s": "Dollar General",
+      "x": "Dollar General ad price Dec 13–19"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Paper Towels Triple Rolls 12 pk",
+      "p": "$39.99",
+      "r": 1,
+      "s": "Target",
+      "x": "Target ad price Dec 13–19"
+    },
+    {
+      "c": "household",
+      "n": "Suavitel Complete Liquid Fabric Softener 46 fl oz",
+      "p": "$3.98",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $4.47"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Platinum Dish Soap Fresh Rain 30 fl oz",
+      "p": "$4.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $5.94"
+    },
+    {
+      "c": "household",
+      "n": "Finish Power Dishwasher Detergent Pods 84 ct",
+      "p": "$17.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $19.94"
+    },
+    {
+      "c": "household",
+      "n": "Finish Ultimate Quantum Dishwasher Detergent Pods 70 ct",
+      "p": "$20.48",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $35.99"
+    },
+    {
+      "c": "household",
+      "n": "Scott ComfortPlus Toilet Paper 12 Mega Rolls",
+      "p": "$7.47",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $8.47"
+    },
+    {
+      "c": "household",
+      "n": "Swiffer WetJet Mopping Pad Refills 24 ct",
+      "p": "$12.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $14.94"
+    },
+    {
+      "c": "household",
+      "n": "Swiffer WetJet Spray Mop Starter Kit",
+      "p": "$19.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $24.94"
+    },
+    {
+      "c": "household",
+      "n": "Hefty Ultra Strong 13 Gallon Trash Bags 120 ct",
+      "p": "$19.23",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $21.37"
+    },
+    {
+      "c": "household",
+      "n": "Clorox Scentiva Disinfecting Wipes 75 ct",
+      "p": "$4.28",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 13 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Pine-Sol Multi-Surface Cleaner Apple Cinnamon 24 fl oz",
+      "p": "$6.85",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 13 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Ultra Strong Toilet Paper 12 Mega XL Rolls",
+      "p": "$17.96",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $21.56"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Platinum Plus Dish Soap 51.5 oz",
+      "p": "$9.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $11.84"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Ultra Dish Soap Refill Original 67 fl oz",
+      "p": "$8.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $9.94"
+    },
+    {
+      "c": "household",
       "n": "Tide PODS Laundry Detergent Pacs with a Touch of Downy Freshness, 11 Count",
       "p": "$4.97",
       "r": 1,
@@ -242,318 +490,6 @@
     },
     {
       "c": "household",
-      "n": "Dawn Ultra Dishwashing Liquid, Original Scent, 18 fl oz",
-      "p": "$2.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 5 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Ivory Body Wash, Mild & Gentle, Water Lily Scent, 35 fl oz",
-      "p": "$7.32",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 5 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Ivory Mild & Gentle Body Wash, Original Scent, 12 fl oz",
-      "p": "$7.58",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 5 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Ivory Deeply Moisturizing Body Wash, Notes of Vanilla Scent, 27 fl oz",
-      "p": "$7.32",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 5 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Olay Nourishing Body Wash for Women, Hyaluronic Acid, 20 fl oz",
-      "p": "$10.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 5 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Old Spice Body Wash for Men, Swagger Cedarwood, 33.4 fl oz",
-      "p": "$10.47",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 5 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Native Body Wash, Coconut & Vanilla, 36 fl oz",
-      "p": "$15.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 5 · walmart.com · was $17.97"
-    },
-    {
-      "c": "household",
-      "n": "Old Spice Antiperspirant Deodorant for Men, Invisible Solid Stick, Volcano with Charcoal, 2.6 oz",
-      "p": "$7.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 5 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Old Spice Antiperspirant Deodorant for Men, Sweat Defense, Pure Sport Plus, 2.6 oz",
-      "p": "$7.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 5 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Old Spice Antiperspirant & Deodorant, Fiji with Palm Tree, 2.6 oz",
-      "p": "$7.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 5 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Old Spice Antiperspirant and Deodorant for Men, Red Collection, Swagger Scent, 0.5 oz",
-      "p": "$7.39",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 5 · walmart.com · was $9.00"
-    },
-    {
-      "c": "household",
-      "n": "Old Spice High Endurance Antiperspirant and Deodorant Invisible Dry Spray, Fresh Scent 4.3 oz",
-      "p": "$8.39",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 5 · walmart.com · was $10.00"
-    },
-    {
-      "c": "household",
-      "n": "Old Spice Antiperspirant Deodorant Stick, Timber with Sandalwood, 2.6 oz, 2 Pack",
-      "p": "$13.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 5 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Tide PODS Laundry Detergent 57 ct",
-      "p": "$12.95",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Tide Liquid Laundry Detergent 92 oz",
-      "p": "$12.95",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Downy Unstopables In-Wash Scent Beads",
-      "p": "$12.95",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Gain Liquid Fabric Softener 140 oz",
-      "p": "$9.95",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Downy Liquid Fabric Softener 140 oz",
-      "p": "$9.95",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Persil Liquid Laundry Detergent 63 oz",
-      "p": "$7.95",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Purex Liquid Laundry Detergent 128-199 oz",
-      "p": "$7.00",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Febreze Fabric Refresher 14.8 oz",
-      "p": "$2.25",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Febreze Air Mist Air Freshener",
-      "p": "$1.50",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Palmolive Ultra Dish Liquid 18 oz",
-      "p": "$1.25",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Dawn Dish Soap 11.8-15.5 oz (2 for $4.50)",
-      "p": "$2.25",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Mr. Clean Multi-Surface Cleaner 41 oz",
-      "p": "$4.00",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Swiffer Refills",
-      "p": "$8.00",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Clorox Disinfecting Wipes 3 pk 75 ct",
-      "p": "$12.25",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Charmin Toilet Paper 6 Mega Rolls",
-      "p": "$8.95",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Bounty Paper Towels 4 Double Plus Rolls",
-      "p": "$8.95",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Puffs Facial Tissue Cubes 4 pk",
-      "p": "$4.95",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Kleenex Facial Tissue 60 ct (3 for $5)",
-      "p": "$1.67",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Scott Toilet Paper 1000 Sheets 8 rolls",
-      "p": "$8.75",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Brawny Paper Towels 6 Double Rolls",
-      "p": "$9.75",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Angel Soft Toilet Paper 16 Mega Rolls",
-      "p": "$10.00",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "pantry",
-      "n": "Hidden Valley Original Ranch Dressing 16 oz",
-      "p": "$3.50",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Glad Trash Bags 13 gal 20-22 ct",
-      "p": "$5.50",
-      "r": 1,
-      "s": "Dollar General",
-      "x": "Dollar General ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Quilted Northern Ultra Toilet Paper 6 Mega Rolls",
-      "p": "$6.99",
-      "r": 1,
-      "s": "Family Fare",
-      "x": "Family Fare ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Brawny Paper Towels 2 or 4 ct",
-      "p": "$6.99",
-      "r": 1,
-      "s": "Family Fare",
-      "x": "Family Fare ad price Dec 6–12"
-    },
-    {
-      "c": "household",
-      "n": "Arm & Hammer Liquid Laundry Detergent 100.5-105 oz",
-      "p": "$9.99",
-      "r": 1,
-      "s": "Family Fare",
-      "x": "Family Fare ad price Dec 6–12"
-    },
-    {
-      "c": "household",
       "n": "Gain Flings 3-in-1 Oxi Boost and Febreze Laundry Detergent Pacs, Original Scent, 14 Count",
       "p": "$3.97",
       "r": 1,
@@ -722,22 +658,6 @@
     },
     {
       "c": "household",
-      "n": "Dawn Platinum Plus Liquid Dish Soap, 51.5 oz",
-      "p": "$9.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 10 · walmart.com · Rollback, was $11.84"
-    },
-    {
-      "c": "household",
-      "n": "Dawn Platinum Plus Dish Soap, 13.6 oz EZ-Squeeze Bottle",
-      "p": "$4.14",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 10 · walmart.com"
-    },
-    {
-      "c": "household",
       "n": "Dawn Ultra Liquid Dish Soap, Original, 5.8 oz",
       "p": "$1.00",
       "r": 1,
@@ -751,14 +671,6 @@
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Dec 10 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Dawn Ultra Dish Soap Refill Jug, Original, 67 fl oz",
-      "p": "$8.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 10 · walmart.com · Rollback, was $9.94"
     },
     {
       "c": "household",
@@ -1121,5 +1033,5 @@
       "x": "shelf price checked Dec 12 · walmart.com Rollback, was $8.97"
     }
   ],
-  "updated": "2026-12-12"
+  "updated": "2026-12-13"
 }
