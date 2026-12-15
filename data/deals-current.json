@@ -25,13 +25,118 @@
       "to": "2026-12-15"
     },
     "Walmart": {
-      "from": "2026-12-13",
-      "note": "Walmart doesn't publish a weekly ad. These are rollbacks its store pages showed on the date checked; prices change without notice. Hastings/Plainwell store pages showed no product prices, so items are from walmart.com's rollback pages (each item says when it was checked).",
+      "from": "2026-12-15",
+      "note": "Walmart doesn't publish a weekly ad. These are rollbacks its store pages (Hastings, Plainwell) and walmart.com rollback pages showed on the date checked (each item says when); prices change without notice.",
       "src": "walmart.com store pages",
       "to": ""
     }
   },
   "items": [
+    {
+      "c": "snacks",
+      "n": "Doritos Nacho Cheese Tortilla Chips, Party Size, 14.5 oz",
+      "p": "$4.94",
+      "s": "Walmart",
+      "x": "Rollback, was $5.94 · Hastings & Plainwell store pages Dec 15"
+    },
+    {
+      "c": "produce",
+      "n": "Baby Peeled Carrots, 1 lb bag",
+      "p": "$0.93",
+      "s": "Walmart",
+      "x": "Rollback, was $1.32 · Hastings & Plainwell store pages Dec 15"
+    },
+    {
+      "c": "drinks",
+      "n": "Great Value Purified Drinking Water, 16.9 fl oz, 40 ct",
+      "p": "$5.37",
+      "s": "Walmart",
+      "x": "Rollback, was $5.97 · Hastings & Plainwell store pages Dec 15"
+    },
+    {
+      "c": "drinks",
+      "n": "Pepsi Cola, 12 fl oz, 24 ct",
+      "p": "$12.57",
+      "s": "Walmart",
+      "x": "Rollback, was $14.57 · Hastings & Plainwell store pages Dec 15"
+    },
+    {
+      "c": "pantry",
+      "n": "Great Value Golden Sweet Whole Kernel Corn, 15.25 oz",
+      "p": "$0.50",
+      "s": "Walmart",
+      "x": "Rollback, was $0.82 · Hastings & Plainwell store pages Dec 15"
+    },
+    {
+      "c": "drinks",
+      "n": "Great Value 100% White Grape Juice, 64 fl oz",
+      "p": "$2.67",
+      "s": "Walmart",
+      "x": "Rollback, was $3.12 · Hastings & Plainwell store pages Dec 15"
+    },
+    {
+      "c": "produce",
+      "n": "Envy Apple, each",
+      "p": "$0.94",
+      "s": "Walmart",
+      "x": "was $1.25 · Hastings & Plainwell store pages Dec 15"
+    },
+    {
+      "c": "household",
+      "n": "OdoBan Disinfectant Cleaner & Odor Eliminator Concentrate, Eucalyptus, 1 gal",
+      "p": "$9.96",
+      "s": "Walmart",
+      "x": "was $19.01 · Hastings & Plainwell store pages Dec 15"
+    },
+    {
+      "c": "household",
+      "n": "Great Value Multi Purpose Cleaner, Lemon, 32 fl oz",
+      "p": "$3.12",
+      "s": "Walmart",
+      "x": "Rollback, was $3.54 · Hastings & Plainwell store pages Dec 15"
+    },
+    {
+      "c": "household",
+      "n": "Pine-Sol Multi-Surface Cleaner, Original, 80 fl oz",
+      "p": "$11.84",
+      "s": "Walmart",
+      "x": "Rollback, was $13.62 · Hastings & Plainwell store pages Dec 15"
+    },
+    {
+      "c": "produce",
+      "n": "Collard Greens, bunch",
+      "p": "$0.97",
+      "s": "Walmart",
+      "x": "Rollback, was $1.57 · online Dec 15"
+    },
+    {
+      "c": "pantry",
+      "n": "Campbell's Chunky Chicken Pot Pie Soup, 18.8 oz",
+      "p": "$1.98",
+      "s": "Walmart",
+      "x": "Rollback, was $2.48 · online Dec 15"
+    },
+    {
+      "c": "bakery",
+      "n": "Great Value Brown and Serve White Dinner Rolls, 12 oz, 12 ct",
+      "p": "$1.00",
+      "s": "Walmart",
+      "x": "Rollback, was $1.87 · online Dec 15"
+    },
+    {
+      "c": "pantry",
+      "n": "Primal Kitchen Creamy Cashew Alfredo, 16 oz",
+      "p": "$5.97",
+      "s": "Walmart",
+      "x": "Rollback, was $6.96 · online Dec 15"
+    },
+    {
+      "c": "drinks",
+      "n": "Ensure Clear Nutrition Drink, Mixed Fruit, 10 fl oz, 4 pk",
+      "p": "$10.27",
+      "s": "Walmart",
+      "x": "was $24.02 · online Dec 15"
+    },
     {
       "c": "drinks",
       "n": "Monster Energy Original Energy Drink, 16 oz, 4 pk",
@@ -558,13 +663,6 @@
       "x": "Rollback, was $21.56 · online Dec 13"
     },
     {
-      "c": "household",
-      "n": "Pine-Sol Multi-Surface Cleaner, Original, 80 fl oz",
-      "p": "$11.84",
-      "s": "Walmart",
-      "x": "Rollback, was $13.62 · online Dec 13"
-    },
-    {
       "c": "pantry",
       "n": "Great Value Brown Gravy Mix, 0.87 oz",
       "p": "$0.28",
@@ -649,25 +747,11 @@
       "x": "Rollback, was $17.88 · online Dec 12"
     },
     {
-      "c": "drinks",
-      "n": "Great Value Purified Drinking Water, 16.9 fl oz Bottles, 40 Count Pack",
-      "p": "$5.37",
-      "s": "Walmart",
-      "x": "Rollback, was $5.97 · Hastings & Plainwell · Dec 7"
-    },
-    {
       "c": "produce",
       "n": "Fresh Whole Russet Potatoes, 5 lb Bag",
       "p": "$2.47",
       "s": "Walmart",
       "x": "Rollback, was $3.24 · Hastings & Plainwell · Dec 7"
-    },
-    {
-      "c": "produce",
-      "n": "Baby Peeled Carrots, 1 lb Bag",
-      "p": "$0.93",
-      "s": "Walmart",
-      "x": "Rollback, was $1.32 · Hastings & Plainwell · Dec 7"
     },
     {
       "c": "deli",
@@ -696,20 +780,6 @@
       "p": "$3.58",
       "s": "Walmart",
       "x": "Rollback, was $4.02 · Plainwell · Dec 7"
-    },
-    {
-      "c": "snacks",
-      "n": "Doritos Nacho Cheese Tortilla Chips, 9.25 oz Bag",
-      "p": "$3.97",
-      "s": "Walmart",
-      "x": "Rollback, was $4.48 · Hastings & Plainwell · Dec 7"
-    },
-    {
-      "c": "snacks",
-      "n": "Doritos Nacho Cheese Tortilla Chips, Party Size, 14.5 oz Bag",
-      "p": "$4.94",
-      "s": "Walmart",
-      "x": "Rollback, was $5.94 · Hastings & Plainwell · Dec 7"
     },
     {
       "c": "snacks",
@@ -1032,13 +1102,6 @@
       "p": "$2.97",
       "s": "Walmart",
       "x": "Rollback, was $3.48 · online Dec 10"
-    },
-    {
-      "c": "pantry",
-      "n": "Great Value Golden Sweet Whole Kernel Corn, 15.25 oz",
-      "p": "$0.50",
-      "s": "Walmart",
-      "x": "Rollback, was $0.82 · online Dec 10"
     },
     {
       "c": "pantry",
@@ -3275,12 +3338,6 @@
       "x": "reg. $9.99"
     },
     {
-      "c": "dairy",
-      "n": "Pillsbury Cookie Dough 16.5 oz chub or Ready to Bake 14-16 oz",
-      "p": "2 for $7",
-      "s": "Family Fare"
-    },
-    {
       "c": "bakery",
       "n": "Pepperidge Farm Layer Cake, 19.6 oz",
       "p": "$4.99",
@@ -3366,30 +3423,6 @@
     },
     {
       "c": "household",
-      "n": "Dixie or Vanity Fair Paper Goods",
-      "p": "2 for $6",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "Angel Soft Bath Tissue or Sparkle Paper Towels",
-      "p": "$5.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "Biore, Jergens or Curel",
-      "p": "Buy 1 Get 1 40% off",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "Cascade Action Pacs, 9-16 ct",
-      "p": "$6.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
       "n": "Tide Liquid Detergent 55-63 oz or Tide PODS 18-31 ct",
       "p": "$9.99",
       "s": "Family Fare",
@@ -3404,125 +3437,11 @@
     },
     {
       "c": "household",
-      "n": "all Liquid Detergent 30 oz or Mighty Pacs 19 ct",
-      "p": "$8.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
       "n": "Dawn Dish Soap 38 oz or Platinum 32.7 oz",
       "p": "$5.99",
       "s": "Family Fare",
       "x": "reg. $6.49 · with $0.50 digital coupon"
-    },
-    {
-      "c": "household",
-      "n": "Purex Liquid Detergent, 40-43.5 oz",
-      "p": "$4.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "Persil Liquid Detergent, 34 oz",
-      "p": "$6.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "Snuggle Fabric Softener, 39.4 oz",
-      "p": "$6.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "Snuggle Dryer Sheets, 120 ct",
-      "p": "$6.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "20 Mule Team Borax Laundry Booster, 65 oz",
-      "p": "$6.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "Always Discreet Pads, 26-66 ct",
-      "p": "$15.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "Aleve Caplets, 80-90 ct",
-      "p": "$12.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "DayQuil or NyQuil 16-24 oz or 48 ct",
-      "p": "$18.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "Vicks ZzzQuil or PURE Zzzs",
-      "p": "$2 off",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "Duracell AA or AAA Batteries, 8 ct",
-      "p": "$8.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "Energizer Max or Lithium AA/AAA Batteries",
-      "p": "Buy 1 Get 1 20% off",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "Sensodyne Toothpaste, 3.4 oz",
-      "p": "$6.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "Colgate Max Fresh 6-6.3 oz or Optic White 3.8-4.2 oz Toothpaste",
-      "p": "$4.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "Hello Toothpaste, 4.2-4.7 oz",
-      "p": "$5.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "Purina ONE Dog Food, 16.5 lb",
-      "p": "$31.99",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "Rachael Ray Nutrish Dog Food, 12-14 lb",
-      "p": "$21.49",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "Temptations Cat Treats, 2.1-3 oz",
-      "p": "2 for $5",
-      "s": "Family Fare"
-    },
-    {
-      "c": "household",
-      "n": "Paws Happy Life Cat Litter, 10 or 20 lb",
-      "p": "$9.99",
-      "s": "Family Fare"
     }
   ],
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
 }
