@@ -1907,8 +1907,44 @@
       "t": "Printable · LOZO",
       "u": "https://lozo.com/grocery-coupons/cleaning-supplies-coupons",
       "v": "$0.55 off"
+    },
+    {
+      "b": "Colgate",
+      "c": "household",
+      "exp": "",
+      "n": "Colgate toothpaste, two or more select items",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/print-coupon/get-now/708578",
+      "v": "$4 off 2"
+    },
+    {
+      "b": "Arm & Hammer Toothpaste",
+      "c": "household",
+      "exp": "",
+      "n": "Arm & Hammer adult toothpaste (excl. trial/travel size)",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/print-coupon/get-now/708514",
+      "v": "$1.50 off"
+    },
+    {
+      "b": "Always",
+      "c": "household",
+      "exp": "",
+      "n": "Always pads, liners or underwear, one pack",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/print-coupon/get-now/708510",
+      "v": "$3 off"
+    },
+    {
+      "b": "Tampax",
+      "c": "household",
+      "exp": "",
+      "n": "Tampax tampons 14 ct or higher",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/print-coupon/get-now/708564",
+      "v": "$1 off"
     }
   ],
   "note": "Manufacturer coupons from free sites. Digital P&G coupons: clip at pgbrandsaver.com. Newspaper coupons: Sunday paper. Printable: print from the linked page (expiration is printed on the coupon). Expired coupons hide automatically.",
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
 }
