@@ -1087,7 +1087,47 @@
       "r": 1,
       "s": "Meijer",
       "x": "Meijer ad sale price Dec 16–24"
+    },
+    {
+      "c": "household",
+      "n": "Allegra Adult 24-Hour Allergy Relief Gelcaps, 180 mg, 24 Count",
+      "p": "$19.96",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 17 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Nasacort 24HR Allergy Nasal Spray, 60 Sprays, 0.37 fl oz",
+      "p": "$13.96",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 17 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Nasacort 24-Hour Allergy Nasal Spray, 120 Sprays, 0.57 fl oz",
+      "p": "$19.96",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 17 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Blistex Cold Sore and Fever Blister Treatment Docosanol 10% Cream, 0.07 oz",
+      "p": "$16.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 17 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Blistex Cold Sore Fast-Acting Pain Relief, 0.15 oz",
+      "p": "$12.19",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 17 · walmart.com"
     }
   ],
-  "updated": "2026-12-16"
+  "updated": "2026-12-17"
 }

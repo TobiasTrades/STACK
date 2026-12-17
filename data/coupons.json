@@ -1943,8 +1943,44 @@
       "t": "Printable · LOZO",
       "u": "https://lozo.com/print-coupon/get-now/708564",
       "v": "$1 off"
+    },
+    {
+      "b": "Blistex",
+      "c": "household",
+      "exp": "2027-06-30",
+      "n": "Any one product in the Blistex Cold Sore Collection",
+      "t": "Newspaper · Save insert (Dec 6 paper)",
+      "u": "https://www.sundaycouponinserts.com/coupon-preview",
+      "v": "$3 off"
+    },
+    {
+      "b": "Allegra",
+      "c": "household",
+      "exp": "2026-12-26",
+      "n": "Any one Allegra product, excluding 5 count",
+      "t": "Newspaper · Save insert (Dec 6 paper)",
+      "u": "https://www.sundaycouponinserts.com/coupon-preview",
+      "v": "$5 off"
+    },
+    {
+      "b": "Xyzal / Nasacort",
+      "c": "household",
+      "exp": "2026-12-26",
+      "n": "Any one Xyzal 80 count or Nasacort 240 sprays",
+      "t": "Newspaper · Save insert (Dec 6 paper)",
+      "u": "https://www.sundaycouponinserts.com/coupon-preview",
+      "v": "$8 off"
+    },
+    {
+      "b": "Nasacort / Xyzal",
+      "c": "household",
+      "exp": "2026-12-26",
+      "n": "Any one Nasacort or Xyzal product, excluding Nasacort 30 sprays and Xyzal 10 count",
+      "t": "Newspaper · Save insert (Dec 6 paper)",
+      "u": "https://www.sundaycouponinserts.com/coupon-preview",
+      "v": "$5 off"
     }
   ],
   "note": "Manufacturer coupons from free sites. Digital P&G coupons: clip at pgbrandsaver.com. Newspaper coupons: Sunday paper. Printable: print from the linked page (expiration is printed on the coupon). Expired coupons hide automatically.",
-  "updated": "2026-12-16"
+  "updated": "2026-12-17"
 }
