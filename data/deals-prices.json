@@ -895,7 +895,55 @@
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Dec 18 · walmart.com · Rollback, was $6.58"
+    },
+    {
+      "c": "frozen",
+      "n": "Michelina's Macaroni and Cheese Frozen Meal 9.6 oz",
+      "p": "$1.34",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 19 · walmart.com"
+    },
+    {
+      "c": "frozen",
+      "n": "Michelina's Fettuccine Alfredo Frozen Meal 8.5 oz",
+      "p": "$1.18",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 19 · walmart.com"
+    },
+    {
+      "c": "frozen",
+      "n": "Green Giant Simply Steam Brussels Sprouts Salt & Pepper Frozen Vegetables 9 oz",
+      "p": "$1.87",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 19 · walmart.com"
+    },
+    {
+      "c": "frozen",
+      "n": "Green Giant Simply Steam Broccoli, Carrots, Cauliflower & Cheese Sauce Frozen Vegetables 10 oz",
+      "p": "$1.87",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 19 · walmart.com"
+    },
+    {
+      "c": "frozen",
+      "n": "Alexia Crispy Onion Rings 13.5 oz",
+      "p": "$5.47",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 19 · walmart.com"
+    },
+    {
+      "c": "frozen",
+      "n": "Alexia Sweet Potato Fries 20 oz",
+      "p": "$5.42",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 19 · walmart.com"
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }

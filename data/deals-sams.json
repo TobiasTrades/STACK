@@ -3,7 +3,7 @@
     "Sam's Club": {
       "from": "2026-12-01",
       "note": "Instant Savings come off automatically at the register — no coupon needed. Membership required. Sam's Club doesn't take manufacturer coupons.",
-      "src": "samsclub.com Instant Savings pages (checked Dec 15); Krazy Coupon Lady December book list (Dec 2–29)",
+      "src": "samsclub.com Instant Savings pages (checked Dec 19); Krazy Coupon Lady December book list (Dec 2–29)",
       "to": "2026-12-29"
     }
   },
@@ -30,13 +30,6 @@
       "x": "reg. $15.78 · Instant Savings, ends Dec 29"
     },
     {
-      "c": "household",
-      "n": "Gain Grinchmas In-Wash Scent Booster Beads, 28.3 oz",
-      "p": "$11.98",
-      "s": "Sam's Club",
-      "x": "reg. $14.98 · Instant Savings, ends Dec 29"
-    },
-    {
       "c": "dairy",
       "n": "Member's Mark Shredded Parmesan Cheese, 24 oz",
       "p": "$8.74",
@@ -52,14 +45,7 @@
     },
     {
       "c": "deli",
-      "n": "Member's Mark Cracker Cut Imported Cheese Tray, 32 oz",
-      "p": "$11.88",
-      "s": "Sam's Club",
-      "x": "reg. $13.88 · Instant Savings, ends Dec 29"
-    },
-    {
-      "c": "deli",
-      "n": "Member's Mark Tomato Basil Soup, 32 oz, 2 pk",
+      "n": "Member's Mark Tomato Basil Soup, 32 oz tubs, 2 pk",
       "p": "$8.86",
       "s": "Sam's Club",
       "x": "reg. $9.86 · Instant Savings, ends Jan 25"
@@ -93,39 +79,11 @@
       "x": "reg. $15.78 · Instant Savings, ends Dec 29"
     },
     {
-      "c": "drinks",
+      "c": "pantry",
       "n": "Folgers Classic Medium Roast Ground Coffee, 43.5 oz",
       "p": "$13.88",
       "s": "Sam's Club",
       "x": "reg. $17.88 · Instant Savings, ends Dec 29"
-    },
-    {
-      "c": "household",
-      "n": "Tide PODS Laundry Detergent, Spring Meadow, 156 ct",
-      "p": "$23.98",
-      "s": "Sam's Club",
-      "x": "reg. $29.98 · Instant Savings, ends Dec 29"
-    },
-    {
-      "c": "household",
-      "n": "OxiClean Max Efficiency Odor Blasters Powder, 11 lb",
-      "p": "$12.98",
-      "s": "Sam's Club",
-      "x": "reg. $17.98 · Instant Savings, ends Dec 29"
-    },
-    {
-      "c": "household",
-      "n": "Lysol Laundry Sanitizer, Crisp Linen, 150 fl oz",
-      "p": "$13.48",
-      "s": "Sam's Club",
-      "x": "reg. $16.98 · Instant Savings, ends Dec 29"
-    },
-    {
-      "c": "household",
-      "n": "Fabuloso 2X Concentrated Cleaner, Lavender, 210 fl oz",
-      "p": "$8.98",
-      "s": "Sam's Club",
-      "x": "reg. $10.98 · Instant Savings, ends Dec 29"
     },
     {
       "c": "dairy",
@@ -136,7 +94,7 @@
     },
     {
       "c": "pantry",
-      "n": "Betty Crocker Hershey's Triple Chocolate Brownie Mix, 20 oz, 4 pk",
+      "n": "Betty Crocker Hershey's Triple Chocolate Fudge Brownie Mix, 20 oz, 4 pk",
       "p": "$8.98",
       "s": "Sam's Club",
       "x": "reg. $10.98 · Instant Savings, ends Dec 29"
@@ -157,31 +115,10 @@
     },
     {
       "c": "household",
-      "n": "Purina Dog Chow Complete, Beef, 48 lb",
-      "p": "$23.78",
-      "s": "Sam's Club",
-      "x": "reg. $26.78 · Instant Savings, ends Dec 29"
-    },
-    {
-      "c": "deli",
-      "n": "Member's Mark Creamy Chicken & Wild Rice Soup, 24 oz, 2 pk",
-      "p": "$8.87",
-      "s": "Sam's Club",
-      "x": "reg. $9.87 · Instant Savings, ends Jan 25"
-    },
-    {
-      "c": "household",
       "n": "Purina Dog Chow Complete, Chicken, 48 lb",
       "p": "$23.78",
       "s": "Sam's Club",
       "x": "reg. $26.78 · Instant Savings, ends Dec 29"
-    },
-    {
-      "c": "household",
-      "n": "Downy Ultimate Fusions Scent Booster Beads, 24.5 oz",
-      "p": "$11.26",
-      "s": "Sam's Club",
-      "x": "reg. $14.26 · Instant Savings, ends Dec 29"
     },
     {
       "c": "drinks",
@@ -199,7 +136,7 @@
     },
     {
       "c": "drinks",
-      "n": "Celsius On The Go Powder Sticks Variety, 30 pk",
+      "n": "Celsius On The Go Powder Sticks Variety Pack, 30 pk",
       "p": "$12.98",
       "s": "Sam's Club",
       "x": "reg. $16.98 · Instant Savings, ends Dec 29"
@@ -212,20 +149,6 @@
       "x": "reg. $13.88 · Instant Savings, ends Dec 29"
     },
     {
-      "c": "snacks",
-      "n": "Ferrero Rocher Hazelnut Milk Chocolate, 48 ct",
-      "p": "$14.98",
-      "s": "Sam's Club",
-      "x": "reg. $17.98 · Instant Savings, ends Dec 29"
-    },
-    {
-      "c": "frozen",
-      "n": "Red Baron Deep Dish Singles Pizza Combo, 12 pk, 69.6 oz",
-      "p": "$11.98",
-      "s": "Sam's Club",
-      "x": "reg. $14.98 · Instant Savings, ends Dec 29"
-    },
-    {
       "c": "household",
       "n": "Puffs Plus Lotion Facial Tissues, 12 boxes",
       "p": "$15.84",
@@ -233,39 +156,11 @@
       "x": "reg. $18.34 · Instant Savings, ends Dec 29"
     },
     {
-      "c": "household",
-      "n": "Tide with Ultra Downy Liquid Detergent, 128 fl oz, 100 loads",
-      "p": "$15.48",
-      "s": "Sam's Club",
-      "x": "reg. $19.48 · Instant Savings, ends Dec 29"
-    },
-    {
-      "c": "drinks",
-      "n": "Folgers 100% Colombian Ground Coffee, 40.3 oz",
-      "p": "$16.98",
-      "s": "Sam's Club",
-      "x": "reg. $20.98 · Instant Savings, ends Dec 29"
-    },
-    {
-      "c": "drinks",
+      "c": "pantry",
       "n": "Folgers Black Silk Dark Roast Ground Coffee, 40.3 oz",
       "p": "$16.98",
       "s": "Sam's Club",
       "x": "reg. $20.98 · Instant Savings, ends Dec 29"
-    },
-    {
-      "c": "household",
-      "n": "Glad Cling 'N Seal Plastic Wrap, 400 sq ft, 2 rolls",
-      "p": "$5.48",
-      "s": "Sam's Club",
-      "x": "reg. $7.48 · Instant Savings, ends Dec 29"
-    },
-    {
-      "c": "household",
-      "n": "Fabuloso 2X Concentrated Cleaner, Watermelon, 210 fl oz",
-      "p": "$8.98",
-      "s": "Sam's Club",
-      "x": "reg. $10.98 · Instant Savings, ends Dec 29"
     },
     {
       "c": "dairy",
@@ -280,13 +175,6 @@
       "p": "$10.22",
       "s": "Sam's Club",
       "x": "reg. $12.22 · Instant Savings, ends Dec 29"
-    },
-    {
-      "c": "drinks",
-      "n": "Folgers Decaf Classic Roast Ground Coffee, 28.8 oz",
-      "p": "$16.58",
-      "s": "Sam's Club",
-      "x": "reg. $20.58 · Instant Savings, ends Dec 29"
     },
     {
       "c": "frozen",
@@ -360,7 +248,7 @@
     },
     {
       "c": "deli",
-      "n": "Member's Mark Cracker Cut Gourmet Selection Imported Cheese Tray, 32 oz.",
+      "n": "Member's Mark Cracker Cut Gourmet Selection Imported Cheese Tray, 32 oz",
       "p": "$11.88",
       "s": "Sam's Club",
       "x": "reg. $13.88 · Instant Savings, ends Dec 29"
@@ -486,21 +374,14 @@
     },
     {
       "c": "household",
-      "n": "Lysol Laundry Sanitizer Additive, Crisp Linen 150 fl. oz.",
+      "n": "Lysol Laundry Sanitizer Additive, Crisp Linen, 150 fl oz",
       "p": "$13.48",
       "s": "Sam's Club",
       "x": "reg. $16.98 · Instant Savings, ends Dec 29"
     },
     {
-      "c": "household",
-      "n": "Fabuloso 2X Concentrated Multi-Purpose Cleaner, Watermelon 210 fl. oz.",
-      "p": "$8.98",
-      "s": "Sam's Club",
-      "x": "reg. $10.98 · Instant Savings, ends Dec 29"
-    },
-    {
-      "c": "drinks",
-      "n": "Nescafé Taster's Choice Decaf House Blend Instant Coffee, 14 oz.",
+      "c": "pantry",
+      "n": "Nescafé Taster's Choice Decaf House Blend Instant Coffee, 14 oz",
       "p": "$15.28",
       "s": "Sam's Club",
       "x": "reg. $22.28 · Instant Savings, ends Dec 29"
@@ -521,7 +402,7 @@
     },
     {
       "c": "household",
-      "n": "Downy Ultimate Fusions In-Wash Scent Booster Beads, 24.5 oz.",
+      "n": "Downy Ultimate Fusions In-Wash Scent Booster Beads, Whimsical Wonder, 24.5 oz",
       "p": "$11.26",
       "s": "Sam's Club",
       "x": "reg. $14.26 · Instant Savings, ends Dec 29"
@@ -541,36 +422,15 @@
       "x": "reg. $19.48 · Instant Savings, ends Dec 29"
     },
     {
-      "c": "drinks",
-      "n": "Folgers 100% Medium Roast Ground Colombian Coffee, 40.3 oz.",
-      "p": "$16.98",
-      "s": "Sam's Club",
-      "x": "reg. $20.98 · Instant Savings, ends Dec 29"
-    },
-    {
       "c": "household",
-      "n": "Downy Unstopables Scent Booster Beads, No. 2, 26.3 oz.",
+      "n": "Downy Unstopables Scent Booster Beads, No. 2, 26.3 oz",
       "p": "$11.98",
       "s": "Sam's Club",
       "x": "reg. $14.98 · Instant Savings, ends Dec 29"
     },
     {
-      "c": "household",
-      "n": "Glad Cling 'N Seal Clear Plastic Food Wrap 400 sq. ft./roll, 2 rolls",
-      "p": "$5.48",
-      "s": "Sam's Club",
-      "x": "reg. $7.48 · Instant Savings, ends Dec 29"
-    },
-    {
-      "c": "household",
-      "n": "Snuggle Advanced Softness Liquid Fabric Softener, Blue Sparkle, 259 loads, 176 fl. oz.",
-      "p": "$10.22",
-      "s": "Sam's Club",
-      "x": "reg. $12.22 · Instant Savings, ends Dec 29"
-    },
-    {
-      "c": "drinks",
-      "n": "Nescafé Taster's Choice House Blend Instant Coffee, 14 oz.",
+      "c": "pantry",
+      "n": "Nescafé Taster's Choice House Blend Instant Coffee, 14 oz",
       "p": "$14.98",
       "s": "Sam's Club",
       "x": "reg. $21.98 · Instant Savings, ends Dec 29"
@@ -583,15 +443,15 @@
       "x": "reg. $10.98 · Instant Savings, ends Dec 29"
     },
     {
-      "c": "drinks",
-      "n": "Folgers 100% Colombian Medium Roast Ground Coffee, 40.3 oz.",
+      "c": "pantry",
+      "n": "Folgers 100% Colombian Medium Roast Ground Coffee, 40.3 oz",
       "p": "$16.98",
       "s": "Sam's Club",
       "x": "reg. $20.98 · Instant Savings, ends Dec 29"
     },
     {
       "c": "household",
-      "n": "Glad Cling 'N Seal Plastic Food Wrap, 400 sq. ft., 2 rolls",
+      "n": "Glad Cling 'N Seal Plastic Food Wrap, 400 sq ft, 2 rolls",
       "p": "$5.48",
       "s": "Sam's Club",
       "x": "reg. $7.48 · Instant Savings, ends Dec 29"
@@ -604,8 +464,8 @@
       "x": "reg. $14.98 · Instant Savings (no end date shown, checked Dec 12)"
     },
     {
-      "c": "bakery",
-      "n": "Member's Mark Jumbo Gourmet Chocolate Chip and Chunk Cookie Dough, 16 oz., 4 pk.",
+      "c": "dairy",
+      "n": "Member's Mark Jumbo Gourmet Chocolate Chip and Chunk Cookie Dough, 16 oz, 4 pk",
       "p": "$10.42",
       "s": "Sam's Club",
       "x": "reg. $12.42 · Instant Savings, ends Dec 29"
@@ -616,7 +476,42 @@
       "p": "$16.58",
       "s": "Sam's Club",
       "x": "reg. $20.58 · Instant Savings, ends Dec 29"
+    },
+    {
+      "c": "household",
+      "n": "Dixie To Go Black Hot Cup Lids, 12-20 fl oz, 500 ct",
+      "p": "$25.98",
+      "s": "Sam's Club",
+      "x": "reg. $27.98 · Instant Savings, ends Dec 29"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Select-A-Size Paper Towels, 12 rolls, 110 sheets/roll",
+      "p": "$20.68",
+      "s": "Sam's Club",
+      "x": "reg. $25.68 · Instant Savings, ends Dec 29"
+    },
+    {
+      "c": "frozen",
+      "n": "Red Baron Pepperoni & Four Cheese Deep Dish Singles, 69.6 oz, 12 pk",
+      "p": "$11.98",
+      "s": "Sam's Club",
+      "x": "reg. $14.98 · Instant Savings, ends Dec 29"
+    },
+    {
+      "c": "household",
+      "n": "Puffs Plus Lotion Facial Tissues, 12 cube boxes, 72 ct",
+      "p": "$15.84",
+      "s": "Sam's Club",
+      "x": "reg. $18.34 · Instant Savings, ends Dec 29"
+    },
+    {
+      "c": "household",
+      "n": "Snuggle Liquid Fabric Softener, Blue Sparkle, 176 fl oz, 259 loads",
+      "p": "$10.22",
+      "s": "Sam's Club",
+      "x": "reg. $12.22 · Instant Savings, ends Dec 29"
     }
   ],
-  "updated": "2026-12-15"
+  "updated": "2026-12-19"
 }

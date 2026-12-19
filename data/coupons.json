@@ -1979,8 +1979,134 @@
       "t": "Newspaper · Save insert (Dec 6 paper)",
       "u": "https://www.sundaycouponinserts.com/coupon-preview",
       "v": "$5 off"
+    },
+    {
+      "b": "Alexia",
+      "c": "frozen",
+      "exp": "",
+      "n": "Alexia frozen potatoes or onion rings",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/frozen-food-coupons",
+      "v": "$1.25 off"
+    },
+    {
+      "b": "Green Giant",
+      "c": "frozen",
+      "exp": "",
+      "n": "Two Green Giant frozen products",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/frozen-food-coupons",
+      "v": "$1 off 2"
+    },
+    {
+      "b": "Green Giant Simply Steam",
+      "c": "frozen",
+      "exp": "",
+      "n": "Two Green Giant Simply Steam bags",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/frozen-food-coupons",
+      "v": "$1 off 2"
+    },
+    {
+      "b": "Green Giant Veggie Fries",
+      "c": "frozen",
+      "exp": "",
+      "n": "Green Giant Veggie Fries or Veggie Rings",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/frozen-food-coupons",
+      "v": "$1 off"
+    },
+    {
+      "b": "Blue Bunny",
+      "c": "frozen",
+      "exp": "",
+      "n": "Two Blue Bunny Load'd Cones, Load'd Bars or Load'd Sundaes, 8.5 fl oz",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/frozen-food-coupons",
+      "v": "$1.25 off 2"
+    },
+    {
+      "b": "Blue Bunny",
+      "c": "frozen",
+      "exp": "",
+      "n": "One Blue Bunny carton 46/48 fl oz, Load'd Sundaes cup or novelty pack",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/frozen-food-coupons",
+      "v": "$0.55 off"
+    },
+    {
+      "b": "Michelina's",
+      "c": "frozen",
+      "exp": "",
+      "n": "Five Michelina's frozen products",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/frozen-food-coupons",
+      "v": "$1 off 5"
+    },
+    {
+      "b": "SeaPak",
+      "c": "frozen",
+      "exp": "",
+      "n": "One SeaPak product, 8 oz or larger",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/frozen-food-coupons",
+      "v": "$0.75 off"
+    },
+    {
+      "b": "Screamin' Sicilian",
+      "c": "frozen",
+      "exp": "",
+      "n": "One Screamin' Sicilian premium frozen product",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/frozen-food-coupons",
+      "v": "$1 off"
+    },
+    {
+      "b": "Applegate",
+      "c": "meat",
+      "exp": "",
+      "n": "Any Applegate item (deli meat, hot dogs, frozen, sausage, cheese, nuggets)",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/frozen-food-coupons",
+      "v": "$1 off"
+    },
+    {
+      "b": "Perdue",
+      "c": "meat",
+      "exp": "",
+      "n": "Two Perdue refrigerated breaded products",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/frozen-food-coupons",
+      "v": "$1 off 2"
+    },
+    {
+      "b": "Foster Farms",
+      "c": "frozen",
+      "exp": "",
+      "n": "Foster Farms Take Out Crispy Wings & Tenders",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/frozen-food-coupons",
+      "v": "$1 off"
+    },
+    {
+      "b": "Tyson",
+      "c": "frozen",
+      "exp": "",
+      "n": "Two Tyson Nuggets, Strips or Any'tizers",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/snacks-sweets-coupons",
+      "v": "$2 off 2"
+    },
+    {
+      "b": "Werther's Original",
+      "c": "snacks",
+      "exp": "",
+      "n": "Werther's Original Caramels",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/snacks-sweets-coupons",
+      "v": "$1 off"
     }
   ],
   "note": "Manufacturer coupons from free sites. Digital P&G coupons: clip at pgbrandsaver.com. Newspaper coupons: Sunday paper. Printable: print from the linked page (expiration is printed on the coupon). Expired coupons hide automatically.",
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }
