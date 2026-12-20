@@ -1,558 +1,654 @@
 {
   "chains": {
     "Costco": {
-      "from": "2026-11-16",
-      "note": "Instant savings — no coupon needed, discount rings up at the register. Membership required. December book runs Nov 16–Dec 20.",
-      "src": "costco97.com/coupon-book/december-2026/",
-      "to": "2026-12-20"
+      "from": "2026-12-21",
+      "note": "Instant savings — no coupon needed, discount rings up at the register. Membership required. January book runs Mon Dec 21–Mon Jan 18 (the December book ends today, Dec 20).",
+      "src": "costco97.com/coupon-book/january-2027/",
+      "to": "2027-01-18"
     },
     "Dollar General": {
-      "from": "2026-12-13",
-      "note": "Weekly ad Sun Dec 13–Sat Dec 19 (text list covers the featured items only). No '$5 off $25' deal shown this week. Prices and availability vary by store.",
-      "src": "weeklyad.io/dollar-general",
-      "to": "2026-12-19"
+      "from": "2026-12-20",
+      "note": "Weekly ad Sun Dec 20–Sat Dec 26 (text lists cover featured items only). No '$5 off $25' deal shown this week. Prices vary by store.",
+      "src": "weeklyad.io/dollar-general, weeklyadhunters.com/dollar-general-weekly-ad/",
+      "to": "2026-12-26"
     },
     "Target": {
-      "from": "2026-12-13",
-      "note": "Target weekly ad Sun Dec 13–Sat Dec 19 (text list is partial; prices may vary by store).",
-      "src": "weeklyad.io/target",
-      "to": "2026-12-19"
+      "from": "2026-12-20",
+      "note": "Target weekly ad Sun Dec 20–Sat Dec 26. Only a few grocery/household items were readable as text.",
+      "src": "weeklyadhunters.com/target-weekly-ad/",
+      "to": "2026-12-26"
     }
   },
   "items": [
     {
-      "c": "snacks",
-      "n": "Ghirardelli Premium Assorted Chocolates 21.4 oz",
-      "p": "$4.20 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "snacks",
-      "n": "Copper Kettle or Utah Truffles Dark Chocolate Truffles with Sea Salt 16 oz",
-      "p": "$3.70 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "snacks",
-      "n": "Popcornopolis Zebra Popcorn 24 oz",
-      "p": "$3 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "snacks",
-      "n": "Kellogg's Cracker Collection Variety Pack 52 oz",
-      "p": "$4 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "snacks",
-      "n": "Crunchmaster Multi-Grain Crackers 2/14 oz",
+      "c": "pantry",
+      "n": "Skippy or Jif Peanut Butter, 2/48 oz",
       "p": "$3.30 off",
       "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
+      "x": "Jan book · Dec 21–Jan 18"
     },
     {
-      "c": "snacks",
-      "n": "Nabisco Sargento Parmesan & Oregano Cheese Bakes 16 oz",
+      "c": "pantry",
+      "n": "Purely Elizabeth Organic Original Salty-Sweet Granola, 34 oz",
       "p": "$3 off",
       "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "pantry",
+      "n": "Egmont Honey or Comvita UMF 12+ Raw Manuka Honey, 17.6 oz",
+      "p": "$4.70 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "pantry",
+      "n": "Spam Classic or Low Sodium, 8/12 oz",
+      "p": "$6.40 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
     },
     {
       "c": "snacks",
-      "n": "Snack Factory Organic Pretzel Crisps 28 oz",
-      "p": "$3.80 off",
+      "n": "Jackson's Kettle Cooked Sweet Potato Chips with Avocado Oil, 16 oz",
+      "p": "$1.80 off",
       "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
+      "x": "Jan book · Dec 21–Jan 18"
     },
     {
       "c": "snacks",
-      "n": "Boulder Canyon Avocado Oil Kettle Style Potato Chips 36 ct",
-      "p": "$5 off",
+      "n": "Only Snacks Crunchy Roasted Edamame, 18 oz",
+      "p": "$2.80 off",
       "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
+      "x": "Jan book · Dec 21–Jan 18"
     },
     {
       "c": "snacks",
-      "n": "Ruffles Original Potato Chips 28 oz",
-      "p": "$2.40 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "snacks",
-      "n": "Nabisco Oreo Sandwich Cookies 62.76 oz",
-      "p": "$3.70 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "pantry",
-      "n": "Nongshim Premium Tonkotsu Ramen 6/3.56 oz",
-      "p": "$4 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "pantry",
-      "n": "Rao's Homemade Marinara Sauce 2/31.7 oz",
-      "p": "$9.69 after $3.30 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "pantry",
-      "n": "Keurig K-Cup Pods Donut Shop or McCafé 80 ct",
-      "p": "$8 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "pantry",
-      "n": "Peet's K-Cup Pods 80 ct or Espresso Capsules Variety Pack 80 ct",
-      "p": "$10 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "pantry",
-      "n": "Starbucks K-Cup Pods Pike Place or French Roast 72 ct",
-      "p": "$35.99 after $9 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "pantry",
-      "n": "Starbucks by Nespresso Vertuo Capsules Variety Pack 60 ct",
-      "p": "$76.99",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "pantry",
-      "n": "Folgers Classic Roast Medium Ground Coffee 43.5 oz",
-      "p": "$4.50 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "pantry",
-      "n": "Nescafé Gold Espresso Blonde Instant Coffee 7 oz",
-      "p": "$4.50 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "drinks",
-      "n": "IZZE Sparkling Juice Variety Pack 24/8.4 fl oz",
-      "p": "$4.50 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "drinks",
-      "n": "Fever-Tree Premium Ginger Beer 12/9.3 fl oz",
-      "p": "$5 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "drinks",
-      "n": "S.Pellegrino Sparkling Mineral Water 24/16.9 fl oz",
-      "p": "$6 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "drinks",
-      "n": "Ghost Energy Drink Variety Pack 18/16 fl oz",
-      "p": "$7 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "frozen",
-      "n": "Royal Asia Prawn Hacao with Soy Ginger Sauce 40 ct",
-      "p": "$4.60 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "frozen",
-      "n": "Phillips Crab Cake Minis 36 ct",
-      "p": "$5 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "frozen",
-      "n": "bibigo Beef Pho Flavor Steamed Soup Dumplings 6/6 ct",
-      "p": "$4 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "frozen",
-      "n": "Giovanni Rana Roasted Lobster Ravioli 2/13 oz",
-      "p": "$9.79 after $4.20 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "frozen",
-      "n": "Sabatino's Chicken Florentine 32 oz",
-      "p": "$3.50 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "frozen",
-      "n": "Magnum Mini Double Caramel Ice Cream Bars 18 ct",
-      "p": "$3.50 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "frozen",
-      "n": "Senoble French Crème Brûlée 8/3.5 oz",
-      "p": "$7.99 after $3 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "household",
-      "n": "Bounty Advanced Paper Towels 12/103 sheets",
-      "p": "$5.60 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "household",
-      "n": "Kleenex Ultra Soft Facial Tissue 12/85 ct",
-      "p": "$16.99 after $4.50 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "household",
-      "n": "Cottonelle Flushable Wipes 560 ct",
-      "p": "$3.50 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "household",
-      "n": "Tide + OXI Advanced Power or Tide + Ultra Downy Liquid Laundry Detergent",
-      "p": "$4 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "household",
-      "n": "Tide + Ultra OXI Laundry Detergent PODS 100 ct",
-      "p": "$5 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "household",
-      "n": "Tide Free & Gentle Laundry Detergent PODS 152 ct",
-      "p": "$6 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "household",
-      "n": "Tide Evo Laundry Detergent Tiles 66 ct",
-      "p": "$5 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "household",
-      "n": "Kirkland Signature UltraClean Liquid Laundry Detergent 194 fl oz",
-      "p": "$3.60 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "household",
-      "n": "Downy Ultimate Fusions Laundry Scent Beads 24.5 oz",
-      "p": "$3 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "household",
-      "n": "Lysol Laundry Sanitizer 150 fl oz",
-      "p": "$4 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "household",
-      "n": "Palmolive Ultra Strength Liquid Dish Soap 102 fl oz",
-      "p": "$6.49 after $2.50 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "household",
-      "n": "Finish Jet-Dry 3-in-1 Ultra Rinse Aid 38 fl oz",
-      "p": "$4 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "household",
-      "n": "Pine-Sol Multi-Surface Cleaner 2/60 fl oz",
-      "p": "$3 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "household",
-      "n": "Clorox Clean-Up Cleaner + Bleach with refill",
-      "p": "$4 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "household",
-      "n": "Clorox ToiletWand 1 handle + 36 refills",
-      "p": "$13.99 after $4 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "household",
-      "n": "Poo-Pourri Toilet Spray Variety Pack 3/3.4 fl oz",
-      "p": "$14.99 after $5 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "household",
-      "n": "Hefty Diamond 150 ct or Chinet Classic 165 ct Dinner Plates",
-      "p": "$5 off",
-      "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
-    },
-    {
-      "c": "household",
-      "n": "Duracell Alkaline Batteries (AA 40 ct, AAA 40 ct, C 14 ct, D 14 ct, 9V 8 ct)",
+      "n": "SunChips Garden Salsa, 21.6 oz",
       "p": "$2 off",
       "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "snacks",
+      "n": "IQBAR Protein Bars Variety Pack, 18 ct",
+      "p": "$6 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "snacks",
+      "n": "Mini Fruit Bars Variety Pack, 24 ct",
+      "p": "$4.40 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "snacks",
+      "n": "JOJO's Dark Chocolate Pistachio Almond Cranberry Bites, 14.4 oz",
+      "p": "$3 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "snacks",
+      "n": "Tropical Fields Organic Crispy Coconut Rolls, 11 oz",
+      "p": "$2.60 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "snacks",
+      "n": "PopCorners Popped-Corn Snack Variety Pack, 30 ct",
+      "p": "$4.70 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "pantry",
+      "n": "Bare Bones Instant Beef Bone Broth Packets, 20 ct",
+      "p": "$3 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "pantry",
+      "n": "Nongshim Shin Ramyun Gourmet Spicy, 18 pk",
+      "p": "$5 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "pantry",
+      "n": "Seeds of Change Organic Quinoa & Brown Rice with Garlic & Lentils, 6 ct",
+      "p": "$3.40 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
     },
     {
       "c": "household",
-      "n": "Huggies Pull-Ups Plus",
-      "p": "$31.99 after $8 off",
+      "n": "Charmin Ultra Soft Bath Tissue, 30 rolls",
+      "p": "$23.99 after $6 off",
       "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
+      "x": "Jan book · Dec 21–Jan 18"
     },
     {
       "c": "household",
-      "n": "Pampers Easy Ups Ultra",
-      "p": "$8 off",
+      "n": "Kleenex Trusted Care Facial Tissue, 10/230 ct",
+      "p": "$15.99 after $4 off",
       "s": "Costco",
-      "x": "Dec book · Nov 16–Dec 20"
+      "x": "Jan book · Dec 21–Jan 18"
     },
     {
-      "c": "drinks",
-      "n": "Sunkist, RC Cola or 7UP, 2 Liter",
-      "p": "5 for $5",
-      "s": "Dollar General",
-      "x": "mix & match"
+      "c": "household",
+      "n": "Tide Free & Gentle Advanced Care Liquid Laundry Detergent, 154 fl oz",
+      "p": "$5 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
     },
     {
-      "c": "meat",
-      "n": "Banquet Brown 'N Serve Sausage Patties or Links",
-      "p": "$1.95",
-      "s": "Dollar General"
+      "c": "household",
+      "n": "Tide Liquid Laundry Detergent, 170 fl oz",
+      "p": "$5 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
     },
     {
-      "c": "deli",
-      "n": "Armour Pepperoni or Cracker Cut Salami, 4-5 oz",
-      "p": "$2.00",
-      "s": "Dollar General"
+      "c": "household",
+      "n": "Tide PODS Spring Meadow, 156 ct",
+      "p": "$6 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Tide + Ultra OXI Powder Laundry Detergent, 225 oz",
+      "p": "$6 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Gain + OXI Liquid Laundry Detergent, 170 fl oz",
+      "p": "$4 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Downy Fabric Softener April Fresh, 150 fl oz",
+      "p": "$3 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Downy Light Scent Booster Beads, 39.9 oz",
+      "p": "$4 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Downy Unstopables Scent Booster Beads, 39.9 oz",
+      "p": "$4 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Swiffer Heavy Duty Hair Magnet Cloths, 50 ct",
+      "p": "$3.20 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Swiffer Heavy Duty Mop & Go Cloths, 54 ct",
+      "p": "$4 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Swiffer Heavy Duty Dusting Kit",
+      "p": "$4 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Clorox Disinfecting Wipes, 5/85 ct",
+      "p": "$14.99 after $4 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Ziploc Freezer Gallon Storage Bags, 136 ct",
+      "p": "$3 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Ziploc Storage Bags Variety Pack 322 ct or Slider Bags 144 ct",
+      "p": "$3 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Platinum Dishwashing Liquid, 90 fl oz",
+      "p": "$2 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Cascade Platinum Plus Dishwasher Pacs, 82 ct",
+      "p": "$5 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Febreze PLUG Air Freshener Kit",
+      "p": "$4 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Scotch-Brite Zero Scratch Scrub Sponges, 24 ct",
+      "p": "$4 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Brita Filters, 10 ct",
+      "p": "$10 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Huggies Plus Diapers",
+      "p": "$10 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Pampers Swaddlers Ultra Diapers",
+      "p": "$10 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "RICO Baby Wipes, 720 ct",
+      "p": "$15.99 after $4 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Similac 360 Total Care Infant Formula, 40 oz",
+      "p": "$10 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
     },
     {
       "c": "dairy",
-      "n": "Philadelphia Cream Cheese, 8 oz",
-      "p": "2 for $5",
-      "s": "Dollar General"
-    },
-    {
-      "c": "drinks",
-      "n": "Cafe Bustelo Ground Coffee, 6 oz",
-      "p": "2 for $8",
-      "s": "Dollar General"
-    },
-    {
-      "c": "snacks",
-      "n": "Pepperidge Farm Milano 6 oz or Chessman 7.25 oz Cookies",
-      "p": "$4.00",
-      "s": "Dollar General"
-    },
-    {
-      "c": "snacks",
-      "n": "Clover Valley Beef Jerky, 2.4 oz",
-      "p": "$4.95",
-      "s": "Dollar General"
-    },
-    {
-      "c": "drinks",
-      "n": "Pepsi or Mountain Dew, 12 pk cans",
-      "p": "3 for $15",
-      "s": "Dollar General",
-      "x": "with DG digital coupon (3 for $17 without)"
-    },
-    {
-      "c": "drinks",
-      "n": "Coca-Cola or Sprite, 6 pk bottles",
-      "p": "2 for $12",
-      "s": "Dollar General"
+      "n": "Chobani 20g Protein Lowfat Greek Yogurt, 16 pk",
+      "p": "$12.99 after $6 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
     },
     {
       "c": "pantry",
-      "n": "Progresso Soup, 18.5-19 oz",
+      "n": "Optimum Nutrition Gold Standard 100% Whey, 5.64 lbs",
+      "p": "$19 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "drinks",
+      "n": "Orgain Organic Kids Protein Shake, 24 pk",
+      "p": "$28.99 after $9 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "drinks",
+      "n": "Orgain Ultra-Filtered A2 Milk 30g Protein Shake, 15 pk",
+      "p": "$21.99 after $6 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "pantry",
+      "n": "Vital Proteins Collagen Peptides, 1.5 lbs",
+      "p": "$23.99 after $6 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "drinks",
+      "n": "Celsius Sparkling Energy Drink Variety Pack, 18 pk",
+      "p": "$6 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "drinks",
+      "n": "Kirkland Signature Organic K-Cup Pods, 120 ct",
+      "p": "$8 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "drinks",
+      "n": "Starbucks Pike Place Ground Coffee, 32 oz",
+      "p": "$6 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "drinks",
+      "n": "Olipop Mini Prebiotic Soda Variety Pack, 15 ct",
+      "p": "$5.50 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "drinks",
+      "n": "Humm Organic Probiotic Kombucha, 12 pk",
+      "p": "$6 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "drinks",
+      "n": "Propel Fitness Water Variety Pack, 24 pk",
+      "p": "$3.70 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "dairy",
+      "n": "Kirkland Signature Ultra-Filtered Reduced Fat 2% Milk, 3/64 oz",
+      "p": "$12.99",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "frozen",
+      "n": "Ajinomoto Japanese Style Shumai Steamed Dumplings, 32 oz",
+      "p": "$3.30 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "frozen",
+      "n": "Nature Raised Farms Seasoned Chicken Breast Strips, 2.25 lbs",
+      "p": "$4.50 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "produce",
+      "n": "Good Foods Organic Avocado Mash or Wholly Avocado Smashed Avocado, 16 ct",
+      "p": "$4 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "frozen",
+      "n": "Mama Mancini's Jumbo Beef Meatballs, 48 oz",
+      "p": "$3.50 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "deli",
+      "n": "Pasta Prima Chicken & Mozzarella Ravioli, 36 oz",
+      "p": "$8.69 after $3.80 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "snacks",
+      "n": "Greenridge Naturals Beef Snack Sticks, 36 oz",
+      "p": "$5 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "deli",
+      "n": "Pulmuone Teriyaki Stir-Fry Udon, 30.9 oz",
+      "p": "$5.99 after $2.70 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "deli",
+      "n": "Cooper Farms Herb Roasted Turkey, 2/1 lb",
+      "p": "$10.99 after $4 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "frozen",
+      "n": "PuraVida Fire Roasted Root Vegetables, 64 oz",
+      "p": "$3 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "frozen",
+      "n": "Cuisine Adventures Green Chile Chicken Firecrackers, 30 ct",
+      "p": "$3.50 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Colgate Total Advanced Whitening Toothbrush, 8 pk",
+      "p": "$4 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Colgate Total Advanced Whitening Toothpaste, 5/6.4 oz",
+      "p": "$5 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Pantene Molecular Bond Repair Shampoo or Conditioner, 38.2 fl oz",
+      "p": "$3 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Vicks DayQuil + NyQuil Severe Cold & Flu",
+      "p": "$5 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Tylenol 8HR Arthritis, Rapid Release, Extra Strength or PM",
+      "p": "$4.50 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Advil Tablets, Dual Action or Liqui-Gels",
+      "p": "$4.50 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "Aleve Liquid Gels or Caplets",
+      "p": "$4.50 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "household",
+      "n": "MiraLAX, 2/20.4 oz",
+      "p": "$7 off",
+      "s": "Costco",
+      "x": "Jan book · Dec 21–Jan 18"
+    },
+    {
+      "c": "pantry",
+      "n": "Pillsbury Toaster Strudel Strawberry, 11.7 oz.",
+      "p": "2 for $6",
+      "s": "Dollar General"
+    },
+    {
+      "c": "meat",
+      "n": "Armour Bacon, 12 oz.",
+      "p": "$4.25",
+      "s": "Dollar General"
+    },
+    {
+      "c": "drinks",
+      "n": "Coca-Cola or Sprite, 16 oz.",
+      "p": "2 for $2",
+      "s": "Dollar General"
+    },
+    {
+      "c": "drinks",
+      "n": "Dr Pepper, Sunkist, 7UP, Canada Dry, RC Cola or A&W, 2 liter",
+      "p": "3 for $5",
+      "s": "Dollar General"
+    },
+    {
+      "c": "drinks",
+      "n": "Minute Maid Orange Juice, 59 oz.",
+      "p": "$3.25",
+      "s": "Dollar General"
+    },
+    {
+      "c": "drinks",
+      "n": "Pepsi or Mountain Dew, 6-pack bottles",
+      "p": "3 for $14",
+      "s": "Dollar General"
+    },
+    {
+      "c": "drinks",
+      "n": "Folgers Ground Coffee 9.6 oz. or Café Bustelo 10 oz.",
+      "p": "2 for $11",
+      "s": "Dollar General"
+    },
+    {
+      "c": "drinks",
+      "n": "Coca-Cola, Sprite or Fanta, 12-pack cans",
+      "p": "3 for $17",
+      "s": "Dollar General"
+    },
+    {
+      "c": "drinks",
+      "n": "Maxwell House Ground Coffee 9.9–11 oz. or K-Cups 10 ct.",
       "p": "$6.00",
       "s": "Dollar General"
     },
     {
       "c": "drinks",
-      "n": "Donut Shop, Green Mountain or McCafe K-Cups, 10 ct",
-      "p": "$6.50",
+      "n": "Dunkin' K-Cups, 10 ct.",
+      "p": "2 for $14",
       "s": "Dollar General"
     },
     {
       "c": "drinks",
-      "n": "Folgers Instant Coffee 8 oz or Cafe Bustelo Instant 7.05 oz",
-      "p": "$7.25",
+      "n": "Dunkin' Ground Coffee, 7 oz.",
+      "p": "2 for $14",
       "s": "Dollar General"
     },
     {
       "c": "drinks",
-      "n": "Black Rifle Coffee Company Ground Coffee, 7 oz",
-      "p": "2 for $15",
-      "s": "Dollar General",
-      "x": "must buy 2"
-    },
-    {
-      "c": "snacks",
-      "n": "Flipz Covered Pretzels, 7.5 oz",
-      "p": "$8.00",
-      "s": "Dollar General"
-    },
-    {
-      "c": "pantry",
-      "n": "Kellogg's Cereal, Large Size",
-      "p": "$9.00",
+      "n": "Donut Shop or McCafé K-Cups, 20 ct.",
+      "p": "$11.95",
       "s": "Dollar General"
     },
     {
       "c": "drinks",
-      "n": "McCafe Ground Coffee, 22 oz",
+      "n": "McCafé Ground Coffee, 22 oz.",
       "p": "$13.95",
       "s": "Dollar General"
     },
     {
       "c": "drinks",
-      "n": "Folgers or Cafe Bustelo K-Cups, 24 ct",
-      "p": "$14.50",
+      "n": "Dr Pepper, Sunkist, 7UP, Canada Dry, RC Cola or A&W, 12 pk. cans",
+      "p": "3 for $14",
       "s": "Dollar General"
     },
     {
-      "c": "household",
-      "n": "True Living Bleach, 81 oz",
-      "p": "$3.75",
+      "c": "drinks",
+      "n": "Coca-Cola or Sprite, 6 pk. bottles",
+      "p": "3 for $13",
+      "s": "Dollar General"
+    },
+    {
+      "c": "snacks",
+      "n": "Lay's, 5-8 oz.",
+      "p": "Buy 2, Get 1 Free",
+      "s": "Dollar General"
+    },
+    {
+      "c": "snacks",
+      "n": "Tostitos Chips, 10-12 oz.",
+      "p": "Buy 1, Get 1 50% Off",
+      "s": "Dollar General"
+    },
+    {
+      "c": "pantry",
+      "n": "Green Giant Canned Vegetables, 14.5-15.25 oz.",
+      "p": "4 for $4",
+      "s": "Dollar General"
+    },
+    {
+      "c": "pantry",
+      "n": "Campbell's Chunky Soup, 16.1-16.3 oz.",
+      "p": "3 for $6",
+      "s": "Dollar General"
+    },
+    {
+      "c": "bakery",
+      "n": "Nature's Own Brioche Style Butter Dinner Rolls 15 oz. or Sara Lee Dinner Rolls 14-18 oz.",
+      "p": "$3.50",
+      "s": "Dollar General"
+    },
+    {
+      "c": "drinks",
+      "n": "Pepsi or Mountain Dew, 12 pk. cans",
+      "p": "3 for $17",
       "s": "Dollar General",
-      "x": "reg. $4.75 · with DG digital coupon"
+      "x": "$15 for 3 with $2 DG digital coupon"
     },
     {
-      "c": "household",
-      "n": "Angel Soft Bath Tissue, 8 Mega Rolls",
-      "p": "$5.50",
-      "s": "Dollar General"
-    },
-    {
-      "c": "household",
-      "n": "Brawny Paper Towels, 2 Double Rolls",
-      "p": "$9.00",
-      "s": "Dollar General"
-    },
-    {
-      "c": "pantry",
-      "n": "General Mills Family Size Cereal (select)",
-      "p": "2 for $9",
-      "s": "Target"
-    },
-    {
-      "c": "dairy",
-      "n": "Chobani Single-Serve Yogurt (select)",
-      "p": "6 for $6",
-      "s": "Target"
-    },
-    {
-      "c": "meat",
-      "n": "Good & Gather Uncured Ham (select)",
-      "p": "$1.49/lb",
-      "s": "Target"
-    },
-    {
-      "c": "frozen",
-      "n": "Birds Eye Frozen Vegetables (select)",
-      "p": "3 for $5",
-      "s": "Target"
-    },
-    {
-      "c": "pantry",
-      "n": "Progresso Soup (select)",
-      "p": "3 for $5",
-      "s": "Target"
-    },
-    {
-      "c": "dairy",
-      "n": "Philadelphia Cream Cheese, 8 oz",
-      "p": "2 for $5",
-      "s": "Target"
-    },
-    {
-      "c": "meat",
-      "n": "Jimmy Dean Sausage Links, Rolls or Patties (select)",
-      "p": "$3.99",
-      "s": "Target"
-    },
-    {
-      "c": "deli",
-      "n": "BelGioioso Parmesan & Mozzarella (select)",
-      "p": "2 for $8",
-      "s": "Target"
-    },
-    {
-      "c": "frozen",
-      "n": "Yasso Frozen Greek Yogurt Bars, 4 ct",
-      "p": "$5.59",
-      "s": "Target"
-    },
-    {
-      "c": "frozen",
-      "n": "California Pizza Kitchen Frozen Pizza (select)",
-      "p": "2 for $12",
+      "c": "snacks",
+      "n": "Cheez-It Crackers (select)",
+      "p": "2 for $7",
       "s": "Target"
     },
     {
       "c": "household",
-      "n": "Bounty Paper Towels, Triple Rolls, 12 pk",
-      "p": "$39.99",
+      "n": "Food Wrap & Storage (select)",
+      "p": "Buy 1, Get 1 25% off",
       "s": "Target"
     }
   ],
-  "updated": "2026-12-13"
+  "updated": "2026-12-20"
 }

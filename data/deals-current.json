@@ -7,10 +7,10 @@
       "to": "2026-12-22"
     },
     "Family Fare": {
-      "from": "2026-12-13",
-      "note": "Michigan ad Sun Dec 13–Sat Dec 19 (last day today). Prices need a Yes Rewards card. To fit the size limit, only items with a regular price shown are kept on the last day; non-food left out.",
+      "from": "2026-12-20",
+      "note": "Michigan ad, featured items only.",
       "src": "weeklyadhunters.com/family-fare-weekly-ad-sales/",
-      "to": "2026-12-19"
+      "to": "2026-12-26"
     },
     "Harding's": {
       "from": "2026-12-18",
@@ -25,7 +25,7 @@
       "to": "2026-12-24"
     },
     "Walmart": {
-      "from": "2026-12-19",
+      "from": "2026-12-20",
       "note": "Walmart doesn't publish a weekly ad. These are rollbacks its store pages (Hastings #2620, Plainwell #2061) and walmart.com showed on the date checked (each item says when); prices change without notice.",
       "src": "walmart.com store pages",
       "to": ""
@@ -164,230 +164,6 @@
       "p": "$2.97",
       "s": "Walmart",
       "x": "Rollback, was $3.42 · Plainwell Dec 17"
-    },
-    {
-      "c": "deli",
-      "n": "Oscar Mayer Deli Fresh or Carving Board Lunch Meat, 7-9 oz",
-      "p": "$3.49",
-      "s": "Family Fare",
-      "x": "reg. $4.49 · when you buy 5"
-    },
-    {
-      "c": "deli",
-      "n": "Eckrich Franks 12 oz, Bologna or Cotto Salami 10-12 oz",
-      "p": "$0.99",
-      "s": "Family Fare",
-      "x": "reg. $1.99 · when you buy 5"
-    },
-    {
-      "c": "dairy",
-      "n": "Philadelphia Cream Cheese, 8 oz",
-      "p": "$1.99",
-      "s": "Family Fare",
-      "x": "reg. $2.99 · when you buy 5"
-    },
-    {
-      "c": "dairy",
-      "n": "Our Family Butter Quarters or Spreadable, 15-16 oz",
-      "p": "$1.99",
-      "s": "Family Fare",
-      "x": "reg. $2.49 · with digital coupon"
-    },
-    {
-      "c": "dairy",
-      "n": "Kraft Singles, 16 ct",
-      "p": "$2.99",
-      "s": "Family Fare",
-      "x": "reg. $3.99 · when you buy 5"
-    },
-    {
-      "c": "deli",
-      "n": "BelGioioso Parmesan Wedge, 5 oz",
-      "p": "50% off",
-      "s": "Family Fare",
-      "x": "reg. $13.99"
-    },
-    {
-      "c": "deli",
-      "n": "BelGioioso Fresh Mozzarella Ball, Pearls or Log, 8 oz",
-      "p": "50% off",
-      "s": "Family Fare",
-      "x": "reg. $17.99"
-    },
-    {
-      "c": "deli",
-      "n": "Montchevre Goat Cheese Log, 4-8 oz",
-      "p": "50% off",
-      "s": "Family Fare",
-      "x": "reg. $17.99"
-    },
-    {
-      "c": "deli",
-      "n": "Kerrygold Irish Cheddar, 7 oz",
-      "p": "50% off",
-      "s": "Family Fare",
-      "x": "reg. $19.99"
-    },
-    {
-      "c": "deli",
-      "n": "President Brie Round, 8 oz",
-      "p": "50% off",
-      "s": "Family Fare",
-      "x": "reg. $13.99"
-    },
-    {
-      "c": "deli",
-      "n": "Artikaas Gouda, 6 oz",
-      "p": "50% off",
-      "s": "Family Fare",
-      "x": "reg. $10.99"
-    },
-    {
-      "c": "deli",
-      "n": "Roth Kase Havarti, 6 oz",
-      "p": "50% off",
-      "s": "Family Fare",
-      "x": "reg. $9.99"
-    },
-    {
-      "c": "deli",
-      "n": "Emmi Le Gruyere or Emmentaler, 5.3-6 oz",
-      "p": "50% off",
-      "s": "Family Fare",
-      "x": "reg. $12.99"
-    },
-    {
-      "c": "deli",
-      "n": "Sartori Wedges or Bags, 5.3-7 oz",
-      "p": "50% off",
-      "s": "Family Fare",
-      "x": "reg. $19.99"
-    },
-    {
-      "c": "deli",
-      "n": "Jarlsberg Cheese, 7.5 oz",
-      "p": "50% off",
-      "s": "Family Fare",
-      "x": "reg. $7.99"
-    },
-    {
-      "c": "deli",
-      "n": "Athenos Feta Crumbles or Block, 3.5-8 oz",
-      "p": "50% off",
-      "s": "Family Fare",
-      "x": "reg. $14.99"
-    },
-    {
-      "c": "deli",
-      "n": "Hoffman's Cheddar 7 oz or Red Apple Cheddar 8 oz",
-      "p": "50% off",
-      "s": "Family Fare",
-      "x": "reg. $9.99"
-    },
-    {
-      "c": "bakery",
-      "n": "Pepperidge Farm Layer Cake, 19.6 oz",
-      "p": "$4.99",
-      "s": "Family Fare",
-      "x": "reg. $5.99 · with digital coupon"
-    },
-    {
-      "c": "frozen",
-      "n": "Breyers Ice Cream 1.5 qt, Klondike 6 ct or Magnum 3 ct",
-      "p": "$2.99",
-      "s": "Family Fare",
-      "x": "reg. $3.99 · when you buy 5"
-    },
-    {
-      "c": "frozen",
-      "n": "Marie Callender's Pie 24.8-40 oz or Dolly Parton Pie/Cheesecake",
-      "p": "$5.49",
-      "s": "Family Fare",
-      "x": "reg. $6.49 · when you buy 5"
-    },
-    {
-      "c": "frozen",
-      "n": "Ore-Ida Fries, Tater Tots or Hash Browns, 19-32 oz",
-      "p": "$3.99",
-      "s": "Family Fare",
-      "x": "reg. $4.99 · when you buy 5"
-    },
-    {
-      "c": "frozen",
-      "n": "Smart Ones Entrees, 6.49-10 oz",
-      "p": "$1.79",
-      "s": "Family Fare",
-      "x": "reg. $2.79 · when you buy 5"
-    },
-    {
-      "c": "frozen",
-      "n": "TGI Fridays Appetizers, 8-11 oz",
-      "p": "$3.99",
-      "s": "Family Fare",
-      "x": "reg. $4.99 · when you buy 5"
-    },
-    {
-      "c": "frozen",
-      "n": "Bagel Bites, 9 ct",
-      "p": "$2.49",
-      "s": "Family Fare",
-      "x": "reg. $3.49 · when you buy 5"
-    },
-    {
-      "c": "frozen",
-      "n": "Brew Pub Lotzza Motzza Pizza, 20-31.75 oz",
-      "p": "$5.99",
-      "s": "Family Fare",
-      "x": "reg. $6.99 · when you buy 5"
-    },
-    {
-      "c": "pantry",
-      "n": "Hellmann's Mayonnaise 30 oz or Squeeze 20 oz",
-      "p": "$4.49",
-      "s": "Family Fare",
-      "x": "reg. $6.49 · with digital coupon"
-    },
-    {
-      "c": "dairy",
-      "n": "Country Crock Spread, 45 oz",
-      "p": "$4.99",
-      "s": "Family Fare",
-      "x": "reg. $5.99 · with digital coupon"
-    },
-    {
-      "c": "snacks",
-      "n": "Regal Pecans, 8 oz",
-      "p": "$6.99",
-      "s": "Family Fare",
-      "x": "reg. $8.99 · with digital coupon"
-    },
-    {
-      "c": "snacks",
-      "n": "Wonderful Pistachios, 8 oz",
-      "p": "$3.99",
-      "s": "Family Fare",
-      "x": "reg. $4.99 · with digital coupon"
-    },
-    {
-      "c": "household",
-      "n": "Tide Liquid Detergent 55-63 oz or Tide PODS 18-31 ct",
-      "p": "$9.99",
-      "s": "Family Fare",
-      "x": "reg. $11.99 · with $2 digital coupon"
-    },
-    {
-      "c": "household",
-      "n": "Palmolive Dish Soap, 20 oz",
-      "p": "$1.99",
-      "s": "Family Fare",
-      "x": "reg. $2.99 · with $1 digital coupon"
-    },
-    {
-      "c": "household",
-      "n": "Dawn Dish Soap 38 oz or Platinum 32.7 oz",
-      "p": "$5.99",
-      "s": "Family Fare",
-      "x": "reg. $6.49 · with $0.50 digital coupon"
     },
     {
       "c": "meat",
@@ -2131,13 +1907,6 @@
     },
     {
       "c": "pantry",
-      "n": "Great Value Evaporated Milk, 12 fl oz",
-      "p": "$1.00",
-      "s": "Walmart",
-      "x": "Rollback, was $1.22 · online Dec 16"
-    },
-    {
-      "c": "pantry",
       "n": "Great Value Brown Gravy Mix, 0.87 oz",
       "p": "$0.28",
       "s": "Walmart",
@@ -3644,7 +3413,119 @@
       "p": "$5.97",
       "s": "Walmart",
       "x": "Rollback, was $6.97 · Hastings Dec 19"
+    },
+    {
+      "c": "meat",
+      "n": "Spiral Sliced Ham, Half Portion, Bone-In",
+      "p": "$0.79/lb",
+      "s": "Family Fare",
+      "x": "limit 1 with card & digital coupon"
+    },
+    {
+      "c": "meat",
+      "n": "Smoked Shank Portion Ham, Bone-In, Water Added",
+      "p": "$0.69/lb",
+      "s": "Family Fare",
+      "x": "limit 1 with card"
+    },
+    {
+      "c": "meat",
+      "n": "Angus Standing Rib Roast, Bone-In",
+      "p": "$9.99/lb",
+      "s": "Family Fare",
+      "x": "limit 1 with card & digital coupon"
+    },
+    {
+      "c": "produce",
+      "n": "Extra Large Sweet Cherries",
+      "p": "$3.99/lb",
+      "s": "Family Fare",
+      "x": "with card"
+    },
+    {
+      "c": "produce",
+      "n": "Idaho Russet Potatoes 8 lb. bag or Red/Yellow Potatoes 5 lb. bag",
+      "p": "$1.49",
+      "s": "Family Fare",
+      "x": "with card & digital coupon"
+    },
+    {
+      "c": "produce",
+      "n": "Clementines, 2 lb. bag",
+      "p": "$2.49",
+      "s": "Family Fare",
+      "x": "with card"
+    },
+    {
+      "c": "drinks",
+      "n": "Coca-Cola, Pepsi or 7-Up, 12 pk., 12 oz. cans",
+      "p": "Buy 2, Get 2 Free",
+      "s": "Family Fare",
+      "x": "with card"
+    },
+    {
+      "c": "frozen",
+      "n": "Marie Callender's Pie 24.5–40 oz., Dolly Parton's Pie or Cheesecake 21.6–24 oz.",
+      "p": "$5.49",
+      "s": "Family Fare",
+      "x": "with card when you buy 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Kellogg's Large Size Cereal, 12–17.3 oz.",
+      "p": "$2.99",
+      "s": "Family Fare",
+      "x": "with card when you buy 5"
+    },
+    {
+      "c": "drinks",
+      "n": "Starbucks Coffee, K-Cups 10 ct., Cold Brew or Refreshers Concentrate 32 oz., or Instant 3.17 oz.",
+      "p": "$7.99",
+      "s": "Family Fare",
+      "x": "with card when you buy 5"
+    },
+    {
+      "c": "meat",
+      "n": "Great Value Naturally Hickory Smoked Sliced Bacon, 12 oz",
+      "p": "$3.77",
+      "s": "Walmart",
+      "x": "Rollback, was $4.24 · Plainwell Dec 20"
+    },
+    {
+      "c": "pantry",
+      "n": "Kraft Mac and Cheese Original, 7.25 oz, 5 Boxes",
+      "p": "$3.98",
+      "s": "Walmart",
+      "x": "Rollback, was $4.88 · Plainwell Dec 20"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Bartlett Pears, 3 lb Bag",
+      "p": "$3.78",
+      "s": "Walmart",
+      "x": "Rollback, was $4.97 · Plainwell Dec 20"
+    },
+    {
+      "c": "pantry",
+      "n": "Great Value Evaporated Milk, 12 fl oz",
+      "p": "$1.00",
+      "s": "Walmart",
+      "x": "Rollback, was $1.93 · Plainwell Dec 20"
+    },
+    {
+      "c": "pantry",
+      "n": "French's Classic Yellow Mustard, 14 oz Bottle",
+      "p": "$1.68",
+      "s": "Walmart",
+      "x": "Rollback, was $2.18 · Hastings Dec 20"
+    },
+    {
+      "c": "pantry",
+      "n": "Best Foods Real Mayonnaise, 30 fl oz Jar",
+      "p": "$4.98",
+      "s": "Walmart",
+      "x": "Rollback, was $5.98 · Hastings Dec 20"
     }
   ],
-  "updated": "2026-12-19"
+  "updated": "2026-12-20"
 }

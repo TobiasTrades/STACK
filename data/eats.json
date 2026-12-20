@@ -339,10 +339,6 @@
       "n": "Culver's",
       "s": [
         {
-          "date": "2026-12-19",
-          "t": "Flavor of the Day: Caramel Cashew"
-        },
-        {
           "date": "2026-12-20",
           "t": "Flavor of the Day: Crazy for Cookie Dough"
         },
@@ -357,6 +353,10 @@
         {
           "date": "2026-12-23",
           "t": "Flavor of the Day: Really Reese's"
+        },
+        {
+          "date": "2026-12-24",
+          "t": "Flavor of the Day: Butter Pecan"
         }
       ],
       "t": "Wayland"
@@ -598,16 +598,24 @@
       "n": "Culver's",
       "s": [
         {
-          "date": "2026-12-19",
-          "t": "Flavor of the Day: Double Strawberry"
-        },
-        {
           "date": "2026-12-20",
           "t": "Flavor of the Day: Really Reese's"
         },
         {
           "date": "2026-12-21",
           "t": "Flavor of the Day: Devil's Food Cake"
+        },
+        {
+          "date": "2026-12-22",
+          "t": "Flavor of the Day: Turtle"
+        },
+        {
+          "date": "2026-12-23",
+          "t": "Flavor of the Day: Mint Explosion"
+        },
+        {
+          "date": "2026-12-24",
+          "t": "Flavor of the Day: Crazy for Cookie Dough"
         }
       ],
       "t": "Caledonia"
@@ -645,5 +653,5 @@
       "t": "Hickory Corners"
     }
   ],
-  "updated": "2026-12-19"
+  "updated": "2026-12-20"
 }
