@@ -138,110 +138,6 @@
     },
     {
       "c": "household",
-      "n": "Suavitel Complete Liquid Fabric Softener 46 fl oz",
-      "p": "$3.98",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $4.47"
-    },
-    {
-      "c": "household",
-      "n": "Dawn Platinum Dish Soap Fresh Rain 30 fl oz",
-      "p": "$4.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $5.94"
-    },
-    {
-      "c": "household",
-      "n": "Finish Power Dishwasher Detergent Pods 84 ct",
-      "p": "$17.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $19.94"
-    },
-    {
-      "c": "household",
-      "n": "Finish Ultimate Quantum Dishwasher Detergent Pods 70 ct",
-      "p": "$20.48",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $35.99"
-    },
-    {
-      "c": "household",
-      "n": "Scott ComfortPlus Toilet Paper 12 Mega Rolls",
-      "p": "$7.47",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $8.47"
-    },
-    {
-      "c": "household",
-      "n": "Swiffer WetJet Mopping Pad Refills 24 ct",
-      "p": "$12.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $14.94"
-    },
-    {
-      "c": "household",
-      "n": "Swiffer WetJet Spray Mop Starter Kit",
-      "p": "$19.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $24.94"
-    },
-    {
-      "c": "household",
-      "n": "Hefty Ultra Strong 13 Gallon Trash Bags 120 ct",
-      "p": "$19.23",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $21.37"
-    },
-    {
-      "c": "household",
-      "n": "Clorox Scentiva Disinfecting Wipes 75 ct",
-      "p": "$4.28",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 13 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Pine-Sol Multi-Surface Cleaner Apple Cinnamon 24 fl oz",
-      "p": "$6.85",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 13 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Charmin Ultra Strong Toilet Paper 12 Mega XL Rolls",
-      "p": "$17.96",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $21.56"
-    },
-    {
-      "c": "household",
-      "n": "Dawn Platinum Plus Dish Soap 51.5 oz",
-      "p": "$9.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $11.84"
-    },
-    {
-      "c": "household",
-      "n": "Dawn Ultra Dish Soap Refill Original 67 fl oz",
-      "p": "$8.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 13 · walmart.com Rollback, was $9.94"
-    },
-    {
-      "c": "household",
       "n": "Dawn EZ-Squeeze Ultra Dish Soap 22 fl oz",
       "p": "$3.54",
       "r": 1,
@@ -863,7 +759,143 @@
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Dec 20 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Secret Invisible Solid Antiperspirant Deodorant, Shower Fresh, 2.6 oz",
+      "p": "$4.47",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 21 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Secret Outlast Invisible Solid Antiperspirant Deodorant, Completely Clean, 2.6 oz",
+      "p": "$7.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 21 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Secret Outlast Clear Gel Antiperspirant Deodorant, Shower Fresh, 2.6 oz",
+      "p": "$7.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 21 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Secret Fresh Clear Gel Antiperspirant Deodorant, Lavender, 2.6 oz",
+      "p": "$6.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 21 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Secret Outlast Invisible Solid Antiperspirant Deodorant, Completely Clean, 2.6 oz Twin Pack",
+      "p": "$13.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 21 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Old Spice Aluminum Free Deodorant, High Endurance Pure Sport, 3.4 oz",
+      "p": "$4.47",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 21 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Oral-B Glide Ultra Deep Clean Floss Picks, 75 ct",
+      "p": "$4.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 21 · walmart.com · Rollback"
+    },
+    {
+      "c": "household",
+      "n": "Oral-B Glide Mint Floss Picks with Scope, 150 ct",
+      "p": "$6.96",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 21 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Platinum Plus Liquid Dish Soap, 51.5 oz",
+      "p": "$9.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 21 · walmart.com · Rollback, was $11.84"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Ultra Refill Jug Dish Soap, Original, 67 fl oz",
+      "p": "$8.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 21 · walmart.com · Rollback, was $9.94"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Ultra Strong Toilet Paper, 12 Mega XL Rolls",
+      "p": "$17.96",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 21 · walmart.com · Rollback, was $21.56"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Select-A-Size Paper Towels, 10 Triple Rolls",
+      "p": "$26.12",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 21 · walmart.com · Rollback, was $29.00"
+    },
+    {
+      "c": "household",
+      "n": "Scott 1000 1-Ply Toilet Paper, 12 Rolls",
+      "p": "$9.87",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 21 · walmart.com · Rollback, was $10.97"
+    },
+    {
+      "c": "household",
+      "n": "Scott ComfortPlus Toilet Paper, 12 Mega Rolls",
+      "p": "$7.47",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 21 · walmart.com · Rollback, was $8.47"
+    },
+    {
+      "c": "household",
+      "n": "Kleenex Ultra Soft 3-Ply Cube Box Facial Tissues, 4 Pack",
+      "p": "$5.88",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 21 · walmart.com · Rollback, was $6.98"
+    },
+    {
+      "c": "household",
+      "n": "Glade Automatic Spray Air Freshener Holder, 1 ct",
+      "p": "$6.27",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 21 · walmart.com · Rollback, was $7.96"
+    },
+    {
+      "c": "household",
+      "n": "Clorox ToiletWand All in One Toilet Cleaning System with 6 Refills",
+      "p": "$12.12",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 21 · walmart.com · Rollback, was $13.48"
     }
   ],
-  "updated": "2026-12-20"
+  "updated": "2026-12-21"
 }
