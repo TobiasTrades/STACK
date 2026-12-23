@@ -339,10 +339,6 @@
       "n": "Culver's",
       "s": [
         {
-          "date": "2026-12-22",
-          "t": "Flavor of the Day: OREO® Cookie Cheesecake"
-        },
-        {
           "date": "2026-12-23",
           "t": "Flavor of the Day: Really Reese's"
         },
@@ -352,7 +348,15 @@
         },
         {
           "date": "2026-12-25",
-          "t": "Restaurant closed today (Christmas)"
+          "t": "Closed today (Christmas)"
+        },
+        {
+          "date": "2026-12-26",
+          "t": "Flavor of the Day: Mint Explosion"
+        },
+        {
+          "date": "2026-12-27",
+          "t": "Flavor of the Day: Raspberry Cheesecake"
         }
       ],
       "t": "Wayland"
@@ -594,10 +598,6 @@
       "n": "Culver's",
       "s": [
         {
-          "date": "2026-12-22",
-          "t": "Flavor of the Day: Turtle"
-        },
-        {
           "date": "2026-12-23",
           "t": "Flavor of the Day: Mint Explosion"
         },
@@ -607,7 +607,7 @@
         },
         {
           "date": "2026-12-25",
-          "t": "Restaurant closed today (Christmas)"
+          "t": "Closed today (Christmas)"
         },
         {
           "date": "2026-12-26",
@@ -649,5 +649,5 @@
       "t": "Hickory Corners"
     }
   ],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 }
