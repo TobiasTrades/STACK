@@ -25,7 +25,7 @@
       "to": "2026-12-24"
     },
     "Walmart": {
-      "from": "2026-12-23",
+      "from": "2026-12-24",
       "note": "Walmart doesn't publish a weekly ad. These are rollbacks its store pages (Hastings #2620, Plainwell #2061) and walmart.com showed on the date checked (each item says when); prices change without notice.",
       "src": "walmart.com store pages",
       "to": ""
@@ -265,20 +265,6 @@
     },
     {
       "c": "pantry",
-      "n": "Great Value Brown Gravy Mix, 0.87 oz Packet",
-      "p": "$0.28",
-      "s": "Walmart",
-      "x": "Rollback, was $0.58 · online Dec 23"
-    },
-    {
-      "c": "produce",
-      "n": "Fresh Roma Tomato, Each",
-      "p": "$0.22",
-      "s": "Walmart",
-      "x": "was $0.29 · online Dec 23"
-    },
-    {
-      "c": "pantry",
       "n": "Great Value Gluten-Free Chicken Broth, 32 oz Carton",
       "p": "$0.50",
       "s": "Walmart",
@@ -290,13 +276,6 @@
       "p": "$0.20",
       "s": "Walmart",
       "x": "was $0.25 · online Dec 23"
-    },
-    {
-      "c": "frozen",
-      "n": "Birds Eye Steamfresh Super Sweet Corn, Frozen Vegetables, 10 oz. Bag",
-      "p": "$0.75",
-      "s": "Walmart",
-      "x": "was $1.27 · online Dec 23"
     },
     {
       "c": "pantry",
@@ -360,13 +339,6 @@
       "p": "$6.96",
       "s": "Walmart",
       "x": "was $7.99 · online Dec 23"
-    },
-    {
-      "c": "household",
-      "n": "Bounty Paper Towels Select-A-Size White, 10 Triple Rolls, 123 Sheets Per Roll",
-      "p": "$26.12",
-      "s": "Walmart",
-      "x": "Rollback, was $29.00 · online Dec 23"
     },
     {
       "c": "household",
@@ -514,13 +486,6 @@
       "p": "$44.96",
       "s": "Walmart",
       "x": "was $49.96 · online Dec 23"
-    },
-    {
-      "c": "pantry",
-      "n": "Maruchan Chicken Flavor Ramen Noodle Soup, 3 oz, 12 Count",
-      "p": "$3.58",
-      "s": "Walmart",
-      "x": "Rollback, was $3.98 · online Dec 21"
     },
     {
       "c": "produce",
@@ -873,153 +838,6 @@
       "x": "Rollback, was $3.42 · Plainwell Dec 17"
     },
     {
-      "c": "frozen",
-      "n": "Birds Eye Steamfresh Long Grain White Rice, 10 oz",
-      "p": "$1.06",
-      "s": "Walmart",
-      "x": "Rollback, was $1.33 · online Dec 16"
-    },
-    {
-      "c": "pantry",
-      "n": "Stove Top Stuffing Mix for Chicken, 12 oz twin pack",
-      "p": "$3.98",
-      "s": "Walmart",
-      "x": "Rollback, was $4.92 · online Dec 16"
-    },
-    {
-      "c": "drinks",
-      "n": "Great Value Juice Cocktail, 64 fl oz",
-      "p": "$2.67",
-      "s": "Walmart",
-      "x": "Rollback, was $2.97 · online Dec 16"
-    },
-    {
-      "c": "drinks",
-      "n": "Fanta Orange Soda, 2 L",
-      "p": "$1.72",
-      "s": "Walmart",
-      "x": "Rollback, was $1.92 · online Dec 16"
-    },
-    {
-      "c": "drinks",
-      "n": "Sprite, 2 L",
-      "p": "$1.97",
-      "s": "Walmart",
-      "x": "Rollback, was $2.97 · online Dec 16"
-    },
-    {
-      "c": "drinks",
-      "n": "Pepsi Zero Sugar, 12 oz, 24 ct",
-      "p": "$12.57",
-      "s": "Walmart",
-      "x": "Rollback, was $14.62 · online Dec 16"
-    },
-    {
-      "c": "frozen",
-      "n": "Great Value Famous Chicken Fingers, 3 lb",
-      "p": "$12.97",
-      "s": "Walmart",
-      "x": "Rollback, was $14.46 · online Dec 16"
-    },
-    {
-      "c": "frozen",
-      "n": "Great Value Thin Crust Pizza (BBQ Chicken, Three Meat, Supreme), 17.8-18.25 oz",
-      "p": "$4.46",
-      "s": "Walmart",
-      "x": "Rollback, was $4.97 · online Dec 16"
-    },
-    {
-      "c": "meat",
-      "n": "73% Lean Ground Beef, 1 lb roll, frozen",
-      "p": "$4.84",
-      "s": "Walmart",
-      "x": "Rollback, was $5.94 · online Dec 16"
-    },
-    {
-      "c": "frozen",
-      "n": "Tyson Any'tizers Buffalo Style Hot Wings, 22 oz",
-      "p": "$7.84",
-      "s": "Walmart",
-      "x": "Rollback, was $8.72 · online Dec 16"
-    },
-    {
-      "c": "frozen",
-      "n": "Great Value Raw Jumbo Shell-On Shrimp, 32 oz",
-      "p": "$16.62",
-      "s": "Walmart",
-      "x": "Rollback, was $18.47 · online Dec 16"
-    },
-    {
-      "c": "frozen",
-      "n": "Stouffer's Party Size Lasagna, 90-96 oz",
-      "p": "$14.83",
-      "s": "Walmart",
-      "x": "Rollback, was $16.48 · online Dec 16"
-    },
-    {
-      "c": "frozen",
-      "n": "Jimmy Dean Biscuit Rollups, 8 ct",
-      "p": "$6.77",
-      "s": "Walmart",
-      "x": "Rollback, was $7.54 · online Dec 16"
-    },
-    {
-      "c": "meat",
-      "n": "Oscar Mayer Fully Cooked Bacon, 6.3 oz",
-      "p": "$10.48",
-      "s": "Walmart",
-      "x": "Rollback, was $11.97 · online Dec 16"
-    },
-    {
-      "c": "frozen",
-      "n": "Kinder's Brown Sugar Tots, 18 oz",
-      "p": "$3.32",
-      "s": "Walmart",
-      "x": "Rollback, was $4.74 · online Dec 16"
-    },
-    {
-      "c": "frozen",
-      "n": "Banquet Brown 'N Serve Sausage Links, 32 oz, 50 ct",
-      "p": "$6.26",
-      "s": "Walmart",
-      "x": "Rollback, was $6.98 · online Dec 16"
-    },
-    {
-      "c": "frozen",
-      "n": "Birds Eye Steamfresh Vegetables (Corn, Peas, Mixed, Broccoli), 10 oz",
-      "p": "$1.00",
-      "s": "Walmart",
-      "x": "Rollback, was $1.27 · online Dec 16"
-    },
-    {
-      "c": "frozen",
-      "n": "Great Value Raw Jumbo Tail-Off Shrimp, 16 oz",
-      "p": "$9.62",
-      "s": "Walmart",
-      "x": "Rollback, was $10.97 · online Dec 16"
-    },
-    {
-      "c": "frozen",
-      "n": "Great Value Famous Chicken Fillet, 3 lb",
-      "p": "$12.97",
-      "s": "Walmart",
-      "x": "Rollback, was $14.46 · online Dec 16"
-    },
-    {
-      "c": "frozen",
-      "n": "Marketside Cooked Snow Crab Legs, 1.5 lb",
-      "p": "$24.97",
-      "s": "Walmart",
-      "x": "Rollback, was $28.96 · online Dec 16"
-    },
-    {
-      "c": "frozen",
-      "n": "Marie Callender's Cream Pie (Banana, Chocolate Satin, Lemon Meringue)",
-      "p": "$6.27",
-      "s": "Walmart",
-      "x": "Rollback · online Dec 16"
-    },
-    {
       "c": "drinks",
       "n": "Starbucks Pike Place Roast Ground Coffee, Medium Roast, 18 oz",
       "p": "$14.97",
@@ -1109,13 +927,6 @@
       "p": "$4.97",
       "s": "Walmart",
       "x": "Rollback, was $9.12 · Plainwell Dec 19"
-    },
-    {
-      "c": "produce",
-      "n": "Fresh Hass Avocados, Each",
-      "p": "$0.56",
-      "s": "Walmart",
-      "x": "Rollback, was $0.88 · Plainwell Dec 19"
     },
     {
       "c": "produce",
@@ -1454,13 +1265,6 @@
       "x": "Rollback, was $0.82 · online Dec 22"
     },
     {
-      "c": "pantry",
-      "n": "Great Value Cut Green Beans, 14.5 oz Can",
-      "p": "$0.50",
-      "s": "Walmart",
-      "x": "Rollback, was $0.82 · online Dec 22"
-    },
-    {
       "c": "bakery",
       "n": "King's Hawaiian Original Hawaiian Sweet Dinner Rolls, 24 Count, 24 oz",
       "p": "$6.97",
@@ -1616,13 +1420,6 @@
     },
     {
       "c": "household",
-      "n": "Great Value All Purpose Cleaner with Bleach, Fresh Scent, 32 fl oz",
-      "p": "$3.12",
-      "s": "Walmart",
-      "x": "Rollback, was $3.54 · online Dec 22"
-    },
-    {
-      "c": "household",
       "n": "Bounty Select-A-Size Paper Towels, 10 Triple Rolls",
       "p": "$26.12",
       "s": "Walmart",
@@ -1690,13 +1487,6 @@
       "p": "$10.47",
       "s": "Walmart",
       "x": "Rollback, was $11.78 · online Dec 22"
-    },
-    {
-      "c": "household",
-      "n": "Pine-Sol Multi-Surface Cleaner, Original, 80 fl oz",
-      "p": "$11.84",
-      "s": "Walmart",
-      "x": "Rollback, was $13.62 · online Dec 22"
     },
     {
       "c": "household",
@@ -3473,7 +3263,196 @@
       "p": "$7.99",
       "s": "Family Fare",
       "x": "with card when you buy 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Maruchan Chicken Flavor Ramen Noodle Soup, 3 oz, 12 Count",
+      "p": "$3.58",
+      "s": "Walmart",
+      "x": "Rollback, was $3.98 · online Dec 24"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Hass Avocados, Each",
+      "p": "$0.65",
+      "s": "Walmart",
+      "x": "Rollback, was $0.73 · online Dec 24"
+    },
+    {
+      "c": "pantry",
+      "n": "Great Value Cut Green Beans, 14.5 oz Can",
+      "p": "$0.50",
+      "s": "Walmart",
+      "x": "Rollback, was $0.82 · online Dec 24"
+    },
+    {
+      "c": "pantry",
+      "n": "Great Value Brown Gravy Mix, 0.87 oz Packet",
+      "p": "$0.28",
+      "s": "Walmart",
+      "x": "Rollback, was $0.58 · online Dec 24"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Roma Tomato, Each",
+      "p": "$0.22",
+      "s": "Walmart",
+      "x": "Rollback, was $0.29 · online Dec 24"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Bulk Yellow Lemons",
+      "p": "$0.38",
+      "s": "Walmart",
+      "x": "Rollback, was $0.68 · online Dec 24"
+    },
+    {
+      "c": "frozen",
+      "n": "Birds Eye Steamfresh Super Sweet Corn, Frozen Vegetables, 10 oz. Bag",
+      "p": "$0.75",
+      "s": "Walmart",
+      "x": "Rollback, was $1.27 · online Dec 24"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Paper Towels Select-A-Size White, 10 Triple Rolls, 123 Sheets Per Roll",
+      "p": "$26.12",
+      "s": "Walmart",
+      "x": "Rollback, was $29.00 · online Dec 24"
+    },
+    {
+      "c": "household",
+      "n": "Great Value All Purpose Cleaner with Bleach, Fresh Scent, 32 fl oz",
+      "p": "$3.12",
+      "s": "Walmart",
+      "x": "Rollback, was $3.54 · online Dec 24"
+    },
+    {
+      "c": "household",
+      "n": "Great Value All Purpose Cleaner, Lemon Scent, 32 fl oz",
+      "p": "$3.12",
+      "s": "Walmart",
+      "x": "Rollback, was $3.54 · online Dec 24"
+    },
+    {
+      "c": "household",
+      "n": "Glade Automatic Spray Air Freshener Starter Kit, Clean Linen, 1 Holder + 1 Refill, 6.2 oz",
+      "p": "$11.98",
+      "s": "Walmart",
+      "x": "Rollback, was $14.97 · online Dec 24"
+    },
+    {
+      "c": "household",
+      "n": "Glade Automatic Spray Air Freshener Starter Kit, Cashmere Woods, 1 Holder + 1 Refill",
+      "p": "$11.98",
+      "s": "Walmart",
+      "x": "Rollback, was $18.90 · online Dec 24"
+    },
+    {
+      "c": "household",
+      "n": "Kleenex Ultra Soft 3-Ply Cube Box Facial Tissues, 4 Pack (240 Total)",
+      "p": "$5.88",
+      "s": "Walmart",
+      "x": "Rollback, was $6.98 · online Dec 24"
+    },
+    {
+      "c": "household",
+      "n": "Kleenex Lotion with Coconut Oil 3-Ply Cube Box Facial Tissues, 4 Pack (240 Total)",
+      "p": "$5.88",
+      "s": "Walmart",
+      "x": "Rollback, was $6.58 · online Dec 24"
+    },
+    {
+      "c": "household",
+      "n": "Kleenex Lotion Facial Tissues, 4 Flat Boxes, 80 per Box (320 Total)",
+      "p": "$5.88",
+      "s": "Walmart",
+      "x": "Rollback, was $6.58 · online Dec 24"
+    },
+    {
+      "c": "household",
+      "n": "Swiffer WetJet Spray Mop Starter Kit, 1 Mop + 1 Floor Cleaner & 5 Pads",
+      "p": "$19.94",
+      "s": "Walmart",
+      "x": "Rollback, was $24.94 · online Dec 24"
+    },
+    {
+      "c": "household",
+      "n": "Swiffer PowerMop Floor Cleaning Solution, Lavender, 3x 25.3 fl oz",
+      "p": "$12.94",
+      "s": "Walmart",
+      "x": "Rollback, was $15.97 · online Dec 24"
+    },
+    {
+      "c": "household",
+      "n": "Pine-Sol Multi-Surface Cleaner, Original, 80 fl oz",
+      "p": "$11.84",
+      "s": "Walmart",
+      "x": "Rollback, was $13.62 · online Dec 24"
+    },
+    {
+      "c": "household",
+      "n": "Clorox ToiletWand All in One Toilet Cleaning System, Caddy and 6 Refills",
+      "p": "$12.12",
+      "s": "Walmart",
+      "x": "Rollback, was $13.48 · online Dec 24"
+    },
+    {
+      "c": "household",
+      "n": "Rejuvenate PowerMax Multi-Surface Floor Cleaner, Bamboo & Eucalyptus, 30 fl oz Cartridge",
+      "p": "$4.44",
+      "s": "Walmart",
+      "x": "Rollback, was $4.94 · online Dec 24"
+    },
+    {
+      "c": "household",
+      "n": "Rejuvenate PowerMax Multi-Surface Floor Cleaner Refill, Citrus & Cedarwood, 64 fl oz",
+      "p": "$7.97",
+      "s": "Walmart",
+      "x": "Rollback, was $8.98 · online Dec 24"
+    },
+    {
+      "c": "household",
+      "n": "Suavitel Complete Liquid Fabric Softener, Morning Sun, 46 fl oz",
+      "p": "$3.98",
+      "s": "Walmart",
+      "x": "Rollback, was $4.47 · online Dec 24"
+    },
+    {
+      "c": "household",
+      "n": "Finish Power Dishwasher Pods, Deep Clean, 84 Tabs",
+      "p": "$17.94",
+      "s": "Walmart",
+      "x": "Rollback, was $19.94 · online Dec 24"
+    },
+    {
+      "c": "household",
+      "n": "Great Value Fresh Seal Square Snack Bags, 100 Count",
+      "p": "$1.98",
+      "s": "Walmart",
+      "x": "Rollback, was $2.28 · online Dec 24"
+    },
+    {
+      "c": "household",
+      "n": "Kandoo Kids Sensitive Flushable Wet Wipes, Fragrance Free, 240 Wipes",
+      "p": "$7.96",
+      "s": "Walmart",
+      "x": "Rollback, was $8.98 · online Dec 24"
+    },
+    {
+      "c": "household",
+      "n": "Windex Fast Shine Foam Glass Cleaner Aerosol, Grapefruit, 19 oz",
+      "p": "$3.12",
+      "s": "Walmart",
+      "x": "Rollback, was $3.64 · online Dec 24"
+    },
+    {
+      "c": "household",
+      "n": "Weiman Cook Top Scrubbing Pads 2-in-1, 3 Count",
+      "p": "$4.44",
+      "s": "Walmart",
+      "x": "Rollback, was $4.97 · online Dec 24"
     }
   ],
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
 }

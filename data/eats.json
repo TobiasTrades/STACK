@@ -339,10 +339,6 @@
       "n": "Culver's",
       "s": [
         {
-          "date": "2026-12-23",
-          "t": "Flavor of the Day: Really Reese's"
-        },
-        {
           "date": "2026-12-24",
           "t": "Flavor of the Day: Butter Pecan"
         },
@@ -598,10 +594,6 @@
       "n": "Culver's",
       "s": [
         {
-          "date": "2026-12-23",
-          "t": "Flavor of the Day: Mint Explosion"
-        },
-        {
           "date": "2026-12-24",
           "t": "Flavor of the Day: Crazy for Cookie Dough"
         },
@@ -612,6 +604,14 @@
         {
           "date": "2026-12-26",
           "t": "Flavor of the Day: OREO® Cookie Cheesecake"
+        },
+        {
+          "date": "2026-12-27",
+          "t": "Flavor of the Day: Georgia Peach"
+        },
+        {
+          "date": "2026-12-28",
+          "t": "Flavor of the Day: OREO® Cookie Overload"
         }
       ],
       "t": "Caledonia"
@@ -649,5 +649,5 @@
       "t": "Hickory Corners"
     }
   ],
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
 }
