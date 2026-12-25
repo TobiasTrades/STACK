@@ -12,20 +12,8 @@
       "src": "weeklyadhunters.com/family-fare-weekly-ad-sales/",
       "to": "2026-12-26"
     },
-    "Harding's": {
-      "from": "2026-12-18",
-      "note": "Harding's ad Fri Dec 18–Thu Dec 24. Where the ad shows '$1 off' pricing, the regular price is noted. Beer, wine and flowers left out.",
-      "src": "hardings.weeklyad.us.com",
-      "to": "2026-12-24"
-    },
-    "Meijer": {
-      "from": "2026-12-16",
-      "note": "Meijer ad Wed Dec 16–Thu Dec 24. Source doesn't show regular prices; prices may vary by store. Showing top food and household items (of about 330).",
-      "src": "weeklyadhunters.com/meijer-weekly-ad/",
-      "to": "2026-12-24"
-    },
     "Walmart": {
-      "from": "2026-12-24",
+      "from": "2026-12-25",
       "note": "Walmart doesn't publish a weekly ad. These are rollbacks its store pages (Hastings #2620, Plainwell #2061) and walmart.com showed on the date checked (each item says when); prices change without notice.",
       "src": "walmart.com store pages",
       "to": ""
@@ -257,6 +245,300 @@
       "s": "ALDI"
     },
     {
+      "c": "meat",
+      "n": "Spiral Sliced Ham, Half Portion, Bone-In",
+      "p": "$0.79/lb",
+      "s": "Family Fare",
+      "x": "limit 1 with card & digital coupon"
+    },
+    {
+      "c": "meat",
+      "n": "Smoked Shank Portion Ham, Bone-In, Water Added",
+      "p": "$0.69/lb",
+      "s": "Family Fare",
+      "x": "limit 1 with card"
+    },
+    {
+      "c": "meat",
+      "n": "Angus Standing Rib Roast, Bone-In",
+      "p": "$9.99/lb",
+      "s": "Family Fare",
+      "x": "limit 1 with card & digital coupon"
+    },
+    {
+      "c": "produce",
+      "n": "Extra Large Sweet Cherries",
+      "p": "$3.99/lb",
+      "s": "Family Fare",
+      "x": "with card"
+    },
+    {
+      "c": "produce",
+      "n": "Idaho Russet Potatoes 8 lb. bag or Red/Yellow Potatoes 5 lb. bag",
+      "p": "$1.49",
+      "s": "Family Fare",
+      "x": "with card & digital coupon"
+    },
+    {
+      "c": "produce",
+      "n": "Clementines, 2 lb. bag",
+      "p": "$2.49",
+      "s": "Family Fare",
+      "x": "with card"
+    },
+    {
+      "c": "drinks",
+      "n": "Coca-Cola, Pepsi or 7-Up, 12 pk., 12 oz. cans",
+      "p": "Buy 2, Get 2 Free",
+      "s": "Family Fare",
+      "x": "with card"
+    },
+    {
+      "c": "frozen",
+      "n": "Marie Callender's Pie 24.5–40 oz., Dolly Parton's Pie or Cheesecake 21.6–24 oz.",
+      "p": "$5.49",
+      "s": "Family Fare",
+      "x": "with card when you buy 5"
+    },
+    {
+      "c": "pantry",
+      "n": "Kellogg's Large Size Cereal, 12–17.3 oz.",
+      "p": "$2.99",
+      "s": "Family Fare",
+      "x": "with card when you buy 5"
+    },
+    {
+      "c": "drinks",
+      "n": "Starbucks Coffee, K-Cups 10 ct., Cold Brew or Refreshers Concentrate 32 oz., or Instant 3.17 oz.",
+      "p": "$7.99",
+      "s": "Family Fare",
+      "x": "with card when you buy 5"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Whole Sweet Potato",
+      "p": "$0.72",
+      "s": "Walmart",
+      "x": "was $2.03 · online Dec 25"
+    },
+    {
+      "c": "pantry",
+      "n": "Great Value Brown Gravy Mix, 0.87 oz Packet",
+      "p": "$0.28",
+      "s": "Walmart",
+      "x": "Rollback, was $0.58 · online Dec 25"
+    },
+    {
+      "c": "pantry",
+      "n": "Great Value Golden Sweet Whole Kernel Corn, 15.25 oz",
+      "p": "$0.50",
+      "s": "Walmart",
+      "x": "Rollback, was $0.82 · online Dec 25"
+    },
+    {
+      "c": "snacks",
+      "n": "Lay's Classic Potato Chips, 8 oz Bag",
+      "p": "$2.50",
+      "s": "Walmart",
+      "x": "Rollback, was $2.97 · online Dec 25"
+    },
+    {
+      "c": "pantry",
+      "n": "Maruchan Ramen Noodle Soup, Beef Flavor, 3 oz, 12 Count",
+      "p": "$3.58",
+      "s": "Walmart",
+      "x": "Rollback, was $3.98 · online Dec 25"
+    },
+    {
+      "c": "pantry",
+      "n": "Maruchan Chicken Flavor Ramen Noodle Soup, 3 oz, 12 Count",
+      "p": "$3.58",
+      "s": "Walmart",
+      "x": "Rollback, was $3.98 · online Dec 25"
+    },
+    {
+      "c": "frozen",
+      "n": "Birds Eye Steamfresh Super Sweet Corn, Frozen Vegetables, 10 oz. Bag",
+      "p": "$1.00",
+      "s": "Walmart",
+      "x": "Rollback · online Dec 25"
+    },
+    {
+      "c": "drinks",
+      "n": "Great Value Purified Drinking Water, 16.9 fl oz Bottles, 40 Count Pack",
+      "p": "$5.37",
+      "s": "Walmart",
+      "x": "Rollback, was $5.97 · online Dec 25"
+    },
+    {
+      "c": "snacks",
+      "n": "Doritos Nacho Cheese Tortilla Snack Chips, Party Size, 14.5 oz Bag",
+      "p": "$4.94",
+      "s": "Walmart",
+      "x": "Rollback, was $5.94 · online Dec 25"
+    },
+    {
+      "c": "pantry",
+      "n": "Campbell's Chunky Healthy Request Chicken Noodle Soup, 18.6 oz Can",
+      "p": "$2.08",
+      "s": "Walmart",
+      "x": "Rollback, was $2.48 · online Dec 25"
+    },
+    {
+      "c": "pantry",
+      "n": "Swanson 33% Less Sodium Chicken Broth, 32 oz Carton",
+      "p": "$1.98",
+      "s": "Walmart",
+      "x": "Rollback · online Dec 25"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Mandarin Oranges, 3 lb Bag",
+      "p": "$4.33",
+      "s": "Walmart",
+      "x": "Rollback, was $4.97 · online Dec 25"
+    },
+    {
+      "c": "snacks",
+      "n": "WILDE Protein Chips Buffalo, 4.0 oz",
+      "p": "$5.97",
+      "s": "Walmart",
+      "x": "Rollback, was $6.97 · online Dec 25"
+    },
+    {
+      "c": "snacks",
+      "n": "Chomps Original Turkey Sticks 1.15 oz, 8 Count Pouch",
+      "p": "$16.44",
+      "s": "Walmart",
+      "x": "Rollback, was $18.27 · online Dec 25"
+    },
+    {
+      "c": "dairy",
+      "n": "Oikos Pro 20g Protein Vanilla Yogurt Cups, 5.3 oz, 4 Count",
+      "p": "$5.78",
+      "s": "Walmart",
+      "x": "Rollback, was $6.48 · online Dec 25"
+    },
+    {
+      "c": "snacks",
+      "n": "HOT TAMALES Cinnamon Apple 4.25 oz Theater Box",
+      "p": "$1.00",
+      "s": "Walmart",
+      "x": "Rollback, was $1.48 · online Dec 25"
+    },
+    {
+      "c": "snacks",
+      "n": "Chomps Grass-Fed Jalapeño Beef Jerky Snack Sticks, 8 Count",
+      "p": "$16.44",
+      "s": "Walmart",
+      "x": "Rollback, was $18.27 · online Dec 25"
+    },
+    {
+      "c": "pantry",
+      "n": "McCormick Chili Seasoning Mix, 1.25 oz Packet",
+      "p": "$1.53",
+      "s": "Walmart",
+      "x": "Rollback, was $1.74 · online Dec 25"
+    },
+    {
+      "c": "snacks",
+      "n": "Siete Tortilla Chips, Hint of Lime, 5 oz Bag",
+      "p": "$4.17",
+      "s": "Walmart",
+      "x": "Rollback, was $4.66 · online Dec 25"
+    },
+    {
+      "c": "pantry",
+      "n": "Great Value Spaghetti, 16 oz",
+      "p": "$1.00",
+      "s": "Walmart",
+      "x": "was $1.36 · online Dec 25"
+    },
+    {
+      "c": "pantry",
+      "n": "Campbell's Condensed Cream of Chicken Soup, 10.5 oz Can",
+      "p": "$0.50",
+      "s": "Walmart",
+      "x": "was $1.28 · online Dec 25"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Honeycrisp Apples, 3 lb Bag",
+      "p": "$4.75",
+      "s": "Walmart",
+      "x": "was $5.34 · online Dec 25"
+    },
+    {
+      "c": "drinks",
+      "n": "Core Power Chocolate Protein Shake Bottle, 14 fl oz",
+      "p": "$3.50",
+      "s": "Walmart",
+      "x": "was $4.12 · online Dec 25"
+    },
+    {
+      "c": "drinks",
+      "n": "Core Power Vanilla Protein Shake Bottle, 14 fl oz",
+      "p": "$3.50",
+      "s": "Walmart",
+      "x": "was $4.12 · online Dec 25"
+    },
+    {
+      "c": "snacks",
+      "n": "Graza Sea Salt & Vinegar Potato Chips, 5.5 oz Bag",
+      "p": "$5.00",
+      "s": "Walmart",
+      "x": "was $5.47 · online Dec 25"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Whole Yellow Onion, Each",
+      "p": "$0.51",
+      "s": "Walmart",
+      "x": "was $0.71 · online Dec 25"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Paper Towels Select-A-Size White, 10 Triple Rolls",
+      "p": "$26.12",
+      "s": "Walmart",
+      "x": "Rollback, was $29.00 · online Dec 25"
+    },
+    {
+      "c": "household",
+      "n": "Energizer MAX AA Batteries, 24 Pack",
+      "p": "$17.96",
+      "s": "Walmart",
+      "x": "Rollback, was $19.98 · online Dec 25"
+    },
+    {
+      "c": "household",
+      "n": "Puffs Plus Lotion Facial Tissue, 4 Mega Cube Boxes, 72 Tissues Per Box",
+      "p": "$5.97",
+      "s": "Walmart",
+      "x": "Rollback, was $6.98 · online Dec 25"
+    },
+    {
+      "c": "household",
+      "n": "Equate Flushable Cleansing Cloths, Fresh Scent, 240 Wipes, 5 Packs",
+      "p": "$6.50",
+      "s": "Walmart",
+      "x": "was $6.98 · online Dec 25"
+    },
+    {
+      "c": "household",
+      "n": "Weiman Stainless Steel Cleaner & Polish Spray, 12 oz, Floral Scent",
+      "p": "$4.72",
+      "s": "Walmart",
+      "x": "was $11.44 · online Dec 25"
+    },
+    {
+      "c": "household",
+      "n": "Downy Wrinkle Releaser Fabric Spray, Crisp Linen, Travel Size, 3 fl oz",
+      "p": "$1.50",
+      "s": "Walmart",
+      "x": "was $4.92 · online Dec 25"
+    },
+    {
       "c": "drinks",
       "n": "Coca-Cola Soda Pop Bottle, 2 Liters",
       "p": "$1.97",
@@ -264,25 +546,11 @@
       "x": "Rollback, was $2.97 · online Dec 23"
     },
     {
-      "c": "pantry",
-      "n": "Great Value Gluten-Free Chicken Broth, 32 oz Carton",
-      "p": "$0.50",
-      "s": "Walmart",
-      "x": "was $1.50 · online Dec 23"
-    },
-    {
       "c": "produce",
       "n": "Fresh Lime, Each",
       "p": "$0.20",
       "s": "Walmart",
       "x": "was $0.25 · online Dec 23"
-    },
-    {
-      "c": "pantry",
-      "n": "Great Value Spaghetti, 16 oz",
-      "p": "$1.00",
-      "s": "Walmart",
-      "x": "was $1.36 · online Dec 23"
     },
     {
       "c": "household",
@@ -346,27 +614,6 @@
       "p": "$3.12",
       "s": "Walmart",
       "x": "Rollback, was $3.54 · online Dec 23"
-    },
-    {
-      "c": "household",
-      "n": "Weiman Stainless Steel Cleaner & Polish Spray, 12 oz, Floral Scent",
-      "p": "$4.72",
-      "s": "Walmart",
-      "x": "was $11.44 · online Dec 23"
-    },
-    {
-      "c": "household",
-      "n": "Equate Flushable Cleansing Cloths, Fresh Scent, 240 Wipes, 5 Packs",
-      "p": "$6.50",
-      "s": "Walmart",
-      "x": "was $6.98 · online Dec 23"
-    },
-    {
-      "c": "snacks",
-      "n": "Doritos Nacho Cheese Tortilla Snack Chips, Party Size, 14.5 oz Bag",
-      "p": "$4.94",
-      "s": "Walmart",
-      "x": "Rollback, was $5.94 · online Dec 23"
     },
     {
       "c": "drinks",
@@ -454,13 +701,6 @@
     },
     {
       "c": "pantry",
-      "n": "Campbell's Condensed Cream of Chicken Soup, 10.5 oz Can",
-      "p": "$0.50",
-      "s": "Walmart",
-      "x": "was $1.28 · online Dec 23"
-    },
-    {
-      "c": "pantry",
       "n": "Great Value Evaporated Milk, 12 fl oz, 4 pack",
       "p": "$4.00",
       "s": "Walmart",
@@ -486,13 +726,6 @@
       "p": "$44.96",
       "s": "Walmart",
       "x": "was $49.96 · online Dec 23"
-    },
-    {
-      "c": "produce",
-      "n": "Fresh Whole Sweet Potato",
-      "p": "$0.95",
-      "s": "Walmart",
-      "x": "Rollback · online Dec 21"
     },
     {
       "c": "pantry",
@@ -570,13 +803,6 @@
       "p": "$4.54",
       "s": "Walmart",
       "x": "Rollback · online Dec 21"
-    },
-    {
-      "c": "pantry",
-      "n": "McCormick Chili Seasoning Mix, 1.25 oz Packet",
-      "p": "$1.53",
-      "s": "Walmart",
-      "x": "Rollback, was $1.74 · online Dec 21"
     },
     {
       "c": "drinks",
@@ -740,104 +966,6 @@
       "x": "Rollback · online Dec 21"
     },
     {
-      "c": "pantry",
-      "n": "Heinz Tomato Ketchup, 32 oz Bottle",
-      "p": "$3.97",
-      "s": "Walmart",
-      "x": "Rollback, was $5.24 · Hastings Dec 17"
-    },
-    {
-      "c": "pantry",
-      "n": "French's Classic Yellow Mustard, 20 oz Bottle",
-      "p": "$2.17",
-      "s": "Walmart",
-      "x": "Rollback, was $2.78 · Hastings Dec 17"
-    },
-    {
-      "c": "pantry",
-      "n": "Miracle Whip Dressing, 30 fl oz Jar",
-      "p": "$3.97",
-      "s": "Walmart",
-      "x": "Rollback, was $5.76 · Hastings Dec 17"
-    },
-    {
-      "c": "pantry",
-      "n": "Betty Crocker Super Moist Chocolate Fudge Cake Mix, 13.25 oz",
-      "p": "$1.47",
-      "s": "Walmart",
-      "x": "Rollback, was $1.74 · Hastings Dec 17"
-    },
-    {
-      "c": "dairy",
-      "n": "Blue Bonnet Original Vegetable Oil Spread Sticks, 16 oz (4 Sticks)",
-      "p": "$1.28",
-      "s": "Walmart",
-      "x": "Rollback, was $1.43 · Hastings Dec 17"
-    },
-    {
-      "c": "produce",
-      "n": "Fresh Clementines, 3 lb. Bag",
-      "p": "$3.97",
-      "s": "Walmart",
-      "x": "Rollback, was $4.98 · Hastings Dec 17"
-    },
-    {
-      "c": "drinks",
-      "n": "Dr Pepper Soda Pop, 12 fl oz, 12 Pack Cans",
-      "p": "$6.00",
-      "s": "Walmart",
-      "x": "Rollback, was $8.42 · Hastings Dec 17"
-    },
-    {
-      "c": "household",
-      "n": "Equate Naproxen Sodium Caplets, 220 mg, 90 Count",
-      "p": "$4.63",
-      "s": "Walmart",
-      "x": "Rollback, was $5.17 · Hastings Dec 17"
-    },
-    {
-      "c": "household",
-      "n": "Equate Omeprazole Delayed Release Tablets 20 mg, 14 Count",
-      "p": "$4.97",
-      "s": "Walmart",
-      "x": "Rollback, was $6.98 · Hastings Dec 17"
-    },
-    {
-      "c": "snacks",
-      "n": "Wheat Thins Original Crackers, 8.5 oz",
-      "p": "$2.97",
-      "s": "Walmart",
-      "x": "Rollback, was $3.78 · Hastings Dec 17"
-    },
-    {
-      "c": "household",
-      "n": "Native Dunkin' Body Wash, 18 oz",
-      "p": "$8.97",
-      "s": "Walmart",
-      "x": "Rollback, was $9.97 · Hastings Dec 17"
-    },
-    {
-      "c": "meat",
-      "n": "LLOYD'S Seasoned Shredded Pork, 16 oz Tub",
-      "p": "$4.92",
-      "s": "Walmart",
-      "x": "Rollback, was $5.48 · Plainwell Dec 17"
-    },
-    {
-      "c": "pantry",
-      "n": "StarKist Tuna Creations, Lemon Pepper, 2.6 oz Pouch",
-      "p": "$1.08",
-      "s": "Walmart",
-      "x": "Rollback, was $1.44 · Plainwell Dec 17"
-    },
-    {
-      "c": "snacks",
-      "n": "Reese's Puffs Cereal Treat Bars, 8 ct",
-      "p": "$2.97",
-      "s": "Walmart",
-      "x": "Rollback, was $3.42 · Plainwell Dec 17"
-    },
-    {
       "c": "drinks",
       "n": "Starbucks Pike Place Roast Ground Coffee, Medium Roast, 18 oz",
       "p": "$14.97",
@@ -920,20 +1048,6 @@
       "p": "$7.47",
       "s": "Walmart",
       "x": "Rollback, was $8.97 · Plainwell Dec 19"
-    },
-    {
-      "c": "produce",
-      "n": "Fresh Honeycrisp Apples, 3 lb Bag",
-      "p": "$4.97",
-      "s": "Walmart",
-      "x": "Rollback, was $9.12 · Plainwell Dec 19"
-    },
-    {
-      "c": "produce",
-      "n": "Fresh Mandarin Oranges, 3 lb Bag",
-      "p": "$3.97",
-      "s": "Walmart",
-      "x": "Rollback, was $4.97 · Plainwell Dec 19"
     },
     {
       "c": "produce",
@@ -1097,13 +1211,6 @@
       "x": "Rollback, was $4.43 · online Dec 22"
     },
     {
-      "c": "drinks",
-      "n": "Great Value Purified Drinking Water, 16.9 fl oz Bottles, 40 Count Pack",
-      "p": "$5.37",
-      "s": "Walmart",
-      "x": "Rollback, was $5.97 · online Dec 22"
-    },
-    {
       "c": "snacks",
       "n": "Hershey's Symphony Milk Chocolate Giant Candy Bar, 7.37 oz",
       "p": "$3.97",
@@ -1256,13 +1363,6 @@
       "p": "$1.00",
       "s": "Walmart",
       "x": "Rollback, was $1.22 · online Dec 22"
-    },
-    {
-      "c": "pantry",
-      "n": "Great Value Golden Sweet Whole Kernel Corn, 15.25 oz",
-      "p": "$0.50",
-      "s": "Walmart",
-      "x": "Rollback, was $0.82 · online Dec 22"
     },
     {
       "c": "bakery",
@@ -1518,13 +1618,6 @@
     },
     {
       "c": "household",
-      "n": "Energizer MAX AA Batteries, 24 Pack",
-      "p": "$17.96",
-      "s": "Walmart",
-      "x": "Rollback, was $19.98 · online Dec 22"
-    },
-    {
-      "c": "household",
       "n": "Swiffer Heavy Duty Dry Sweeping Cloth Refills, 32 ct",
       "p": "$12.94",
       "s": "Walmart",
@@ -1536,1740 +1629,6 @@
       "p": "$8.87",
       "s": "Walmart",
       "x": "Rollback, was $11.97 · online Dec 22"
-    },
-    {
-      "c": "dairy",
-      "n": "Meijer Butter Quarters, 16 oz",
-      "p": "$2.49",
-      "s": "Meijer"
-    },
-    {
-      "c": "meat",
-      "n": "Meijer Spiral Sliced Half Ham, bone in",
-      "p": "$0.79/lb",
-      "s": "Meijer"
-    },
-    {
-      "c": "meat",
-      "n": "Meijer Portion Ham, bone in",
-      "p": "$0.79/lb",
-      "s": "Meijer"
-    },
-    {
-      "c": "meat",
-      "n": "Meijer or True Goodness Ground Beef, 1 lb",
-      "p": "BOGO 50% off",
-      "s": "Meijer"
-    },
-    {
-      "c": "meat",
-      "n": "Bob Evans Breakfast Sausage, 12-16 oz",
-      "p": "$2.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "meat",
-      "n": "Oscar Mayer Bacon, 12-16 oz",
-      "p": "BOGO free",
-      "s": "Meijer"
-    },
-    {
-      "c": "meat",
-      "n": "Meijer Cooked or Raw Shrimp, 12 oz",
-      "p": "$6.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "meat",
-      "n": "Certified Angus Beef Boneless New York Strip Roast",
-      "p": "$9.99/lb",
-      "s": "Meijer"
-    },
-    {
-      "c": "deli",
-      "n": "Frederik's Ham, Chicken or Turkey (deli)",
-      "p": "$9.99/lb",
-      "s": "Meijer"
-    },
-    {
-      "c": "dairy",
-      "n": "Velveeta Cheese, 32 oz",
-      "p": "$6.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "meat",
-      "n": "Certified Angus Beef Round Roasts",
-      "p": "$7.99/lb",
-      "s": "Meijer"
-    },
-    {
-      "c": "meat",
-      "n": "Fresh from Meijer Family Pack Chicken Breasts",
-      "p": "$2.49/lb",
-      "s": "Meijer"
-    },
-    {
-      "c": "meat",
-      "n": "Fresh from Meijer Family Pack Boneless Skinless Chicken Thighs",
-      "p": "$3.19/lb",
-      "s": "Meijer"
-    },
-    {
-      "c": "meat",
-      "n": "Fresh from Meijer Whole Boneless Ham",
-      "p": "$2.99/lb",
-      "s": "Meijer"
-    },
-    {
-      "c": "meat",
-      "n": "Kentucky Legend Boneless Half Ham",
-      "p": "$3.99/lb",
-      "s": "Meijer"
-    },
-    {
-      "c": "meat",
-      "n": "Smithfield Spiral Sliced Half Ham",
-      "p": "$3.49/lb",
-      "s": "Meijer"
-    },
-    {
-      "c": "meat",
-      "n": "Fresh from Meijer Whole Pork Shoulder Butt Roast",
-      "p": "$1.99/lb",
-      "s": "Meijer"
-    },
-    {
-      "c": "meat",
-      "n": "Fresh from Meijer Boneless Country Style Ribs",
-      "p": "$3.69/lb",
-      "s": "Meijer"
-    },
-    {
-      "c": "meat",
-      "n": "Fresh from Meijer 96% Lean Ground Beef",
-      "p": "$7.99/lb",
-      "s": "Meijer"
-    },
-    {
-      "c": "meat",
-      "n": "Fresh from Meijer Whole Chicken",
-      "p": "$1.39/lb",
-      "s": "Meijer"
-    },
-    {
-      "c": "meat",
-      "n": "Eckrich Smoked Sausage or Li'l Smokies, 8.3-14 oz",
-      "p": "2 for $5",
-      "s": "Meijer"
-    },
-    {
-      "c": "meat",
-      "n": "Wright Bacon, 24 oz",
-      "p": "$7.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "meat",
-      "n": "Wright Bacon, 40 oz",
-      "p": "$14.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "deli",
-      "n": "Hillshire Farm Ultra Thin Lunch Meat, 13-16 oz",
-      "p": "$5.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "deli",
-      "n": "Hormel Sliced Pepperoni, 4-6 oz",
-      "p": "$3.49",
-      "s": "Meijer"
-    },
-    {
-      "c": "deli",
-      "n": "Hormel Party Tray, 28 oz",
-      "p": "$12.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "frozen",
-      "n": "Frederik's Shrimp Ring, 16 oz",
-      "p": "$9.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "meat",
-      "n": "Meijer Bacon, 12 oz",
-      "p": "$3.79",
-      "s": "Meijer"
-    },
-    {
-      "c": "frozen",
-      "n": "Meijer Meatballs, 20-32 oz",
-      "p": "$6.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "dairy",
-      "n": "Eggland's Best Free Range Large Eggs, dozen",
-      "p": "$4.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "dairy",
-      "n": "Daisy Sour Cream, 14-16 oz",
-      "p": "$2.49",
-      "s": "Meijer"
-    },
-    {
-      "c": "dairy",
-      "n": "Dannon Light & Fit or Oikos Greek Yogurt, 4 pk",
-      "p": "2 for $8",
-      "s": "Meijer"
-    },
-    {
-      "c": "dairy",
-      "n": "Philadelphia Cream Cheese, 8 oz brick",
-      "p": "$1.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "dairy",
-      "n": "Kerrygold Irish Butter, 8 oz",
-      "p": "2 for $8",
-      "s": "Meijer"
-    },
-    {
-      "c": "dairy",
-      "n": "Meijer Whipping Cream, 8 oz",
-      "p": "$1.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "dairy",
-      "n": "Sargento Shredded or Chunk Cheese, 5-8 oz",
-      "p": "2 for $5",
-      "s": "Meijer"
-    },
-    {
-      "c": "dairy",
-      "n": "Meijer Shredded, Chunk or Sliced Cheese, 6-8 oz",
-      "p": "3 for $6",
-      "s": "Meijer"
-    },
-    {
-      "c": "frozen",
-      "n": "Breyers Ice Cream, 48 oz",
-      "p": "2 for $8",
-      "s": "Meijer"
-    },
-    {
-      "c": "frozen",
-      "n": "Hudsonville Ice Cream, 16-48 oz",
-      "p": "$3.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "produce",
-      "n": "Bulk Sweet Potatoes",
-      "p": "$0.89/lb",
-      "s": "Meijer"
-    },
-    {
-      "c": "produce",
-      "n": "Russet Potatoes, 5 lb bag",
-      "p": "$1.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "produce",
-      "n": "Yellow Onions, 3 lb bag, or Pascal Celery",
-      "p": "$1.00",
-      "s": "Meijer"
-    },
-    {
-      "c": "produce",
-      "n": "Brussels Sprouts, 1 lb bag",
-      "p": "2 for $5",
-      "s": "Meijer"
-    },
-    {
-      "c": "produce",
-      "n": "Large Cantaloupe",
-      "p": "2 for $5",
-      "s": "Meijer"
-    },
-    {
-      "c": "produce",
-      "n": "Mandarin Oranges or Fuji Apples, 3 lb bag",
-      "p": "$2.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "produce",
-      "n": "Avocados Minis, 6 ct bag",
-      "p": "$3.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "produce",
-      "n": "Seedless Mini Cucumbers, 2 lb bag",
-      "p": "$4.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "produce",
-      "n": "The Little Potato Company Creamer Potatoes, 3 lb",
-      "p": "$4.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "produce",
-      "n": "Cosmic Crisp Apples",
-      "p": "$1.99/lb",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Kraft Stove Top Stuffing, 6 oz",
-      "p": "$1.79",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Del Monte Green Beans, Corn or Peas, 14.5-15 oz",
-      "p": "4 for $5",
-      "s": "Meijer"
-    },
-    {
-      "c": "drinks",
-      "n": "Coca-Cola, Pepsi, 7UP or Dr Pepper, 24 pk 12 oz cans",
-      "p": "$10.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "deli",
-      "n": "Bob Evans Original Mashed Potatoes, 24 oz",
-      "p": "$2.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "bakery",
-      "n": "King's Hawaiian Rolls, 12 ct",
-      "p": "$3.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "snacks",
-      "n": "Lay's, Poppables or Tostitos Cantina Chips, 5-11 oz",
-      "p": "2 for $6",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Nestlé Toll House Morsels, 10-12 oz",
-      "p": "2 for $7",
-      "s": "Meijer"
-    },
-    {
-      "c": "frozen",
-      "n": "DiGiorno Pizza, 14-32.5 oz",
-      "p": "$4.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Cheerios, 18 oz",
-      "p": "$3.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Cinnamon Toast Crunch, 18.8 oz",
-      "p": "$3.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Kellogg's Frosted Flakes, 21.7 oz",
-      "p": "$3.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "frozen",
-      "n": "Marie Callender's Pie, 25-42 oz",
-      "p": "$5.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "drinks",
-      "n": "LaCroix Sparkling Water, 12 pk",
-      "p": "$4.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "drinks",
-      "n": "Ice Mountain Spring Water, 24 pk 16.9 oz",
-      "p": "$4.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Swanson Broth or Stock, 32 oz",
-      "p": "2 for $4",
-      "s": "Meijer"
-    },
-    {
-      "c": "drinks",
-      "n": "Simply or Minute Maid Drinks, Gold Peak Tea, 52 oz",
-      "p": "$1.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "drinks",
-      "n": "Simply Juice, 46-52 oz",
-      "p": "2 for $7",
-      "s": "Meijer"
-    },
-    {
-      "c": "frozen",
-      "n": "Stouffer's Party Size Frozen Meal, 57-96 oz",
-      "p": "$14.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "frozen",
-      "n": "Ore-Ida Frozen Potatoes, 19-32 oz",
-      "p": "2 for $7",
-      "s": "Meijer"
-    },
-    {
-      "c": "frozen",
-      "n": "Meijer Sweet Corn, Peas, Mixed Veg, Green Beans or Broccoli, 32 oz",
-      "p": "$2.39",
-      "s": "Meijer"
-    },
-    {
-      "c": "frozen",
-      "n": "Cool Whip, 8 oz",
-      "p": "2 for $4",
-      "s": "Meijer"
-    },
-    {
-      "c": "frozen",
-      "n": "Totino's Pizza Rolls, 24.5 oz",
-      "p": "2 for $9",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Kraft Deluxe or Velveeta Mac & Cheese, 9.4-14 oz",
-      "p": "$1.49",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Knorr Rice or Pasta Sides, 4-5.7 oz",
-      "p": "4 for $5",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Idahoan Potatoes, 4 oz",
-      "p": "4 for $5",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Prego Pasta or Alfredo Sauce, 14.5-24 oz",
-      "p": "3 for $5",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Meijer Pasta Sauce, 24 oz",
-      "p": "3 for $4",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Ocean Spray Cranberry Sauce, 14 oz",
-      "p": "2 for $5",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Kraft Salad Dressing, 16 oz",
-      "p": "2 for $4",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Meijer Canned Tomatoes, 14.5-15 oz",
-      "p": "$0.89",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "French's Fried Onions, 6 oz",
-      "p": "$3.79",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Heinz HomeStyle Gravy, 12 oz",
-      "p": "2 for $4",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Pompeian Olive Oil, 24 oz",
-      "p": "BOGO free",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Hellmann's Mayonnaise, 30 oz",
-      "p": "$3.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Campbell's Condensed Soup, 10.5-11.5 oz",
-      "p": "4 for $4",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Campbell's Chunky Soup, 16.1-19 oz",
-      "p": "3 for $6",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Jif Peanut Butter, 16 oz",
-      "p": "2 for $5",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Betty Crocker Cake Mix, Frosting or Brownie Mix",
-      "p": "3 for $5",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Folgers Ground Coffee, 19.2-25.9 oz",
-      "p": "$9.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Meijer Mini Marshmallows, 10 oz",
-      "p": "$0.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Meijer Light Brown or Powdered Sugar, 2 lb",
-      "p": "$1.89",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Meijer All Purpose Flour, 5 lb",
-      "p": "$1.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Meijer Granulated Sugar, 4 lb",
-      "p": "$2.89",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Meijer Broth, 14.5 oz",
-      "p": "$0.79",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Meijer Canned Vegetables, 14.5-15.25 oz",
-      "p": "$0.49",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Meijer Gravy, 10.5 oz",
-      "p": "$0.89",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Meijer Stuffing Mix, 6 oz",
-      "p": "$0.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "bakery",
-      "n": "Fresh from Meijer Italian Classic Bread, 10 oz",
-      "p": "$1.00",
-      "s": "Meijer"
-    },
-    {
-      "c": "pantry",
-      "n": "Frederik's by Meijer Pasta (Manicotti, Jumbo Shells, Egg), 8-12 oz",
-      "p": "$2.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "bakery",
-      "n": "Sara Lee Half Loaf Bread, 12 oz",
-      "p": "2 for $4",
-      "s": "Meijer"
-    },
-    {
-      "c": "snacks",
-      "n": "Doritos, 9-10.75 oz",
-      "p": "Buy 2, Get 1 Free",
-      "s": "Meijer"
-    },
-    {
-      "c": "snacks",
-      "n": "Cheez-It Crackers, 6.5-12.4 oz",
-      "p": "2 for $7",
-      "s": "Meijer"
-    },
-    {
-      "c": "snacks",
-      "n": "Oreo Cookies, 8-18.71 oz",
-      "p": "2 for $8",
-      "s": "Meijer"
-    },
-    {
-      "c": "snacks",
-      "n": "Pringles, 4.9-5.7 oz",
-      "p": "3 for $6",
-      "s": "Meijer"
-    },
-    {
-      "c": "snacks",
-      "n": "Meijer Potato or Tortilla Chips",
-      "p": "3 for $6",
-      "s": "Meijer"
-    },
-    {
-      "c": "drinks",
-      "n": "Coca-Cola, Pepsi, 7UP or Dr Pepper, 2 liter",
-      "p": "2 for $5",
-      "s": "Meijer"
-    },
-    {
-      "c": "household",
-      "n": "Tide Liquid Laundry Detergent 73-84 oz, PODS 32-42 ct",
-      "p": "$7.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "household",
-      "n": "Tide Liquid Laundry Detergent 117-132 oz, PODS 57-76 ct",
-      "p": "$15.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "household",
-      "n": "Gain Liquid Laundry Detergent 117 oz or Flings 32 ct",
-      "p": "$11.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "household",
-      "n": "Arm & Hammer Laundry Detergent 96.2-105 oz",
-      "p": "$7.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "household",
-      "n": "Downy or Gain Fabric Softener, Beads or Bounce Sheets 180 ct",
-      "p": "$9.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "household",
-      "n": "Bounty Paper Towels, 6 triple rolls",
-      "p": "$14.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "household",
-      "n": "Charmin Ultra Bath Tissue, 12 mega rolls",
-      "p": "$12.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "household",
-      "n": "Cottonelle Bath Tissue, 12 mega rolls",
-      "p": "$9.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "household",
-      "n": "Angel Soft Bath Tissue 16 mega or Sparkle Paper Towels 6 triple",
-      "p": "$10.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "household",
-      "n": "Puffs Facial Tissue, 4 pk cube",
-      "p": "$4.79",
-      "s": "Meijer"
-    },
-    {
-      "c": "household",
-      "n": "Dawn EZ-Squeeze Dish Soap, 17.4-24 oz",
-      "p": "$3.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "household",
-      "n": "Cascade Action Pacs, 47-78 ct",
-      "p": "$12.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "household",
-      "n": "Lysol Disinfecting Wipes, 70-80 ct",
-      "p": "$3.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "household",
-      "n": "Meijer Kitchen Waste Bags, 13 gal 34-40 ct",
-      "p": "$8.49",
-      "s": "Meijer"
-    },
-    {
-      "c": "household",
-      "n": "Dove Body Wash, 20 oz",
-      "p": "$6.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "household",
-      "n": "Olay or Old Spice Body Wash, 18-24 oz",
-      "p": "$5.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "household",
-      "n": "Head & Shoulders, Herbal Essences or Pantene Shampoo",
-      "p": "$6.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "household",
-      "n": "Listerine Cool Mint Mouthwash, 250 ml",
-      "p": "$2.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "household",
-      "n": "Meijer Ibuprofen or Acetaminophen, 500 ct",
-      "p": "$8.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "household",
-      "n": "Luvs Platinum Diapers, 46-116 ct",
-      "p": "$14.99",
-      "s": "Meijer"
-    },
-    {
-      "c": "deli",
-      "n": "Chicken Breast, pound",
-      "p": "$9.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "deli",
-      "n": "Golden Fried Chicken, 12-Piece Box",
-      "p": "$16.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "deli",
-      "n": "Greek Feta Pasta Salad, pound",
-      "p": "$5.29",
-      "s": "Harding's"
-    },
-    {
-      "c": "deli",
-      "n": "Ham, pound",
-      "p": "$10.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "deli",
-      "n": "Horseradish Cheddar Cheese, pound",
-      "p": "$7.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "deli",
-      "n": "Roast Beef, pound",
-      "p": "$11.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "dairy",
-      "n": "Butter Quarters, 16 oz.",
-      "p": "$0.97",
-      "s": "Harding's"
-    },
-    {
-      "c": "dairy",
-      "n": "Carnation Evaporated Milk",
-      "p": "$1.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "dairy",
-      "n": "Cool Whip Whipped Topping, 8 oz. tub",
-      "p": "$1.79",
-      "s": "Harding's"
-    },
-    {
-      "c": "dairy",
-      "n": "Country Fresh Egg Nog, half gallon",
-      "p": "$5.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "dairy",
-      "n": "Country Fresh White Milk, gallon",
-      "p": "$3.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "dairy",
-      "n": "DairyPure Heavy Whipping Cream, 16 oz",
-      "p": "$3.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "dairy",
-      "n": "Daisy Sour Cream, 16 oz",
-      "p": "$2.97",
-      "s": "Harding's"
-    },
-    {
-      "c": "dairy",
-      "n": "Dannon Yogurt",
-      "p": "2 for $6",
-      "s": "Harding's"
-    },
-    {
-      "c": "dairy",
-      "n": "Kraft Singles, 16 ct., 10.7-12 oz",
-      "p": "$4.29",
-      "s": "Harding's"
-    },
-    {
-      "c": "dairy",
-      "n": "Nestlé Coffee mate Creamer, 32 oz.",
-      "p": "$3.49",
-      "s": "Harding's"
-    },
-    {
-      "c": "dairy",
-      "n": "Pillsbury Crescents or Cinnamon Rolls",
-      "p": "$2.49",
-      "s": "Harding's"
-    },
-    {
-      "c": "dairy",
-      "n": "Pillsbury Pie Crust or Cookie Dough",
-      "p": "2 for $7",
-      "s": "Harding's"
-    },
-    {
-      "c": "drinks",
-      "n": "Simply Juice, 46-52 oz",
-      "p": "$4.29",
-      "s": "Harding's"
-    },
-    {
-      "c": "dairy",
-      "n": "TruMoo Chocolate Milk, gallon",
-      "p": "$4.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "dairy",
-      "n": "Yoplait Go-Gurt or Protein Go-Gurt, 8 ct",
-      "p": "2 for $5",
-      "s": "Harding's"
-    },
-    {
-      "c": "dairy",
-      "n": "Yoplait Yogurt Original or Light",
-      "p": "4 for $3",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Bone-In Prime Rib Roast, per lb",
-      "p": "$16.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Boneless Beef Top Round Rump Roast, per lb",
-      "p": "$5.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Boneless Half Ham, per lb",
-      "p": "$5.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Boneless London Broil, per lb",
-      "p": "$6.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Boneless Pork Loin Chops, per lb",
-      "p": "$2.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Boneless Whole Ham, per lb",
-      "p": "$5.49",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Bulk Pork Sausage, per lb",
-      "p": "$2.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Fully Cooked Prime Rib Roast, per lb",
-      "p": "$15.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Fully Cooked Sausage Links or Patties, 9.6-12 oz.",
-      "p": "$3.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Ground Beef from Chuck, per lb",
-      "p": "$4.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Half Boneless Pork Loin Roast, per lb",
-      "p": "$2.49",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Li'l Smokies or Armour Meatballs, 11-14 oz.",
-      "p": "2 for $7",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Prime Rib Patties, per lb",
-      "p": "$8.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Rolled Sausage, 16 oz.",
-      "p": "$3.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Sliced Bacon, per lb",
-      "p": "Buy 1, Get 1 Free",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Smithfield Shank Portion Ham, per lb",
-      "p": "$0.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Smoked Sausage or Smok-Y Links, 8.3-14 oz.",
-      "p": "2 for $7",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Spiral Sliced Half Ham, per lb",
-      "p": "50% OFF",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Cooked Shrimp, 16-20 ct., 16 oz.",
-      "p": "$12.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Cooked Shrimp Ring, 16 oz.",
-      "p": "$9.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Cooked Shrimp Ring, 40 oz.",
-      "p": "$25.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Raw Shrimp, 31-40 ct., 16 oz.",
-      "p": "$6.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "bakery",
-      "n": "Bakehouse Bread (20 oz.), Buns (14-20 oz) or Deli Buns (6-8 ct.)",
-      "p": "2 for $6",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Baking Sugar, 2 lb. bag",
-      "p": "$2.29",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Betty Crocker Boxed Potatoes, 4 oz",
-      "p": "3 for $5",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Bread Crumbs, 15 oz.",
-      "p": "2 for $3",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Bruce's Cut Yams, 40 oz",
-      "p": "$3.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Campbell's Cream of Chicken or Mushroom Soup, 10.5 oz.",
-      "p": "3 for $4",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Folgers Coffee (22.6-25.9 oz, excl. decaf) or Café Bustelo (22 oz)",
-      "p": "$12.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Granulated Sugar, 4 lb.",
-      "p": "$2.49",
-      "s": "Harding's"
-    },
-    {
-      "c": "bakery",
-      "n": "Hawaiian Dinner Rolls, 12 ct.",
-      "p": "$3.29",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Jell-O Pudding or Gelatin Mix, 4.2-6 oz",
-      "p": "2 for $4",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Kraft Jet-Puffed Marshmallows, 10-12 oz.",
-      "p": "$1.79",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Mayonnaise (30 oz) or Squeeze (20 oz)",
-      "p": "$5.97",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Old El Paso or Progresso Pitmaster Soup, 18-19 oz.",
-      "p": "2 for $5",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Pace Salsa or Picante Sauce (24 oz) or Queso (15 oz)",
-      "p": "$3.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Pam Cooking Spray, 5-6 oz. (excl. olive oil spray)",
-      "p": "$3.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "snacks",
-      "n": "Snack Nuts, 10-12 oz. bag",
-      "p": "$5.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Sweetened Condensed Milk, 14 oz.",
-      "p": "$2.69",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Baking Nuts",
-      "p": "25% OFF",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Betty Crocker Favorites Brownie Mix or Cookie Mix",
-      "p": "$2.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Betty Crocker Frosting",
-      "p": "2 for $4",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Graham Cracker Pie Crust",
-      "p": "2 for $4",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Nestlé Toll House Morsels, 9-12 oz",
-      "p": "$3.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "snacks",
-      "n": "Betty Crocker Fruit Snacks",
-      "p": "$2.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "snacks",
-      "n": "Doritos, 9-10.75 oz",
-      "p": "Buy 1, Get 1 Free",
-      "s": "Harding's"
-    },
-    {
-      "c": "snacks",
-      "n": "Nature Valley or Fiber One Bars",
-      "p": "2 for $7",
-      "s": "Harding's"
-    },
-    {
-      "c": "snacks",
-      "n": "Our Family Potato Chips",
-      "p": "$1.69",
-      "s": "Harding's"
-    },
-    {
-      "c": "snacks",
-      "n": "Our Family Potato Chips (larger size)",
-      "p": "$2.69",
-      "s": "Harding's"
-    },
-    {
-      "c": "snacks",
-      "n": "Tostitos Tortilla Chips",
-      "p": "2 for $8",
-      "s": "Harding's"
-    },
-    {
-      "c": "drinks",
-      "n": "Chek Club Soda or Tonic Water, 1 liter",
-      "p": "$0.99",
-      "s": "Harding's",
-      "x": "plus deposit"
-    },
-    {
-      "c": "drinks",
-      "n": "Chek Soda Pop, 2 liter",
-      "p": "$0.99",
-      "s": "Harding's",
-      "x": "plus deposit"
-    },
-    {
-      "c": "drinks",
-      "n": "Coca-Cola Products (2 liter) or Glaceau SmartWater (1 liter)",
-      "p": "2 for $4",
-      "s": "Harding's",
-      "x": "plus deposit"
-    },
-    {
-      "c": "drinks",
-      "n": "Coca-Cola Products, 16.9 oz., 6 pk",
-      "p": "$5.99",
-      "s": "Harding's",
-      "x": "plus deposit"
-    },
-    {
-      "c": "drinks",
-      "n": "Coca-Cola, Pepsi or 7-Up Products, 12 oz. cans, 24 pk",
-      "p": "$11.99",
-      "s": "Harding's",
-      "x": "plus deposit"
-    },
-    {
-      "c": "drinks",
-      "n": "Gatorade Sports Drinks, 20 oz., 8 pk",
-      "p": "Buy 2, Get 1 Free",
-      "s": "Harding's",
-      "x": "save $9.99"
-    },
-    {
-      "c": "drinks",
-      "n": "Our Family Purified Water, 16.9 oz., 32 pk",
-      "p": "$4.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "drinks",
-      "n": "Pepsi or 7-Up Products, 12 oz. cans, 12 pk",
-      "p": "Buy 2, Get 2 Free",
-      "s": "Harding's"
-    },
-    {
-      "c": "frozen",
-      "n": "Birds Eye Steamfresh Vegetables, 10-10.8 oz",
-      "p": "Buy 1, Get 1 Free",
-      "s": "Harding's"
-    },
-    {
-      "c": "frozen",
-      "n": "Country Fresh Premium Ice Cream, 48 oz.",
-      "p": "Buy 1, Get 1 Free",
-      "s": "Harding's"
-    },
-    {
-      "c": "frozen",
-      "n": "Kellogg's Eggo Thick & Fluffy Waffles",
-      "p": "2 for $7",
-      "s": "Harding's"
-    },
-    {
-      "c": "frozen",
-      "n": "Ore-Ida Frozen Fries, Tater Tots or Hash Browns, 22-32 oz.",
-      "p": "$3.99",
-      "s": "Harding's",
-      "x": "$1.00 off — reg. $4.99"
-    },
-    {
-      "c": "frozen",
-      "n": "Healthy Choice Café Steamers or Trays",
-      "p": "2 for $7",
-      "s": "Harding's"
-    },
-    {
-      "c": "frozen",
-      "n": "Michelina's Entrees",
-      "p": "3 for $5",
-      "s": "Harding's"
-    },
-    {
-      "c": "frozen",
-      "n": "Mr. Dell's Hash Browns",
-      "p": "$3.79",
-      "s": "Harding's"
-    },
-    {
-      "c": "frozen",
-      "n": "Delimex Taquitos or Quesadillas",
-      "p": "$5.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "frozen",
-      "n": "José Olé Taquitos or Mini Tacos",
-      "p": "$6.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "bakery",
-      "n": "Ciabatta Bread, 16 oz",
-      "p": "$2.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "bakery",
-      "n": "Cinnamon Rolls with Vanilla Icing, 6 ct., 14 oz",
-      "p": "$4.49",
-      "s": "Harding's"
-    },
-    {
-      "c": "bakery",
-      "n": "Little Debbie Mini Donuts",
-      "p": "2 for $5",
-      "s": "Harding's"
-    },
-    {
-      "c": "bakery",
-      "n": "Potato Rolls, 12 oz",
-      "p": "$3.49",
-      "s": "Harding's"
-    },
-    {
-      "c": "frozen",
-      "n": "Rhodes Dinner Rolls",
-      "p": "$4.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "frozen",
-      "n": "TGI Fridays Appetizers, 8-11 oz.",
-      "p": "$3.99",
-      "s": "Harding's",
-      "x": "$1.00 off — reg. $4.99"
-    },
-    {
-      "c": "pantry",
-      "n": "Gerber Toddler or 2nd Foods",
-      "p": "3 for $4",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Oscar Mayer Sliced Bacon, 12-16 oz.",
-      "p": "$6.49",
-      "s": "Harding's",
-      "x": "$1.00 off — reg. $7.49"
-    },
-    {
-      "c": "frozen",
-      "n": "Our Family Garlic Bread, Garlic Breadsticks or Texas Toast",
-      "p": "$2.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Kellogg's Large Size Cereal, 12-17.3 oz.",
-      "p": "$2.99",
-      "s": "Harding's",
-      "x": "$1.00 off — reg. $3.99"
-    },
-    {
-      "c": "pantry",
-      "n": "Starbucks Coffee (11-12 oz.), K-Cups (10 ct.) or Gevalia Coffee (10-12 oz)",
-      "p": "$9.99",
-      "s": "Harding's",
-      "x": "$1.00 off — reg. $10.99"
-    },
-    {
-      "c": "snacks",
-      "n": "Keebler Cookies",
-      "p": "$3.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "snacks",
-      "n": "Nabisco Family Size Cookies",
-      "p": "$4.99",
-      "s": "Harding's",
-      "x": "$1.00 off — reg. $5.99"
-    },
-    {
-      "c": "snacks",
-      "n": "Cheez-It Family Size, Town House or Club Crackers",
-      "p": "$4.99",
-      "s": "Harding's",
-      "x": "$1.00 off — reg. $5.99"
-    },
-    {
-      "c": "frozen",
-      "n": "Marie Callender's Pie or Dolly Parton's Pie or Cheesecake",
-      "p": "$5.99",
-      "s": "Harding's",
-      "x": "$1.00 off — reg. $6.99"
-    },
-    {
-      "c": "bakery",
-      "n": "Variety Cheesecake, 32 oz",
-      "p": "$14.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "frozen",
-      "n": "Sara Lee Fruit Pies, Cheesecake or Pound Cake",
-      "p": "$3.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "frozen",
-      "n": "Smart Ones Entrees or Bagel Bites (6.49-10 oz. / 9 ct.)",
-      "p": "$1.99",
-      "s": "Harding's",
-      "x": "$1.00 off — reg. $2.99"
-    },
-    {
-      "c": "household",
-      "n": "Aussie Shampoo or Conditioner",
-      "p": "2 for $10",
-      "s": "Harding's"
-    },
-    {
-      "c": "household",
-      "n": "Old Spice Body Wash",
-      "p": "$5.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "household",
-      "n": "Pepto Bismol",
-      "p": "$5.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "household",
-      "n": "Vicks DayQuil or NyQuil Severe",
-      "p": "$12.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "household",
-      "n": "All Liquid Laundry Detergent",
-      "p": "$14.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "household",
-      "n": "Duracell Batteries",
-      "p": "$9.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "household",
-      "n": "Febreze Air Freshener Spray",
-      "p": "2 for $7",
-      "s": "Harding's"
-    },
-    {
-      "c": "household",
-      "n": "Palmolive Ultra Liquid Dish Soap or Ajax",
-      "p": "$4.49",
-      "s": "Harding's"
-    },
-    {
-      "c": "household",
-      "n": "Reynolds Wrap Aluminum Foil",
-      "p": "$6.49",
-      "s": "Harding's"
-    },
-    {
-      "c": "household",
-      "n": "Tide Liquid Laundry Detergent",
-      "p": "$10.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "household",
-      "n": "Tide Liquid Laundry Detergent (larger size)",
-      "p": "$13.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "household",
-      "n": "Tidy Cats Lightweight Cat Litter",
-      "p": "$13.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "frozen",
-      "n": "Country Fresh Ice Cream Sandwiches, Frollie's Ice Pops or Pop Ups",
-      "p": "$3.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "frozen",
-      "n": "Country Fresh Sherbet or Kemps Ice Cream, quart/pint",
-      "p": "2 for $5",
-      "s": "Harding's"
-    },
-    {
-      "c": "drinks",
-      "n": "CapriSun Juice Drinks or Country Time Ready Made Lemonade",
-      "p": "$3.97",
-      "s": "Harding's",
-      "x": "$1.00 off — reg. $4.97"
-    },
-    {
-      "c": "pantry",
-      "n": "Gevalia or Maxwell House K-Cups, 10-12 ct.",
-      "p": "$6.99",
-      "s": "Harding's",
-      "x": "$1.00 off — reg. $7.99"
-    },
-    {
-      "c": "deli",
-      "n": "Oscar Mayer Lunch Meat, 7-9 oz.",
-      "p": "$4.99",
-      "s": "Harding's",
-      "x": "$1.00 off — reg. $5.99"
-    },
-    {
-      "c": "pantry",
-      "n": "Kraft Deluxe Macaroni & Cheese Dinner or Velveeta Shells & Cheese",
-      "p": "$2.99",
-      "s": "Harding's",
-      "x": "$1.00 off — reg. $3.99"
-    },
-    {
-      "c": "deli",
-      "n": "Garden Fresh Salsa, 12-16 oz",
-      "p": "50% OFF",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Pickles, 20-32 oz.",
-      "p": "$4.59",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Stove Top Stuffing Mix or Heinz HomeStyle Gravy",
-      "p": "2 for $4",
-      "s": "Harding's"
-    },
-    {
-      "c": "pantry",
-      "n": "Swanson Broth or Stock, 32 oz.",
-      "p": "2 for $4",
-      "s": "Harding's"
-    },
-    {
-      "c": "household",
-      "n": "Angel Soft Bath Tissue",
-      "p": "$9.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "household",
-      "n": "Bounty Napkins",
-      "p": "$3.49",
-      "s": "Harding's"
-    },
-    {
-      "c": "household",
-      "n": "Designer Paper Plates",
-      "p": "$2.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "household",
-      "n": "Sparkle Paper Towels",
-      "p": "$9.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "frozen",
-      "n": "DiGiorno Pizza for One",
-      "p": "$4.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "frozen",
-      "n": "TombStone Original Pizza",
-      "p": "$3.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "85% Lean Ground Turkey, 16 oz",
-      "p": "$4.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Boneless Skinless Chicken Breast, per lb",
-      "p": "$4.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Our Family Boneless Skinless Chicken Breast, per lb",
-      "p": "$3.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "produce",
-      "n": "Baby Bella Mushrooms, 8 oz.",
-      "p": "2 for $5",
-      "s": "Harding's"
-    },
-    {
-      "c": "produce",
-      "n": "Fresh Express Salad Blends, 5-11 oz. bag",
-      "p": "$2.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "produce",
-      "n": "Green Beans, 12 oz. bag",
-      "p": "2 for $6",
-      "s": "Harding's"
-    },
-    {
-      "c": "produce",
-      "n": "Idaho Russet Potatoes, 8 lb. bag",
-      "p": "$2.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "produce",
-      "n": "Navel Oranges or Red Grapefruit, each",
-      "p": "2 for $3",
-      "s": "Harding's"
-    },
-    {
-      "c": "produce",
-      "n": "Organic Bananas, per lb",
-      "p": "$0.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "produce",
-      "n": "Red Seedless Grapes, per lb",
-      "p": "$2.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "produce",
-      "n": "Veggie Florets, 10-12 oz. bag",
-      "p": "2 for $6",
-      "s": "Harding's"
-    },
-    {
-      "c": "deli",
-      "n": "Authentic Entrees, 22-32 oz.",
-      "p": "$6.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "deli",
-      "n": "Family Size Side Dishes, 28-32 oz.",
-      "p": "$4.99",
-      "s": "Harding's"
-    },
-    {
-      "c": "meat",
-      "n": "Spiral Sliced Ham, Half Portion, Bone-In",
-      "p": "$0.79/lb",
-      "s": "Family Fare",
-      "x": "limit 1 with card & digital coupon"
-    },
-    {
-      "c": "meat",
-      "n": "Smoked Shank Portion Ham, Bone-In, Water Added",
-      "p": "$0.69/lb",
-      "s": "Family Fare",
-      "x": "limit 1 with card"
-    },
-    {
-      "c": "meat",
-      "n": "Angus Standing Rib Roast, Bone-In",
-      "p": "$9.99/lb",
-      "s": "Family Fare",
-      "x": "limit 1 with card & digital coupon"
-    },
-    {
-      "c": "produce",
-      "n": "Extra Large Sweet Cherries",
-      "p": "$3.99/lb",
-      "s": "Family Fare",
-      "x": "with card"
-    },
-    {
-      "c": "produce",
-      "n": "Idaho Russet Potatoes 8 lb. bag or Red/Yellow Potatoes 5 lb. bag",
-      "p": "$1.49",
-      "s": "Family Fare",
-      "x": "with card & digital coupon"
-    },
-    {
-      "c": "produce",
-      "n": "Clementines, 2 lb. bag",
-      "p": "$2.49",
-      "s": "Family Fare",
-      "x": "with card"
-    },
-    {
-      "c": "drinks",
-      "n": "Coca-Cola, Pepsi or 7-Up, 12 pk., 12 oz. cans",
-      "p": "Buy 2, Get 2 Free",
-      "s": "Family Fare",
-      "x": "with card"
-    },
-    {
-      "c": "frozen",
-      "n": "Marie Callender's Pie 24.5–40 oz., Dolly Parton's Pie or Cheesecake 21.6–24 oz.",
-      "p": "$5.49",
-      "s": "Family Fare",
-      "x": "with card when you buy 5"
-    },
-    {
-      "c": "pantry",
-      "n": "Kellogg's Large Size Cereal, 12–17.3 oz.",
-      "p": "$2.99",
-      "s": "Family Fare",
-      "x": "with card when you buy 5"
-    },
-    {
-      "c": "drinks",
-      "n": "Starbucks Coffee, K-Cups 10 ct., Cold Brew or Refreshers Concentrate 32 oz., or Instant 3.17 oz.",
-      "p": "$7.99",
-      "s": "Family Fare",
-      "x": "with card when you buy 5"
-    },
-    {
-      "c": "pantry",
-      "n": "Maruchan Chicken Flavor Ramen Noodle Soup, 3 oz, 12 Count",
-      "p": "$3.58",
-      "s": "Walmart",
-      "x": "Rollback, was $3.98 · online Dec 24"
     },
     {
       "c": "produce",
@@ -3286,13 +1645,6 @@
       "x": "Rollback, was $0.82 · online Dec 24"
     },
     {
-      "c": "pantry",
-      "n": "Great Value Brown Gravy Mix, 0.87 oz Packet",
-      "p": "$0.28",
-      "s": "Walmart",
-      "x": "Rollback, was $0.58 · online Dec 24"
-    },
-    {
       "c": "produce",
       "n": "Fresh Roma Tomato, Each",
       "p": "$0.22",
@@ -3305,13 +1657,6 @@
       "p": "$0.38",
       "s": "Walmart",
       "x": "Rollback, was $0.68 · online Dec 24"
-    },
-    {
-      "c": "frozen",
-      "n": "Birds Eye Steamfresh Super Sweet Corn, Frozen Vegetables, 10 oz. Bag",
-      "p": "$0.75",
-      "s": "Walmart",
-      "x": "Rollback, was $1.27 · online Dec 24"
     },
     {
       "c": "household",
@@ -3454,5 +1799,5 @@
       "x": "Rollback, was $4.97 · online Dec 24"
     }
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
 }

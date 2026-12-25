@@ -2,6 +2,54 @@
   "items": [
     {
       "c": "household",
+      "n": "Secret Invisible Solid Antiperspirant Deodorant, Shower Fresh, 2.6 oz",
+      "p": "$4.47",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 25 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Secret Outlast Invisible Solid Antiperspirant Deodorant, Completely Clean, 2.6 oz",
+      "p": "$7.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 25 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Ivory Gentle Bar Soap, Original Scent, 4 oz, 4 count",
+      "p": "$4.47",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 25 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Bounce Dryer Sheets, Outdoor Fresh Scent, 240 Count",
+      "p": "$9.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 25 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Ultra Liquid Dish Soap, Original, 5.8 oz",
+      "p": "$1.00",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 25 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Paper Towels Select-A-Size White, 10 Triple Rolls",
+      "p": "$26.12",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 25 · walmart.com"
+    },
+    {
+      "c": "household",
       "n": "Tide Free & Gentle Liquid Laundry Detergent, 166 fl oz, 126 Loads",
       "p": "$24.94",
       "r": 1,
@@ -68,14 +116,6 @@
       "c": "household",
       "n": "Downy Unstopables In-Wash Scent Booster Beads, Fresh, 18.2 oz",
       "p": "$12.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Dawn Ultra Liquid Dish Soap, Original, 5.8 oz",
-      "p": "$1.00",
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Dec 23 · walmart.com"
@@ -247,182 +287,6 @@
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $24.94"
-    },
-    {
-      "c": "household",
-      "n": "Tide Liquid Laundry Detergent 73-84 oz or Tide PODS 32-42 ct",
-      "p": "$7.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 16–24"
-    },
-    {
-      "c": "household",
-      "n": "Tide Liquid Laundry Detergent 117-132 oz or PODS 57-76 ct",
-      "p": "$15.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 16–24"
-    },
-    {
-      "c": "household",
-      "n": "Gain Liquid Laundry Detergent 117 oz or Flings 32 ct",
-      "p": "$11.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 16–24"
-    },
-    {
-      "c": "household",
-      "n": "Downy or Gain Fabric Softener 93-140 oz, Beads or Bounce Sheets 180 ct",
-      "p": "$9.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 16–24"
-    },
-    {
-      "c": "household",
-      "n": "Downy or Gain Scent Beads 10.7-12.2 oz or Rinse 36.7 oz",
-      "p": "$4.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 16–24"
-    },
-    {
-      "c": "household",
-      "n": "Bounty Paper Towels 6 Triple Rolls",
-      "p": "$14.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 16–24"
-    },
-    {
-      "c": "household",
-      "n": "Charmin Ultra Bath Tissue 12 Mega Rolls",
-      "p": "$12.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 16–24"
-    },
-    {
-      "c": "household",
-      "n": "Puffs Facial Tissue Cube 4 pk",
-      "p": "$4.79",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 16–24"
-    },
-    {
-      "c": "household",
-      "n": "Dawn EZ-Squeeze Dish Soap 17.4 or 24 oz",
-      "p": "$3.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 16–24"
-    },
-    {
-      "c": "household",
-      "n": "Cascade Action Pacs 47-78 ct",
-      "p": "$12.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 16–24"
-    },
-    {
-      "c": "household",
-      "n": "Mr. Clean All Purpose Cleaner 41 oz or Magic Eraser 3 ct",
-      "p": "$3.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 16–24"
-    },
-    {
-      "c": "household",
-      "n": "Swiffer Sweeper Refills, PowerMop Pads or WetJet Pads",
-      "p": "$7.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 16–24"
-    },
-    {
-      "c": "household",
-      "n": "Olay or Old Spice Body Wash 18-24 oz",
-      "p": "$5.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 16–24"
-    },
-    {
-      "c": "household",
-      "n": "Dove Body Wash 20 oz",
-      "p": "$6.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 16–24"
-    },
-    {
-      "c": "household",
-      "n": "Head & Shoulders, Herbal Essences or Pantene Shampoo",
-      "p": "$6.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 16–24"
-    },
-    {
-      "c": "household",
-      "n": "Listerine Cool Mint Mouthwash 250 ml",
-      "p": "$2.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 16–24"
-    },
-    {
-      "c": "household",
-      "n": "Luvs Platinum Diapers 46-116 ct",
-      "p": "$14.99",
-      "r": 1,
-      "s": "Meijer",
-      "x": "Meijer ad sale price Dec 16–24"
-    },
-    {
-      "c": "household",
-      "n": "Allegra Adult 24-Hour Allergy Relief Gelcaps, 180 mg, 24 Count",
-      "p": "$19.96",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 17 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Nasacort 24HR Allergy Nasal Spray, 60 Sprays, 0.37 fl oz",
-      "p": "$13.96",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 17 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Nasacort 24-Hour Allergy Nasal Spray, 120 Sprays, 0.57 fl oz",
-      "p": "$19.96",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 17 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Blistex Cold Sore and Fever Blister Treatment Docosanol 10% Cream, 0.07 oz",
-      "p": "$16.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 17 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Blistex Cold Sore Fast-Acting Pain Relief, 0.15 oz",
-      "p": "$12.19",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 17 · walmart.com"
     },
     {
       "c": "household",
@@ -687,22 +551,6 @@
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Dec 20 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Secret Invisible Solid Antiperspirant Deodorant, Shower Fresh, 2.6 oz",
-      "p": "$4.47",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 21 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Secret Outlast Invisible Solid Antiperspirant Deodorant, Completely Clean, 2.6 oz",
-      "p": "$7.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 21 · walmart.com"
     },
     {
       "c": "household",
@@ -1065,5 +913,5 @@
       "x": "shelf price checked Dec 24 (Rollback)"
     }
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
 }
