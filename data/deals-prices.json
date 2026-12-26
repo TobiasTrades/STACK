@@ -289,86 +289,6 @@
       "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $24.94"
     },
     {
-      "c": "household",
-      "n": "Bounce Dryer Sheets with Outdoor Fresh Scent, 34 Count",
-      "p": "$7.59",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 18 · walmart.com · Rollback, was $9.15"
-    },
-    {
-      "c": "household",
-      "n": "Bounce Mega Dryer Sheets, Paradise Blossom Scent, 50 Count",
-      "p": "$4.47",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 18 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Gain Laundry Detergent Liquid with Odor Fighters, Original Scent, 46 fl oz, 32 Loads",
-      "p": "$4.88",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 18 · walmart.com · Rollback, was $5.44"
-    },
-    {
-      "c": "household",
-      "n": "Downy Intense Liquid Fabric Softener, Purity Scent, 32 fl oz, 44 Loads",
-      "p": "$3.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 18 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Downy Ultra Soft Fabric Softener Liquid, Calm Lavender and Vanilla Bean, 44 fl oz, 66 Loads",
-      "p": "$7.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 18 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Crest Cavity Protection Toothpaste Gel, Cool Mint, 5.7 oz",
-      "p": "$1.96",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 18 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Crest Kid's Cavity Protection Toothpaste, Sparkle Fun, 2.2 oz",
-      "p": "$0.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 18 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Crest 3D White Stain Eraser Toothpaste, Icy Clean Mint, 3.8 oz",
-      "p": "$3.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 18 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Olay Cozy Caramel Body Wash, 22 fl oz",
-      "p": "$7.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 18 · walmart.com · Rollback, was $8.97"
-    },
-    {
-      "c": "household",
-      "n": "Kleenex Lotion Facial Tissues, 4 Cube Boxes",
-      "p": "$5.88",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 18 · walmart.com · Rollback, was $6.58"
-    },
-    {
       "c": "frozen",
       "n": "Michelina's Macaroni and Cheese Frozen Meal 9.6 oz",
       "p": "$1.34",
@@ -650,14 +570,6 @@
     },
     {
       "c": "household",
-      "n": "Kleenex Ultra Soft 3-Ply Cube Box Facial Tissues, 4 Pack",
-      "p": "$5.88",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 21 · walmart.com · Rollback, was $6.98"
-    },
-    {
-      "c": "household",
       "n": "Glade Automatic Spray Air Freshener Holder, 1 ct",
       "p": "$6.27",
       "r": 1,
@@ -778,14 +690,6 @@
     },
     {
       "c": "household",
-      "n": "Pine-Sol Multi-Surface Cleaner, Original, 80 fl oz",
-      "p": "$11.84",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $13.62"
-    },
-    {
-      "c": "household",
       "n": "Windex Fast Shine Foam Glass Cleaner, Grapefruit, 19 oz",
       "p": "$3.12",
       "r": 1,
@@ -858,22 +762,6 @@
     },
     {
       "c": "household",
-      "n": "Pine-Sol Multi-Surface Cleaner Original 80 fl oz",
-      "p": "$11.84",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 24 (Rollback)"
-    },
-    {
-      "c": "household",
-      "n": "Bounty Paper Towels Select-A-Size 10 Triple Rolls",
-      "p": "$26.12",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 24 (Rollback)"
-    },
-    {
-      "c": "household",
       "n": "Swiffer WetJet Spray Mop Starter Kit (1 Mop, 1 Cleaner, 5 Pads)",
       "p": "$19.94",
       "r": 1,
@@ -898,7 +786,7 @@
     },
     {
       "c": "household",
-      "n": "Glade Automatic Spray Air Freshener Starter Kit Clean Linen 6.2 oz",
+      "n": "Glade Automatic Spray Air Freshener Starter Kit Cashmere Woods",
       "p": "$11.98",
       "r": 1,
       "s": "Walmart",
@@ -906,12 +794,68 @@
     },
     {
       "c": "household",
-      "n": "Glade Automatic Spray Air Freshener Starter Kit Cashmere Woods",
+      "n": "Kleenex Ultra Soft 3-Ply Cube Box Facial Tissues, 4 Pack",
+      "p": "$5.88",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 26 (Rollback, was $6.98)"
+    },
+    {
+      "c": "household",
+      "n": "Kleenex Lotion Facial Tissues, 4 Flat Boxes, 80 per Box",
+      "p": "$5.88",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 26 (Rollback, was $6.58)"
+    },
+    {
+      "c": "household",
+      "n": "Glade Automatic Spray Air Freshener Starter Kit, Clean Linen, 6.2 oz",
       "p": "$11.98",
       "r": 1,
       "s": "Walmart",
-      "x": "shelf price checked Dec 24 (Rollback)"
+      "x": "shelf price checked Dec 26 (Rollback, was $14.97)"
+    },
+    {
+      "c": "household",
+      "n": "Pine-Sol Multi-Surface Cleaner, Original, 80 fl oz",
+      "p": "$11.84",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 26 (Rollback, was $13.62)"
+    },
+    {
+      "c": "household",
+      "n": "Finish Power Dishwasher Pods, 84 Tabs",
+      "p": "$17.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 26 (Rollback, was $19.94)"
+    },
+    {
+      "c": "household",
+      "n": "Windex Fast Shine Foam Glass Cleaner, 19 oz",
+      "p": "$3.12",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 26 (Rollback, was $3.64)"
+    },
+    {
+      "c": "household",
+      "n": "Swiffer PowerMop Floor Cleaning Solution, 3x 25.3 fl oz",
+      "p": "$12.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 26 (Rollback, was $15.97)"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Paper Towels Select-A-Size, 10 Triple Rolls",
+      "p": "$26.12",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 26 (Rollback, was $29.00)"
     }
   ],
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
 }
