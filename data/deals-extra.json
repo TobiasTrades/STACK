@@ -7,16 +7,16 @@
       "to": "2027-01-18"
     },
     "Dollar General": {
-      "from": "2026-12-20",
-      "note": "Weekly ad Sun Dec 20–Sat Dec 26 (text lists cover featured items only). No '$5 off $25' deal shown this week. Prices vary by store.",
-      "src": "weeklyad.io/dollar-general, weeklyadhunters.com/dollar-general-weekly-ad/",
-      "to": "2026-12-26"
+      "from": "2027-01-03",
+      "note": "Next week's ad (Sun Jan 3–Sat Jan 9); this week's Dec 27–Jan 2 ad wasn't readable as text. Featured items only, no regular prices. No '$5 off $25' deal shown. Prices vary by store.",
+      "src": "weeklyadhunters.com/dollar-general-weekly-ad/",
+      "to": "2027-01-09"
     },
     "Target": {
-      "from": "2026-12-20",
-      "note": "Target weekly ad Sun Dec 20–Sat Dec 26. Only a few grocery/household items were readable as text.",
+      "from": "2026-12-27",
+      "note": "Target weekly ad Sun Dec 27–Sat Jan 2. The text listing shows discounts only (no prices or sizes).",
       "src": "weeklyadhunters.com/target-weekly-ad/",
-      "to": "2026-12-26"
+      "to": "2027-01-02"
     }
   },
   "items": [
@@ -511,144 +511,117 @@
       "x": "Jan book · Dec 21–Jan 18"
     },
     {
-      "c": "pantry",
-      "n": "Pillsbury Toaster Strudel Strawberry, 11.7 oz.",
-      "p": "2 for $6",
-      "s": "Dollar General"
-    },
-    {
-      "c": "meat",
-      "n": "Armour Bacon, 12 oz.",
-      "p": "$4.25",
-      "s": "Dollar General"
-    },
-    {
-      "c": "drinks",
-      "n": "Coca-Cola or Sprite, 16 oz.",
-      "p": "2 for $2",
-      "s": "Dollar General"
-    },
-    {
-      "c": "drinks",
-      "n": "Dr Pepper, Sunkist, 7UP, Canada Dry, RC Cola or A&W, 2 liter",
-      "p": "3 for $5",
-      "s": "Dollar General"
-    },
-    {
-      "c": "drinks",
-      "n": "Minute Maid Orange Juice, 59 oz.",
-      "p": "$3.25",
-      "s": "Dollar General"
-    },
-    {
-      "c": "drinks",
-      "n": "Pepsi or Mountain Dew, 6-pack bottles",
-      "p": "3 for $14",
-      "s": "Dollar General"
-    },
-    {
-      "c": "drinks",
-      "n": "Folgers Ground Coffee 9.6 oz. or Café Bustelo 10 oz.",
-      "p": "2 for $11",
-      "s": "Dollar General"
-    },
-    {
-      "c": "drinks",
-      "n": "Coca-Cola, Sprite or Fanta, 12-pack cans",
-      "p": "3 for $17",
-      "s": "Dollar General"
-    },
-    {
-      "c": "drinks",
-      "n": "Maxwell House Ground Coffee 9.9–11 oz. or K-Cups 10 ct.",
-      "p": "$6.00",
-      "s": "Dollar General"
-    },
-    {
-      "c": "drinks",
-      "n": "Dunkin' K-Cups, 10 ct.",
-      "p": "2 for $14",
-      "s": "Dollar General"
-    },
-    {
-      "c": "drinks",
-      "n": "Dunkin' Ground Coffee, 7 oz.",
-      "p": "2 for $14",
-      "s": "Dollar General"
-    },
-    {
-      "c": "drinks",
-      "n": "Donut Shop or McCafé K-Cups, 20 ct.",
-      "p": "$11.95",
-      "s": "Dollar General"
-    },
-    {
-      "c": "drinks",
-      "n": "McCafé Ground Coffee, 22 oz.",
-      "p": "$13.95",
-      "s": "Dollar General"
-    },
-    {
-      "c": "drinks",
-      "n": "Dr Pepper, Sunkist, 7UP, Canada Dry, RC Cola or A&W, 12 pk. cans",
-      "p": "3 for $14",
-      "s": "Dollar General"
-    },
-    {
-      "c": "drinks",
-      "n": "Coca-Cola or Sprite, 6 pk. bottles",
-      "p": "3 for $13",
-      "s": "Dollar General"
-    },
-    {
-      "c": "snacks",
-      "n": "Lay's, 5-8 oz.",
-      "p": "Buy 2, Get 1 Free",
-      "s": "Dollar General"
-    },
-    {
-      "c": "snacks",
-      "n": "Tostitos Chips, 10-12 oz.",
-      "p": "Buy 1, Get 1 50% Off",
-      "s": "Dollar General"
-    },
-    {
-      "c": "pantry",
-      "n": "Green Giant Canned Vegetables, 14.5-15.25 oz.",
-      "p": "4 for $4",
-      "s": "Dollar General"
-    },
-    {
-      "c": "pantry",
-      "n": "Campbell's Chunky Soup, 16.1-16.3 oz.",
-      "p": "3 for $6",
-      "s": "Dollar General"
-    },
-    {
-      "c": "bakery",
-      "n": "Nature's Own Brioche Style Butter Dinner Rolls 15 oz. or Sara Lee Dinner Rolls 14-18 oz.",
-      "p": "$3.50",
-      "s": "Dollar General"
-    },
-    {
-      "c": "drinks",
-      "n": "Pepsi or Mountain Dew, 12 pk. cans",
-      "p": "3 for $17",
+      "c": "frozen",
+      "n": "Tombstone Stix, 3 oz",
+      "p": "$1",
       "s": "Dollar General",
-      "x": "$15 for 3 with $2 DG digital coupon"
+      "x": "Jan 3–9"
     },
     {
-      "c": "snacks",
-      "n": "Cheez-It Crackers (select)",
+      "c": "frozen",
+      "n": "El Monterey Burrito, 3.8–4 oz",
+      "p": "$1",
+      "s": "Dollar General",
+      "x": "Jan 3–9"
+    },
+    {
+      "c": "frozen",
+      "n": "El Monterey Chimichanga, 3.8–4 oz",
+      "p": "$1",
+      "s": "Dollar General",
+      "x": "Jan 3–9"
+    },
+    {
+      "c": "frozen",
+      "n": "Banquet Pot Pies, 7 oz",
+      "p": "$1",
+      "s": "Dollar General",
+      "x": "Jan 3–9"
+    },
+    {
+      "c": "pantry",
+      "n": "Clover Valley Soup, 10.5 oz",
+      "p": "$1",
+      "s": "Dollar General",
+      "x": "Jan 3–9"
+    },
+    {
+      "c": "pantry",
+      "n": "Clover Valley Chicken Broth, 14.5 oz",
+      "p": "$1",
+      "s": "Dollar General",
+      "x": "Jan 3–9"
+    },
+    {
+      "c": "pantry",
+      "n": "Clover Valley Beef Broth, 14.5 oz",
+      "p": "$1",
+      "s": "Dollar General",
+      "x": "Jan 3–9"
+    },
+    {
+      "c": "pantry",
+      "n": "Yakisoba, 3.96–4.23 oz",
+      "p": "$1",
+      "s": "Dollar General",
+      "x": "Jan 3–9"
+    },
+    {
+      "c": "drinks",
+      "n": "Pepsi 6-pack bottles",
+      "p": "3 for $14",
+      "s": "Dollar General",
+      "x": "when you buy 3 · Jan 3–9"
+    },
+    {
+      "c": "drinks",
+      "n": "Mountain Dew 6-pack bottles",
+      "p": "3 for $14",
+      "s": "Dollar General",
+      "x": "when you buy 3 · Jan 3–9"
+    },
+    {
+      "c": "frozen",
+      "n": "Smucker's Uncrustables",
       "p": "2 for $7",
-      "s": "Target"
+      "s": "Dollar General",
+      "x": "Jan 3–9"
     },
     {
       "c": "household",
-      "n": "Food Wrap & Storage (select)",
-      "p": "Buy 1, Get 1 25% off",
-      "s": "Target"
+      "n": "Gain Flings",
+      "p": "2 for $7",
+      "s": "Dollar General",
+      "x": "Jan 3–9"
+    },
+    {
+      "c": "frozen",
+      "n": "Frozen Pizza, select",
+      "p": "50% off BOGO",
+      "s": "Target",
+      "x": "Dec 27–Jan 2 · prices vary by store"
+    },
+    {
+      "c": "snacks",
+      "n": "David High Protein Bars",
+      "p": "30% off BOGO",
+      "s": "Target",
+      "x": "Dec 27–Jan 2 · prices vary by store"
+    },
+    {
+      "c": "snacks",
+      "n": "Barebells Nutrition Bars",
+      "p": "30% off BOGO",
+      "s": "Target",
+      "x": "Dec 27–Jan 2 · prices vary by store"
+    },
+    {
+      "c": "snacks",
+      "n": "MadeGood Bars, select",
+      "p": "BOGO",
+      "s": "Target",
+      "x": "Dec 27–Jan 2 · prices vary by store"
     }
   ],
-  "updated": "2026-12-23"
+  "updated": "2026-12-27"
 }
