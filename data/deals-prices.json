@@ -2,6 +2,310 @@
   "items": [
     {
       "c": "household",
+      "n": "Tide Laundry Detergent Liquid with Ultra Oxi Boost, 30 fl oz, 21 Loads",
+      "p": "$4.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Tide PODS Laundry Detergent Pacs, Oxi Boost Power PODS, 45 Count",
+      "p": "$19.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Tide PODS Laundry Detergent Soap Pacs, Original Scent, 76 Count",
+      "p": "$19.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Tide PODS Free & Gentle Laundry Detergent Pacs, 57 Count",
+      "p": "$14.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Tide PODS with Downy Freshness Laundry Detergent Pacs, 11 Count",
+      "p": "$4.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Tide evo Laundry Detergent Tiles, Original, 16 Count",
+      "p": "$9.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Tide Free & Gentle Liquid Laundry Detergent, 63 fl oz, 48 Loads",
+      "p": "$9.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Tide Powder Laundry Detergent, Original Scent, 50 oz, 44 Loads",
+      "p": "$12.57",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Tide Bleach Alternative Liquid Laundry Detergent, Original, 84 fl oz, 59 Loads",
+      "p": "$12.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Tide Simply Oxi Boost + Febreze Liquid Laundry Detergent, Sunny Breeze, 94 fl oz, 70 Loads",
+      "p": "$9.38",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Tide Simply Oxi Boost + Ultra Stain Release Liquid Laundry Detergent, Refreshing Breeze, 31 fl oz, 22 Loads",
+      "p": "$3.44",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Gain Plus Liquid Laundry Detergent, Odor Defense + Oxi, Moonlight Breeze, 99 fl oz, 75 Loads",
+      "p": "$13.47",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Gain Odor Defense Liquid Laundry Detergent, Original Scent, 177 fl oz, 134 Loads",
+      "p": "$19.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Gain Liquid Laundry Detergent, Happy Hibiscus, 81 fl oz, 61 Loads",
+      "p": "$10.47",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Gain Dryer Sheets, Moonlight Breeze, 240 Count",
+      "p": "$9.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Gain Liquid Fabric Softener, Original Scent, 140 fl oz, 190 Loads",
+      "p": "$12.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Downy Liquid Fabric Softener, April Fresh, 140 fl oz, 190 Loads",
+      "p": "$12.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Downy Calm Liquid Fabric Softener, Lavender & Vanilla Bean, 93 fl oz, 138 Loads",
+      "p": "$12.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Downy Unstopables In-Wash Scent Booster Beads, Fresh Scent, 24 oz",
+      "p": "$15.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Febreze Fabric Spray Odor-Fighting Fabric Refresher, 23.6 fl oz",
+      "p": "$6.24",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Ariel Powder Laundry Detergent, Original Scent, 1.06 lb, 11 Loads",
+      "p": "$1.77",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Snuggle Dryer Sheets, Blue Sparkle, 40 Count",
+      "p": "$2.17",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Purex Crystals In-Wash Scent Booster, Fresh Morning Vibes, 21 oz",
+      "p": "$3.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "ARM & HAMMER Liquid Laundry Detergent, Clean Burst, 43 fl oz, 43 Loads",
+      "p": "$3.98",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "ARM & HAMMER Plus OxiClean Ultra Stain Fighters Liquid Laundry Detergent, 32.5 fl oz",
+      "p": "$3.98",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Clorox Disinfecting Liquid Bleach Cleaner, Regular, 43 fl oz",
+      "p": "$3.98",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Great Value Ultimate Fresh Liquid Laundry Detergent, Original Clean, 154 fl oz, 107 Loads",
+      "p": "$11.64",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Crest 3D White Advanced Whitening Toothpaste, Radiant Mint, 0.85 oz Travel Size",
+      "p": "$1.47",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Old Spice Antiperspirant Deodorant, Fiji, Travel Size, 0.5 oz",
+      "p": "$1.57",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Secret Invisible Solid Antiperspirant Deodorant, Powder Fresh, Travel Size, 0.5 oz",
+      "p": "$1.57",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Dove Advanced Care Antiperspirant Deodorant Spray, Cool Essentials, Travel Size, 1 oz",
+      "p": "$2.62",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Dove Deep Moisture Body Wash, 3 fl oz",
+      "p": "$2.62",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Native Body Wash, Coconut & Vanilla, Travel Size, 3 fl oz",
+      "p": "$3.17",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Olay Cozy Caramel Body Wash, Limited Edition, 22 fl oz",
+      "p": "$7.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Old Spice Antiperspirant Deodorant, Jacked Frost Holiday Edition, 2.6 oz",
+      "p": "$6.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Secret 72HR Holiday Fresh Clear Gel Antiperspirant Deodorant, Berry Bright, 2.6 oz",
+      "p": "$6.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Dove Holiday Treats Body Wash, Sugar Cookie Sprinkle, 20 fl oz",
+      "p": "$8.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Ultra Soft Toilet Paper, 12 Mega XL Rolls",
+      "p": "$17.96",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 28 · walmart.com"
+    },
+    {
+      "c": "household",
       "n": "Secret Invisible Solid Antiperspirant Deodorant, Shower Fresh, 2.6 oz",
       "p": "$4.47",
       "r": 1,
@@ -52,14 +356,6 @@
       "c": "household",
       "n": "Tide Free & Gentle Liquid Laundry Detergent, 166 fl oz, 126 Loads",
       "p": "$24.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Tide PODS Laundry Detergent Pacs, Oxi Boost Power PODS, 45 Count",
-      "p": "$19.94",
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Dec 23 · walmart.com"
@@ -156,14 +452,6 @@
       "c": "household",
       "n": "Bounty Essentials Select-A-Size Paper Towels, 2 Triple Rolls",
       "p": "$5.12",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Charmin Ultra Soft Toilet Paper, 12 Mega XL Rolls",
-      "p": "$21.56",
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Dec 23 · walmart.com"
@@ -287,142 +575,6 @@
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $24.94"
-    },
-    {
-      "c": "household",
-      "n": "Tide Liquid Laundry Detergent 6X Boosted Cleaning Power, Original Scent, 32 fl oz, 25 Loads",
-      "p": "$4.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 20 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Tide Simply Liquid Laundry Detergent, Refreshing Breeze, 32 fl oz, 24 Loads",
-      "p": "$3.74",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 20 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Tide Ultra Hygienic Clean Liquid Laundry Detergent, Original Scent, 117 fl oz, 83 Loads",
-      "p": "$19.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 20 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Tide PODS Laundry Detergent Soap Pacs, Original Scent, 16 Count",
-      "p": "$4.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 20 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Tide PODS Laundry Detergent Soap Pacs, Spring Meadow Scent, 42 Count",
-      "p": "$12.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 20 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Native Fluoride Free Toothpaste, Peppermint, 4.1 oz",
-      "p": "$6.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 20 · walmart.com · Rollback, was $7.99"
-    },
-    {
-      "c": "household",
-      "n": "Downy Unstopables In-Wash Scent Booster Beads, Fresh Scent, 5.7 oz",
-      "p": "$4.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 20 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Downy Unstopables Unlimited Collection Scent Booster Beads, N.15, 4.8 oz",
-      "p": "$4.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 20 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Downy Cozy Collection In-Wash Scent Booster Beads, Cherry Jubilee, 7.8 oz",
-      "p": "$6.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 20 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Downy Unstopables Unlimited Collection Scent Booster Beads, N.15, 21.1 oz",
-      "p": "$15.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 20 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Downy Unstopables In-Wash Scent Booster Beads, Lush Scent, 24 oz",
-      "p": "$15.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 20 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Gain Flings 3-in-1 Laundry Detergent Pacs, Original Scent, 12 Count",
-      "p": "$3.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 20 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Gain Flings 3-in-1 Laundry Detergent Pacs, Original Scent, 14 Count",
-      "p": "$3.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 20 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Gain Flings Laundry Detergent Pacs, Super Fresh Blast, 31 Count",
-      "p": "$9.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 20 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Gain Flings Laundry Detergent Pacs, Wicked Limited Edition, 42 Count",
-      "p": "$9.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 20 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Gain Flings Laundry Detergent Pacs, Moonlight Breeze, 60 Count",
-      "p": "$15.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 20 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Gain Flings Ultra Oxi Laundry Detergent Pacs, Waterfall Delight, 102 Count",
-      "p": "$24.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 20 · walmart.com"
     },
     {
       "c": "household",
@@ -841,5 +993,5 @@
       "x": "shelf price checked Dec 27 (Rollback, was $29.00)"
     }
   ],
-  "updated": "2026-12-27"
+  "updated": "2026-12-28"
 }
