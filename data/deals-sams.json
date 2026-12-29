@@ -1,10 +1,10 @@
 {
   "chains": {
     "Sam's Club": {
-      "from": "2026-12-01",
-      "note": "Instant Savings come off automatically at the register — no coupon needed. Membership required. Sam's Club doesn't take manufacturer coupons.",
-      "src": "samsclub.com Instant Savings pages (checked Dec 19–20); Krazy Coupon Lady December book list (Dec 2–29)",
-      "to": "2026-12-29"
+      "from": "2026-12-02",
+      "note": "Instant Savings come off automatically at the register — no coupon needed. Membership required. Sam's Club doesn't take manufacturer coupons. The December book ends today (Dec 29); January book items run Dec 30–Jan 25.",
+      "src": "samsclub.com Instant Savings pages (checked Dec 19–20); Krazy Coupon Lady December book list (Dec 2–29); parade.com January 2027 book preview (Dec 30–Jan 25)",
+      "to": "2027-01-25"
     }
   },
   "items": [
@@ -224,13 +224,6 @@
       "p": "$7.48",
       "s": "Sam's Club",
       "x": "reg. $9.48 · Instant Savings, Dec 2–29"
-    },
-    {
-      "c": "pantry",
-      "n": "Campbell's Cream of Mushroom Soup, 10.5 oz., 8 pk.",
-      "p": "$7.98",
-      "s": "Sam's Club",
-      "x": "reg. $8.98 · Instant Savings, ends Dec 27"
     },
     {
       "c": "deli",
@@ -567,7 +560,56 @@
       "p": "$9.41",
       "s": "Sam's Club",
       "x": "reg. $11.41 · Instant Savings, ends Dec 29"
+    },
+    {
+      "c": "deli",
+      "n": "Member's Mark Loaded Baked Potato Soup, 32 oz., 2 pk.",
+      "p": "$7.96",
+      "s": "Sam's Club",
+      "x": "reg. $8.96 · Instant Savings, January book Dec 30–Jan 25, ends Jan 25"
+    },
+    {
+      "c": "snacks",
+      "n": "IQBar Bites PB&J Protein Bites Variety Pack, 15 ct.",
+      "p": "$8.48",
+      "s": "Sam's Club",
+      "x": "reg. $9.98 · Instant Savings, January book Dec 30–Jan 25, ends Jan 25"
+    },
+    {
+      "c": "pantry",
+      "n": "Catalina Crunch Cinnamon Toast Cereal, 22 oz.",
+      "p": "$8.98",
+      "s": "Sam's Club",
+      "x": "reg. $11.98 · Instant Savings, January book Dec 30–Jan 25"
+    },
+    {
+      "c": "frozen",
+      "n": "Clio Greek Yogurt Bars, Strawberry Vanilla, 12 pk.",
+      "p": "$9.86",
+      "s": "Sam's Club",
+      "x": "reg. $11.86 · Instant Savings, January book Dec 30–Jan 25, ends Jan 25"
+    },
+    {
+      "c": "pantry",
+      "n": "Rao's Homemade Marinara Sauce, 22 oz., 2 pk.",
+      "p": "$8.26",
+      "s": "Sam's Club",
+      "x": "reg. $9.76 · Instant Savings, January book Dec 30–Jan 25"
+    },
+    {
+      "c": "frozen",
+      "n": "Tyson Buffalo-Style Jumbo Chicken Wings, 4 lb.",
+      "p": "$12.97",
+      "s": "Sam's Club",
+      "x": "reg. $14.97 · Instant Savings, January book Dec 30–Jan 25"
+    },
+    {
+      "c": "dairy",
+      "n": "Chobani Flip Low-Fat Greek Yogurt Variety Pack, 4.5 oz., 16 ct.",
+      "p": "$13.46",
+      "s": "Sam's Club",
+      "x": "reg. $16.46 · Instant Savings, January book Dec 30–Jan 25"
     }
   ],
-  "updated": "2026-12-26"
+  "updated": "2026-12-29"
 }

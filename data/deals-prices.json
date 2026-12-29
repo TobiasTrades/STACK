@@ -298,14 +298,6 @@
     },
     {
       "c": "household",
-      "n": "Charmin Ultra Soft Toilet Paper, 12 Mega XL Rolls",
-      "p": "$17.96",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 28 · walmart.com"
-    },
-    {
-      "c": "household",
       "n": "Secret Invisible Solid Antiperspirant Deodorant, Shower Fresh, 2.6 oz",
       "p": "$4.47",
       "r": 1,
@@ -490,14 +482,6 @@
     },
     {
       "c": "household",
-      "n": "Swiffer Sweeper 2-in-1 Dry and Wet Floor Cleaner Starter Kit",
-      "p": "$18.98",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
       "n": "Swiffer Dusters Heavy Duty Refills, Unscented, 11 Count",
       "p": "$14.44",
       "r": 1,
@@ -554,22 +538,6 @@
     },
     {
       "c": "household",
-      "n": "Scott ComfortPlus Toilet Paper 12 Mega Rolls",
-      "p": "$7.47",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $8.47"
-    },
-    {
-      "c": "household",
-      "n": "Charmin Ultra Strong Toilet Paper 12 Mega XL Rolls",
-      "p": "$17.96",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $21.56"
-    },
-    {
-      "c": "household",
       "n": "Swiffer WetJet Spray Mop Starter Kit",
       "p": "$19.94",
       "r": 1,
@@ -578,107 +546,11 @@
     },
     {
       "c": "household",
-      "n": "Secret Outlast Clear Gel Antiperspirant Deodorant, Shower Fresh, 2.6 oz",
-      "p": "$7.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 21 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Secret Fresh Clear Gel Antiperspirant Deodorant, Lavender, 2.6 oz",
-      "p": "$6.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 21 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Secret Outlast Invisible Solid Antiperspirant Deodorant, Completely Clean, 2.6 oz Twin Pack",
-      "p": "$13.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 21 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Old Spice Aluminum Free Deodorant, High Endurance Pure Sport, 3.4 oz",
-      "p": "$4.47",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 21 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Oral-B Glide Ultra Deep Clean Floss Picks, 75 ct",
-      "p": "$4.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 21 · walmart.com · Rollback"
-    },
-    {
-      "c": "household",
-      "n": "Oral-B Glide Mint Floss Picks with Scope, 150 ct",
-      "p": "$6.96",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 21 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Dawn Platinum Plus Liquid Dish Soap, 51.5 oz",
-      "p": "$9.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $11.84"
-    },
-    {
-      "c": "household",
-      "n": "Dawn Ultra Refill Jug Dish Soap, Original, 67 fl oz",
-      "p": "$8.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 21 · walmart.com · Rollback, was $9.94"
-    },
-    {
-      "c": "household",
-      "n": "Charmin Ultra Strong Toilet Paper, 12 Mega XL Rolls",
-      "p": "$17.96",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $21.56"
-    },
-    {
-      "c": "household",
       "n": "Scott 1000 1-Ply Toilet Paper, 12 Rolls",
       "p": "$9.87",
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $10.97"
-    },
-    {
-      "c": "household",
-      "n": "Scott ComfortPlus Toilet Paper, 12 Mega Rolls",
-      "p": "$7.47",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $8.47"
-    },
-    {
-      "c": "household",
-      "n": "Glade Automatic Spray Air Freshener Holder, 1 ct",
-      "p": "$6.27",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 21 · walmart.com · Rollback, was $7.96"
-    },
-    {
-      "c": "household",
-      "n": "Clorox ToiletWand All in One Toilet Cleaning System with 6 Refills",
-      "p": "$12.12",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 21 · walmart.com · Rollback, was $13.48"
     },
     {
       "c": "snacks",
@@ -991,7 +863,95 @@
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Dec 27 (Rollback, was $29.00)"
+    },
+    {
+      "c": "household",
+      "n": "Always Discreet Incontinence Panty Liners, Size 2, Very Light, Long Length, 44 Count",
+      "p": "$5.67",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 29 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Rolaids Original Strength Antacid, 30 Chewable Tablets, Mint",
+      "p": "$2.73",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 29 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Ultra Soft Toilet Paper, 12 Mega XL Rolls",
+      "p": "$17.96",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 29 · walmart.com · Rollback, was $21.56"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Ultra Strong Toilet Paper, 12 Mega XL Rolls",
+      "p": "$17.96",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 29 · walmart.com · Rollback, was $21.56"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Platinum Plus Liquid Dish Soap, 51.5 oz",
+      "p": "$9.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 29 · walmart.com · Rollback, was $11.84"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Ultra Dish Soap Refill, Original, 67 fl oz",
+      "p": "$8.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 29 · walmart.com · Rollback, was $9.94"
+    },
+    {
+      "c": "household",
+      "n": "Swiffer Sweeper 2-in-1 Dry and Wet Floor Cleaner Starter Kit",
+      "p": "$14.98",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 29 · walmart.com · Rollback, was $18.73"
+    },
+    {
+      "c": "household",
+      "n": "Luvs Platinum Protection Diapers, Size 5, 72 Count",
+      "p": "$16.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 29 · walmart.com · Rollback, was $18.97"
+    },
+    {
+      "c": "household",
+      "n": "Kleenex Ultra Soft Facial Tissues, 4 Cube Boxes",
+      "p": "$5.88",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 29 · walmart.com · Rollback, was $6.98"
+    },
+    {
+      "c": "household",
+      "n": "Scott ComfortPlus Toilet Paper, 12 Mega Rolls",
+      "p": "$7.47",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 29 · walmart.com · Rollback, was $8.47"
+    },
+    {
+      "c": "household",
+      "n": "Clorox ToiletWand System, Caddy and 6 Refills",
+      "p": "$12.12",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 29 · walmart.com · Rollback, was $13.48"
     }
   ],
-  "updated": "2026-12-28"
+  "updated": "2026-12-29"
 }
