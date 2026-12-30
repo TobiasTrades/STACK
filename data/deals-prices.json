@@ -2,6 +2,102 @@
   "items": [
     {
       "c": "household",
+      "n": "Charmin Ultra Soft Toilet Paper, 12 Mega XL Rolls",
+      "p": "$17.96",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 30 · walmart.com (Rollback)"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Paper Towels Select-A-Size, 10 Triple Rolls",
+      "p": "$26.12",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 30 · walmart.com (Rollback)"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Platinum Plus Liquid Dish Soap, 51.5 oz",
+      "p": "$9.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 30 · walmart.com (Rollback)"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Ultra Dish Soap Refill, Original, 67 fl oz",
+      "p": "$8.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 30 · walmart.com (Rollback)"
+    },
+    {
+      "c": "household",
+      "n": "Scott ComfortPlus Toilet Paper, 12 Mega Rolls",
+      "p": "$7.47",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 30 · walmart.com (Rollback)"
+    },
+    {
+      "c": "household",
+      "n": "Hefty Ultra Strong 13 Gallon Trash Bags, 40 ct",
+      "p": "$9.48",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 30 · walmart.com (Rollback)"
+    },
+    {
+      "c": "household",
+      "n": "Swiffer Hair Magnet Heavy Duty Dry Sweeping Cloth Refills, 32 ct",
+      "p": "$12.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 30 · walmart.com (Rollback)"
+    },
+    {
+      "c": "household",
+      "n": "Clorox ToiletWand All in One Toilet Cleaning System",
+      "p": "$12.12",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 30 · walmart.com (Rollback)"
+    },
+    {
+      "c": "household",
+      "n": "Glade Plugins Scented Oil Refills, 0.67 oz, 5 ct",
+      "p": "$11.98",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 30 · walmart.com (Rollback)"
+    },
+    {
+      "c": "household",
+      "n": "Woolite Delicates Liquid Laundry Detergent, 16 fl oz",
+      "p": "$9.99",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 30 · walmart.com (Rollback)"
+    },
+    {
+      "c": "household",
+      "n": "Equate Flushable Cleansing Cloths, 240 ct",
+      "p": "$6.50",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 30 · walmart.com (Rollback)"
+    },
+    {
+      "c": "household",
+      "n": "CLR 2X Calcium Lime and Rust Remover, 28 oz",
+      "p": "$9.55",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 30 · walmart.com (Rollback)"
+    },
+    {
+      "c": "household",
       "n": "Tide Laundry Detergent Liquid with Ultra Oxi Boost, 30 fl oz, 21 Loads",
       "p": "$4.97",
       "r": 1,
@@ -538,158 +634,6 @@
     },
     {
       "c": "household",
-      "n": "Swiffer WetJet Spray Mop Starter Kit",
-      "p": "$19.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $24.94"
-    },
-    {
-      "c": "household",
-      "n": "Scott 1000 1-Ply Toilet Paper, 12 Rolls",
-      "p": "$9.87",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $10.97"
-    },
-    {
-      "c": "snacks",
-      "n": "Kellogg's Frosted Mini-Wheats Original Breakfast Cereal, Mega Size, 32 oz",
-      "p": "$5.74",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $6.84"
-    },
-    {
-      "c": "bakery",
-      "n": "Pillsbury Cinnamon Rolls with Original Icing, 24.8 oz 2 Pack",
-      "p": "$4.68",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $5.22"
-    },
-    {
-      "c": "snacks",
-      "n": "Lay's Dill Pickle Potato Chips, 7.75 oz Bag",
-      "p": "$2.50",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $2.97"
-    },
-    {
-      "c": "snacks",
-      "n": "Lay's Sour Cream & Onion Potato Chips, 7.75 oz Bag",
-      "p": "$2.50",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $2.97"
-    },
-    {
-      "c": "snacks",
-      "n": "Lay's Cheddar & Sour Cream Potato Chips, 7.75 oz Bag",
-      "p": "$2.50",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $2.97"
-    },
-    {
-      "c": "bakery",
-      "n": "King's Hawaiian Original Hawaiian Sweet Dinner Rolls, 24 Count, 24 oz",
-      "p": "$6.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $7.98"
-    },
-    {
-      "c": "frozen",
-      "n": "Tyson Any'tizers Buffalo Style Hot Wings, 22 oz (Frozen)",
-      "p": "$7.84",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $8.72"
-    },
-    {
-      "c": "frozen",
-      "n": "Jimmy Dean Biscuit Rollups Sausage, Egg & Cheese, 12.8 oz, 8 Count",
-      "p": "$6.77",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $7.54"
-    },
-    {
-      "c": "household",
-      "n": "Hefty Ultra Strong 13 Gallon Tall Kitchen Trash Bags, Fabuloso Lavender, 40 Bags",
-      "p": "$9.48",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $11.12"
-    },
-    {
-      "c": "household",
-      "n": "Puffs Plus Lotion Facial Tissue, 4 Cube Boxes, 72 ct each",
-      "p": "$5.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $6.98"
-    },
-    {
-      "c": "household",
-      "n": "Kleenex Ultra Soft 3-Ply Facial Tissues, 4 Cube Boxes (240 Total)",
-      "p": "$5.88",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $6.98"
-    },
-    {
-      "c": "household",
-      "n": "Dawn Ultra Dish Soap Refill Jug, Original, 67 fl oz",
-      "p": "$8.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $9.94"
-    },
-    {
-      "c": "household",
-      "n": "Dawn EZ-Squeeze Ultra Dish Soap, Original, 22 fl oz",
-      "p": "$3.54",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $3.94"
-    },
-    {
-      "c": "household",
-      "n": "Windex Fast Shine Foam Glass Cleaner, Grapefruit, 19 oz",
-      "p": "$3.12",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $3.64"
-    },
-    {
-      "c": "household",
-      "n": "Clorox ToiletWand Toilet Cleaning System with 6 Refills",
-      "p": "$12.12",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $13.48"
-    },
-    {
-      "c": "household",
-      "n": "Energizer MAX AA Batteries, 24 Pack",
-      "p": "$17.96",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $19.98"
-    },
-    {
-      "c": "household",
-      "n": "Swiffer Heavy Duty Dry Sweeping Cloth Refills, 32 ct",
-      "p": "$12.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 22 · walmart.com · Rollback, was $14.94"
-    },
-    {
-      "c": "household",
       "n": "Kleenex Ultra Soft 3-Ply Cube Box Facial Tissues, 4 Pack (240 Total)",
       "p": "$5.88",
       "r": 1,
@@ -818,14 +762,6 @@
     },
     {
       "c": "household",
-      "n": "Bounty Paper Towels Select-A-Size, 10 Triple Rolls",
-      "p": "$26.12",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 26 (Rollback, was $29.00)"
-    },
-    {
-      "c": "household",
       "n": "Downy Liquid Fabric Softener and Conditioner, April Fresh Scent, 44 fl oz, 60 Loads",
       "p": "$4.97",
       "r": 1,
@@ -882,35 +818,11 @@
     },
     {
       "c": "household",
-      "n": "Charmin Ultra Soft Toilet Paper, 12 Mega XL Rolls",
-      "p": "$17.96",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 29 · walmart.com · Rollback, was $21.56"
-    },
-    {
-      "c": "household",
       "n": "Charmin Ultra Strong Toilet Paper, 12 Mega XL Rolls",
       "p": "$17.96",
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Dec 29 · walmart.com · Rollback, was $21.56"
-    },
-    {
-      "c": "household",
-      "n": "Dawn Platinum Plus Liquid Dish Soap, 51.5 oz",
-      "p": "$9.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 29 · walmart.com · Rollback, was $11.84"
-    },
-    {
-      "c": "household",
-      "n": "Dawn Ultra Dish Soap Refill, Original, 67 fl oz",
-      "p": "$8.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 29 · walmart.com · Rollback, was $9.94"
     },
     {
       "c": "household",
@@ -938,14 +850,6 @@
     },
     {
       "c": "household",
-      "n": "Scott ComfortPlus Toilet Paper, 12 Mega Rolls",
-      "p": "$7.47",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 29 · walmart.com · Rollback, was $8.47"
-    },
-    {
-      "c": "household",
       "n": "Clorox ToiletWand System, Caddy and 6 Refills",
       "p": "$12.12",
       "r": 1,
@@ -953,5 +857,5 @@
       "x": "shelf price checked Dec 29 · walmart.com · Rollback, was $13.48"
     }
   ],
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }

@@ -910,24 +910,6 @@
       "v": "$0.50 off"
     },
     {
-      "b": "Tide",
-      "c": "household",
-      "exp": "",
-      "n": "Tide PODS 102–112 ct or Power PODS 57–63 ct",
-      "t": "Printable · LOZO",
-      "u": "https://lozo.com/print-coupon/get-now/715087",
-      "v": "$3 off"
-    },
-    {
-      "b": "Gain",
-      "c": "household",
-      "exp": "",
-      "n": "Gain Flings 102 or 112 ct or Gain Powder 154 oz",
-      "t": "Printable · LOZO",
-      "u": "https://lozo.com/print-coupon/get-now/715089",
-      "v": "$3 off"
-    },
-    {
       "b": "Crest",
       "c": "household",
       "exp": "",
@@ -2906,8 +2888,62 @@
       "t": "Digital · P&G brandSAVER",
       "u": "https://pgbrandsaver.com/coupons",
       "v": "$1 off"
+    },
+    {
+      "b": "Scott Towels",
+      "c": "household",
+      "exp": "",
+      "n": "Scott Towels 6 count or larger",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/household-coupons",
+      "v": "$0.50 off"
+    },
+    {
+      "b": "Scott",
+      "c": "household",
+      "exp": "",
+      "n": "Scott Bath Tissue 6 pack or larger",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/household-coupons",
+      "v": "$1 off"
+    },
+    {
+      "b": "Shea Moisture",
+      "c": "household",
+      "exp": "",
+      "n": "Two Shea Moisture hair products (excl. single-use packettes, trial and travel sizes)",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/household-coupons",
+      "v": "$5 off 2"
+    },
+    {
+      "b": "OGX",
+      "c": "household",
+      "exp": "",
+      "n": "Two OGX Bond Repair, Hair Spray, Volumizing Spray or Gel products (excl. trial/travel)",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/household-coupons",
+      "v": "$6 off 2"
+    },
+    {
+      "b": "Cottonelle",
+      "c": "household",
+      "exp": "",
+      "n": "Cottonelle Toilet Paper 4 Mega Roll pack or larger",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/household-coupons",
+      "v": "$1 off"
+    },
+    {
+      "b": "Rejuvenate",
+      "c": "household",
+      "exp": "",
+      "n": "Rejuvenate All Floors Cleaner",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/all-coupons",
+      "v": "$3.25 off"
     }
   ],
   "note": "Manufacturer coupons from free sites. Digital P&G coupons: clip at pgbrandsaver.com. Newspaper coupons: Sunday paper. Printable: print from the linked page (expiration is printed on the coupon). Expired coupons hide automatically.",
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }
