@@ -2942,8 +2942,62 @@
       "t": "Printable · LOZO",
       "u": "https://lozo.com/grocery-coupons/all-coupons",
       "v": "$3.25 off"
+    },
+    {
+      "b": "Liquid-Plumr",
+      "c": "household",
+      "exp": "",
+      "n": "Any one Liquid-Plumr product",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/drain-cleaner-coupons",
+      "v": "$0.75 off"
+    },
+    {
+      "b": "Lysol",
+      "c": "household",
+      "exp": "",
+      "n": "Any one Lysol Toilet Bowl Cleaner product",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/toilet-cleaner-coupons",
+      "v": "$0.50 off"
+    },
+    {
+      "b": "Clorox",
+      "c": "household",
+      "exp": "",
+      "n": "Clorox Disinfecting Wipes 35 ct+, any two",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/clorox-coupons",
+      "v": "$0.75 off 2"
+    },
+    {
+      "b": "Clorox Fabric Sanitizer",
+      "c": "household",
+      "exp": "",
+      "n": "Clorox Fabric Sanitizer products, any two",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/clorox-coupons",
+      "v": "$0.75 off 2"
+    },
+    {
+      "b": "Clorox Scentiva",
+      "c": "household",
+      "exp": "",
+      "n": "Clorox Scentiva products, any two",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/cleaning-wipes-coupons",
+      "v": "$0.75 off 2"
+    },
+    {
+      "b": "Clorox",
+      "c": "household",
+      "exp": "",
+      "n": "Clorox cleaning or laundry products, any two",
+      "t": "Printable · LOZO",
+      "u": "https://lozo.com/grocery-coupons/toilet-cleaner-coupons",
+      "v": "$0.75 off 2"
     }
   ],
   "note": "Manufacturer coupons from free sites. Digital P&G coupons: clip at pgbrandsaver.com. Newspaper coupons: Sunday paper. Printable: print from the linked page (expiration is printed on the coupon). Expired coupons hide automatically.",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
 }

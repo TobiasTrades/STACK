@@ -25,20 +25,13 @@
       "to": "2027-01-05"
     },
     "Walmart": {
-      "from": "2026-12-30",
+      "from": "2026-12-31",
       "note": "Walmart doesn't publish a weekly ad. These are rollbacks its store pages (Hastings #2620, Plainwell #2061) and walmart.com showed on the date checked (each item says when); prices change without notice.",
       "src": "walmart.com store pages",
       "to": ""
     }
   },
   "items": [
-    {
-      "c": "household",
-      "n": "Bounty Paper Towels Select-A-Size White, 10 Triple Rolls, 123 Sheets Per Roll",
-      "p": "$26.12",
-      "s": "Walmart",
-      "x": "Rollback, was $29.00 · online Dec 30"
-    },
     {
       "c": "household",
       "n": "Charmin Ultra Soft Toilet Paper, 12 Mega XL Rolls",
@@ -52,13 +45,6 @@
       "p": "$4.72",
       "s": "Walmart",
       "x": "Rollback, was $11.44 · online Dec 30"
-    },
-    {
-      "c": "snacks",
-      "n": "Doritos Nacho Cheese Tortilla Chips, Party Size, 14.5 oz",
-      "p": "$4.94",
-      "s": "Walmart",
-      "x": "Rollback, was $5.94 · online Dec 30"
     },
     {
       "c": "produce",
@@ -90,38 +76,10 @@
     },
     {
       "c": "household",
-      "n": "Clorox ToiletWand All in One Toilet Cleaning System with 6 Refills",
-      "p": "$12.12",
-      "s": "Walmart",
-      "x": "Rollback, was $13.48 · online Dec 30"
-    },
-    {
-      "c": "household",
-      "n": "Hefty Ultra Strong 13 Gallon Tall Kitchen Trash Bags, Fabuloso Lavender, 40 Bags",
-      "p": "$9.48",
-      "s": "Walmart",
-      "x": "Rollback, was $11.12 · online Dec 30"
-    },
-    {
-      "c": "household",
-      "n": "Great Value Low Streaking Wet Mopping Cloths, 12 Count",
-      "p": "$3.97",
-      "s": "Walmart",
-      "x": "Rollback, was $5.44 · online Dec 30"
-    },
-    {
-      "c": "household",
       "n": "Glade Plugins Scented Oil Refills, Eucalyptus & Lavender, 0.67 oz, 5 Count",
       "p": "$11.98",
       "s": "Walmart",
       "x": "Rollback, was $21.91 · online Dec 30"
-    },
-    {
-      "c": "household",
-      "n": "Scott ComfortPlus Toilet Paper, 12 Mega Rolls",
-      "p": "$7.47",
-      "s": "Walmart",
-      "x": "Rollback, was $8.47 · online Dec 30"
     },
     {
       "c": "household",
@@ -143,13 +101,6 @@
       "p": "$8.94",
       "s": "Walmart",
       "x": "Rollback, was $9.94 · online Dec 30"
-    },
-    {
-      "c": "household",
-      "n": "Great Value All Purpose Cleaner with Bleach, Fresh Scent, 32 fl oz",
-      "p": "$3.12",
-      "s": "Walmart",
-      "x": "Rollback, was $3.54 · online Dec 30"
     },
     {
       "c": "household",
@@ -286,27 +237,6 @@
     },
     {
       "c": "household",
-      "n": "Charmin Ultra Strong Toilet Paper, 12 Mega XL Rolls",
-      "p": "$17.96",
-      "s": "Walmart",
-      "x": "Rollback, was $21.56 · online Dec 29"
-    },
-    {
-      "c": "household",
-      "n": "Kleenex Ultra Soft 3-Ply Cube Box Facial Tissues, 4 Pack (240 Total Tissues)",
-      "p": "$5.88",
-      "s": "Walmart",
-      "x": "Rollback, was $6.98 · online Dec 29"
-    },
-    {
-      "c": "household",
-      "n": "Kleenex Lotion with Coconut Oil 3-Ply Cube Box Facial Tissues, 4 Pack (240 Total Tissues)",
-      "p": "$5.88",
-      "s": "Walmart",
-      "x": "Rollback, was $6.58 · online Dec 29"
-    },
-    {
-      "c": "household",
       "n": "Rascals Premium Sensitive Alcohol Free Baby Wipes, 648 Count",
       "p": "$14.37",
       "s": "Walmart",
@@ -334,53 +264,11 @@
       "x": "Rollback, was $15.18 · online Dec 29"
     },
     {
-      "c": "snacks",
-      "n": "Chomps Grass-Fed Original Beef Jerky Sticks, 8 Count",
-      "p": "$16.44",
-      "s": "Walmart",
-      "x": "Rollback, was $18.27 · online Dec 29"
-    },
-    {
-      "c": "snacks",
-      "n": "Doritos Nacho Cheese Tortilla Chips, Party Size, 14.5 oz Bag",
-      "p": "$4.94",
-      "s": "Walmart",
-      "x": "Rollback, was $5.94 · online Dec 29"
-    },
-    {
       "c": "household",
       "n": "Great Value Disposable Paper Plates, 6.8 in, 50 Count",
       "p": "$2.97",
       "s": "Walmart",
       "x": "Rollback, was $3.32 · online Dec 29"
-    },
-    {
-      "c": "household",
-      "n": "Great Value Strong Flex Tall Kitchen Drawstring Garbage Bags, Lavender Fields, 13 Gallon, 80 Count",
-      "p": "$10.47",
-      "s": "Walmart",
-      "x": "Rollback, was $11.78 · online Dec 29"
-    },
-    {
-      "c": "household",
-      "n": "Glade Automatic Spray Air Freshener Holder, Unscented, 1 Count",
-      "p": "$6.27",
-      "s": "Walmart",
-      "x": "Rollback, was $7.96 · online Dec 29"
-    },
-    {
-      "c": "household",
-      "n": "Great Value Freezer Guard Slider Zipper Freezer Bags, 1 Gallon, 20 Count",
-      "p": "$2.88",
-      "s": "Walmart",
-      "x": "Rollback, was $3.22 · online Dec 29"
-    },
-    {
-      "c": "household",
-      "n": "Clorox ToiletWand All in One Toilet Cleaning System, Caddy and 6 Refills",
-      "p": "$12.12",
-      "s": "Walmart",
-      "x": "Rollback, was $13.48 · online Dec 29"
     },
     {
       "c": "household",
@@ -439,20 +327,6 @@
       "x": "Rollback, was $19.75 · online Dec 29"
     },
     {
-      "c": "snacks",
-      "n": "Chomps Original Turkey Sticks 1.15 oz, 8 Count",
-      "p": "$16.44",
-      "s": "Walmart",
-      "x": "Rollback, was $18.27 · online Dec 29"
-    },
-    {
-      "c": "snacks",
-      "n": "Chomps Grass-Fed Jalapeño Beef Jerky Sticks, 8 Count",
-      "p": "$16.44",
-      "s": "Walmart",
-      "x": "Rollback, was $18.27 · online Dec 29"
-    },
-    {
       "c": "dairy",
       "n": "Oikos Pro 23g Protein Strawberry Banana Dairy Drink, 7 fl oz, 8 Count",
       "p": "$15.12",
@@ -486,13 +360,6 @@
       "p": "$12.97",
       "s": "Walmart",
       "x": "Rollback, was $14.97 · online Dec 29"
-    },
-    {
-      "c": "pantry",
-      "n": "Kellogg's Frosted Mini-Wheats Original Cereal, Mega Size, 32 oz",
-      "p": "$5.74",
-      "s": "Walmart",
-      "x": "Rollback, was $6.84 · online Dec 29"
     },
     {
       "c": "meat",
@@ -678,13 +545,6 @@
     },
     {
       "c": "drinks",
-      "n": "Mountain Dew Citrus Soda, 12 fl oz 24 Pack Cans",
-      "p": "$12.57",
-      "s": "Walmart",
-      "x": "Rollback, was $14.47 · online Dec 28"
-    },
-    {
-      "c": "drinks",
       "n": "Pepsi Cola, 12 fl oz, 24 Count",
       "p": "$12.57",
       "s": "Walmart",
@@ -703,13 +563,6 @@
       "p": "$2.48",
       "s": "Walmart",
       "x": "Rollback, was $2.78 · online Dec 28"
-    },
-    {
-      "c": "snacks",
-      "n": "Premium Original Saltine Crackers, 16 oz",
-      "p": "$2.94",
-      "s": "Walmart",
-      "x": "Rollback, was $3.68 · online Dec 28"
     },
     {
       "c": "bakery",
@@ -731,20 +584,6 @@
       "p": "$2.08",
       "s": "Walmart",
       "x": "Rollback, was $2.58 · online Dec 28"
-    },
-    {
-      "c": "pantry",
-      "n": "Great Value Evaporated Milk, 12 fl oz",
-      "p": "$1.00",
-      "s": "Walmart",
-      "x": "Rollback, was $1.22 · online Dec 28"
-    },
-    {
-      "c": "pantry",
-      "n": "Great Value Sweetened Condensed Milk, 14 oz",
-      "p": "$1.97",
-      "s": "Walmart",
-      "x": "Rollback, was $2.47 · online Dec 28"
     },
     {
       "c": "drinks",
@@ -901,167 +740,6 @@
       "x": "was $4.92 · online Dec 25"
     },
     {
-      "c": "drinks",
-      "n": "Coca-Cola Soda Pop Bottle, 2 Liters",
-      "p": "$1.97",
-      "s": "Walmart",
-      "x": "Rollback, was $2.97 · online Dec 23"
-    },
-    {
-      "c": "produce",
-      "n": "Fresh Lime, Each",
-      "p": "$0.20",
-      "s": "Walmart",
-      "x": "was $0.25 · online Dec 23"
-    },
-    {
-      "c": "household",
-      "n": "Charmin Toilet Paper Ultra Strong, 12 Mega XL Rolls, 2-ply",
-      "p": "$17.96",
-      "s": "Walmart",
-      "x": "Rollback, was $21.56 · online Dec 23"
-    },
-    {
-      "c": "household",
-      "n": "Great Value Adjustable Solid Gel Cone Air Freshener, Summer Peach, 7 oz",
-      "p": "$0.98",
-      "s": "Walmart",
-      "x": "was $4.25 · online Dec 23"
-    },
-    {
-      "c": "household",
-      "n": "Great Value Low Splash Bleach, Lavender Scent, 43 fl oz, 6 pack",
-      "p": "$17.93",
-      "s": "Walmart",
-      "x": "was $20.22 · online Dec 23"
-    },
-    {
-      "c": "household",
-      "n": "Liquid-Plumr Pro-Strength Drain Cleaning Clog Remover, Full Clog Destroyer, 32 oz",
-      "p": "$4.57",
-      "s": "Walmart",
-      "x": "was $11.73 · online Dec 23"
-    },
-    {
-      "c": "household",
-      "n": "Energizer MAX AAA Batteries, 16 Pack",
-      "p": "$10.00",
-      "s": "Walmart",
-      "x": "was $12.00 · online Dec 23"
-    },
-    {
-      "c": "household",
-      "n": "Great Value Disposable Plastic Cups, Clear, 2 oz, 50 Count, 4 pack",
-      "p": "$15.01",
-      "s": "Walmart",
-      "x": "was $16.68 · online Dec 23"
-    },
-    {
-      "c": "household",
-      "n": "Spectracide Bug Stop Home Barrier, Indoor Plus Outdoor Insect Control, 1 Gal.",
-      "p": "$6.96",
-      "s": "Walmart",
-      "x": "was $7.99 · online Dec 23"
-    },
-    {
-      "c": "drinks",
-      "n": "Folgers Classic Roast Ground Coffee, Medium Roast, 40.3 oz Canister",
-      "p": "$19.50",
-      "s": "Walmart",
-      "x": "was $19.96 · online Dec 23"
-    },
-    {
-      "c": "snacks",
-      "n": "Lay's Barbecue Flavored Potato Chips, 7.75 oz Bag",
-      "p": "$2.50",
-      "s": "Walmart",
-      "x": "Rollback, was $2.97 · online Dec 23"
-    },
-    {
-      "c": "pantry",
-      "n": "Honey Nut Cheerios Breakfast Cereal, 10.8 oz",
-      "p": "$2.97",
-      "s": "Walmart",
-      "x": "Rollback, was $3.47 · online Dec 23"
-    },
-    {
-      "c": "snacks",
-      "n": "Chomps Grass-Fed Original Beef Jerky Meat Snack, 8 Count",
-      "p": "$16.44",
-      "s": "Walmart",
-      "x": "Rollback, was $18.27 · online Dec 23"
-    },
-    {
-      "c": "snacks",
-      "n": "Ruffles Original Potato Chips, Party Size, 13 oz Bag",
-      "p": "$4.94",
-      "s": "Walmart",
-      "x": "Rollback, was $5.94 · online Dec 23"
-    },
-    {
-      "c": "drinks",
-      "n": "Mountain Dew Citrus Soda, 12 fl oz, 24 Pack Cans",
-      "p": "$12.57",
-      "s": "Walmart",
-      "x": "Rollback, was $14.47 · online Dec 23"
-    },
-    {
-      "c": "pantry",
-      "n": "Great Value Sweetened Condensed Milk, 14 oz, 6 pack",
-      "p": "$11.82",
-      "s": "Walmart",
-      "x": "Rollback, was $14.82 · online Dec 23"
-    },
-    {
-      "c": "snacks",
-      "n": "Doritos Nacho Cheese Tortilla Chips, 9.25 oz Bag",
-      "p": "$3.97",
-      "s": "Walmart",
-      "x": "Rollback, was $4.48 · online Dec 23"
-    },
-    {
-      "c": "drinks",
-      "n": "Capri Sun Juice Drink Blend Variety Pack, 30 Count",
-      "p": "$9.50",
-      "s": "Walmart",
-      "x": "was $9.67 · online Dec 23"
-    },
-    {
-      "c": "pantry",
-      "n": "Kellogg's Froot Loops Cereal, Mega Size, 24.7 oz",
-      "p": "$5.74",
-      "s": "Walmart",
-      "x": "Rollback, was $6.84 · online Dec 23"
-    },
-    {
-      "c": "drinks",
-      "n": "Starbucks Pike Place Roast K-Cup Coffee Pods, 22 Count",
-      "p": "$16.97",
-      "s": "Walmart",
-      "x": "Rollback · online Dec 23"
-    },
-    {
-      "c": "pantry",
-      "n": "Great Value Evaporated Milk, 12 fl oz, 4 pack",
-      "p": "$4.00",
-      "s": "Walmart",
-      "x": "Rollback · online Dec 23"
-    },
-    {
-      "c": "drinks",
-      "n": "Green Mountain Caramel Vanilla Cream Light Roast K-Cup Pods, 24 Count",
-      "p": "$13.97",
-      "s": "Walmart",
-      "x": "Rollback, was $15.74 · online Dec 23"
-    },
-    {
-      "c": "snacks",
-      "n": "On The Border Café Style Tortilla Chips 16.5 oz, 2 pack",
-      "p": "$7.00",
-      "s": "Walmart",
-      "x": "was $7.48 · online Dec 23"
-    },
-    {
       "c": "produce",
       "n": "Fresh Roma Tomato, Each",
       "p": "$0.22",
@@ -1077,38 +755,10 @@
     },
     {
       "c": "household",
-      "n": "Glade Automatic Spray Air Freshener Starter Kit, Cashmere Woods, 1 Holder + 1 Refill",
-      "p": "$11.98",
-      "s": "Walmart",
-      "x": "Rollback, was $18.90 · online Dec 24"
-    },
-    {
-      "c": "household",
       "n": "Swiffer WetJet Spray Mop Starter Kit, 1 Mop + 1 Floor Cleaner & 5 Pads",
       "p": "$19.94",
       "s": "Walmart",
       "x": "Rollback, was $24.94 · online Dec 24"
-    },
-    {
-      "c": "household",
-      "n": "Rejuvenate PowerMax Multi-Surface Floor Cleaner, Bamboo & Eucalyptus, 30 fl oz Cartridge",
-      "p": "$4.44",
-      "s": "Walmart",
-      "x": "Rollback, was $4.94 · online Dec 24"
-    },
-    {
-      "c": "household",
-      "n": "Rejuvenate PowerMax Multi-Surface Floor Cleaner Refill, Citrus & Cedarwood, 64 fl oz",
-      "p": "$7.97",
-      "s": "Walmart",
-      "x": "Rollback, was $8.98 · online Dec 24"
-    },
-    {
-      "c": "household",
-      "n": "Finish Power Dishwasher Pods, Deep Clean, 84 Tabs",
-      "p": "$17.94",
-      "s": "Walmart",
-      "x": "Rollback, was $19.94 · online Dec 24"
     },
     {
       "c": "household",
@@ -1123,13 +773,6 @@
       "p": "$3.12",
       "s": "Walmart",
       "x": "Rollback, was $3.64 · online Dec 24"
-    },
-    {
-      "c": "household",
-      "n": "Weiman Cook Top Scrubbing Pads 2-in-1, 3 Count",
-      "p": "$4.44",
-      "s": "Walmart",
-      "x": "Rollback, was $4.97 · online Dec 24"
     },
     {
       "c": "pantry",
@@ -1224,45 +867,10 @@
     },
     {
       "c": "household",
-      "n": "Bounty Paper Towels Select-A-Size White, 10 Triple Rolls",
-      "p": "$26.12",
-      "s": "Walmart",
-      "x": "Rollback, was $29.00 · online Dec 26"
-    },
-    {
-      "c": "household",
-      "n": "Pine-Sol Multi-Surface Cleaner, Original, 80 fl oz",
-      "p": "$11.84",
-      "s": "Walmart",
-      "x": "Rollback, was $13.62 · online Dec 26"
-    },
-    {
-      "c": "household",
-      "n": "Glade Automatic Spray Air Freshener Starter Kit, Clean Linen, 1 Holder + 1 Refill, 6.2 oz",
-      "p": "$11.98",
-      "s": "Walmart",
-      "x": "Rollback, was $14.97 · online Dec 26"
-    },
-    {
-      "c": "household",
-      "n": "Great Value Fresh Seal Square Snack Bags, 100 Count",
-      "p": "$1.98",
-      "s": "Walmart",
-      "x": "Rollback, was $2.28 · online Dec 26"
-    },
-    {
-      "c": "household",
       "n": "Kandoo Kids Sensitive Flushable Wet Wipes, 240 Wipes",
       "p": "$7.96",
       "s": "Walmart",
       "x": "Rollback, was $8.98 · online Dec 26"
-    },
-    {
-      "c": "household",
-      "n": "Suavitel Complete Liquid Fabric Softener, Morning Sun, 46 fl oz",
-      "p": "$3.98",
-      "s": "Walmart",
-      "x": "Rollback, was $4.47 · online Dec 26"
     },
     {
       "c": "household",
@@ -1284,13 +892,6 @@
       "p": "$5.88",
       "s": "Walmart",
       "x": "Rollback, was $6.58 · online Dec 26"
-    },
-    {
-      "c": "household",
-      "n": "Great Value All Purpose Cleaner, Lemon Scent, 32 fl oz",
-      "p": "$3.12",
-      "s": "Walmart",
-      "x": "Rollback, was $3.54 · online Dec 26"
     },
     {
       "c": "household",
@@ -2556,7 +2157,574 @@
       "p": "2 for $7",
       "s": "Family Fare",
       "x": "Dec 27–Jan 2"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Paper Towels Select-A-Size White, 10 Triple Rolls, 123 Sheets Per Roll",
+      "p": "$26.12",
+      "s": "Walmart",
+      "x": "Rollback, was $29.00 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Kleenex Ultra Soft 3-Ply Cube Box Facial Tissues, 4 Pack (240 Total Tissues)",
+      "p": "$5.88",
+      "s": "Walmart",
+      "x": "Rollback, was $6.98 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Great Value All Purpose Cleaner with Bleach, Fresh Scent, 32 fl oz",
+      "p": "$3.12",
+      "s": "Walmart",
+      "x": "Rollback, was $3.54 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Finish Power Dishwasher Pods, Deep Clean, 84 Tabs",
+      "p": "$17.94",
+      "s": "Walmart",
+      "x": "Rollback, was $19.94 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Pine-Sol Multi-Surface Cleaner, Original, 80 fl oz",
+      "p": "$11.84",
+      "s": "Walmart",
+      "x": "Rollback, was $13.62 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Great Value Fresh Seal Square Snack Bags, 100 Count",
+      "p": "$1.98",
+      "s": "Walmart",
+      "x": "Rollback, was $2.28 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Kleenex Lotion with Coconut Oil 3-Ply Cube Box Facial Tissues, 4 Pack (240 Total Tissues)",
+      "p": "$5.88",
+      "s": "Walmart",
+      "x": "Rollback, was $6.58 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Suavitel Complete Liquid Fabric Softener, Morning Sun Scent, 46 fl oz",
+      "p": "$3.98",
+      "s": "Walmart",
+      "x": "Rollback, was $4.47 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Rejuvenate PowerMax Multi-Surface Floor Cleaner Bamboo & Eucalyptus, 30 fl oz Cartridge",
+      "p": "$4.44",
+      "s": "Walmart",
+      "x": "Rollback, was $4.94 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Kandoo Kids Sensitive Flushable Cleansing Wet Wipes, Fragrance Free, 240 Wipes",
+      "p": "$7.96",
+      "s": "Walmart",
+      "x": "Rollback, was $8.98 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Weiman Cook Top Scrubbing Pads 2-in-1, 3 Count",
+      "p": "$4.44",
+      "s": "Walmart",
+      "x": "Rollback, was $4.97 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Glade Automatic Spray Air Freshener Starter Kit, Ocean Aqua Waves, 1 Holder + 1 Refill",
+      "p": "$11.98",
+      "s": "Walmart",
+      "x": "Rollback, was $18.50 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Finish Quantum Dishwasher Pods, Advanced Clean, 70 Count",
+      "p": "$17.94",
+      "s": "Walmart",
+      "x": "Rollback, was $35.97 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Ultra Soft Toilet Paper 12 Super Mega Rolls, 396 Sheets Per Roll",
+      "p": "$17.96",
+      "s": "Walmart",
+      "x": "Rollback, was $21.56 · online Dec 31 · out of stock"
+    },
+    {
+      "c": "household",
+      "n": "Kleenex Lotion, 4 Flat Boxes, 80 Tissues per Box, 3-Ply (320 Total)",
+      "p": "$5.88",
+      "s": "Walmart",
+      "x": "Rollback, was $6.58 · online Dec 31 · out of stock"
+    },
+    {
+      "c": "household",
+      "n": "Great Value All Purpose Cleaner, Lemon Scent, 32 fl oz",
+      "p": "$3.12",
+      "s": "Walmart",
+      "x": "Rollback, was $3.54 · online Dec 31 · out of stock"
+    },
+    {
+      "c": "household",
+      "n": "Great Value Freezer Guard Slider Zipper Freezer Bags, 1 Gallon, 20 Count",
+      "p": "$2.88",
+      "s": "Walmart",
+      "x": "Rollback, was $3.22 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Clorox ToiletWand All in One Toilet Cleaning System, Caddy and 6 Refills",
+      "p": "$12.12",
+      "s": "Walmart",
+      "x": "Rollback, was $13.48 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Glade Automatic Spray Air Freshener Holder, Unscented, 1 Count",
+      "p": "$6.27",
+      "s": "Walmart",
+      "x": "Rollback, was $7.96 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Great Value Strong Flex Tall Kitchen Drawstring Trash Bags, Lavender Fields, 13 Gallon, 80 Count",
+      "p": "$10.47",
+      "s": "Walmart",
+      "x": "Rollback, was $11.78 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Vanity Fair Everyday 2-Ply White Napkins, 300 Count",
+      "p": "$7.56",
+      "s": "Walmart",
+      "x": "Rollback, was $8.44 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Hefty Ultra Strong 13 Gallon Tall Kitchen Trash Bags, Fabuloso Lavender Scent, 40 Bags",
+      "p": "$9.48",
+      "s": "Walmart",
+      "x": "Rollback, was $11.12 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Scott ComfortPlus Toilet Paper, 12 Mega Rolls",
+      "p": "$7.47",
+      "s": "Walmart",
+      "x": "Rollback, was $8.47 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Hefty Ultra Strong 13 Gallon Tall Kitchen Trash Bags, Citrus Twist Scent, 40 Bags",
+      "p": "$9.48",
+      "s": "Walmart",
+      "x": "Rollback, was $11.12 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Ultra Strong Toilet Paper, 12 Mega XL Rolls",
+      "p": "$17.96",
+      "s": "Walmart",
+      "x": "Rollback, was $21.56 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Swiffer Unscented Multi-Surface Duster Refills, 18 Count",
+      "p": "$10.50",
+      "s": "Walmart",
+      "x": "Rollback, was $14.94 · online Dec 31"
+    },
+    {
+      "c": "household",
+      "n": "Great Value Low Streaking Wet Mopping Cloths, 12 Count",
+      "p": "$3.97",
+      "s": "Walmart",
+      "x": "Rollback, was $5.44 · online Dec 31"
+    },
+    {
+      "c": "snacks",
+      "n": "Lay's Wavy Potato Chips, Original, 7.75 oz Bag",
+      "p": "$2.50",
+      "s": "Walmart",
+      "x": "Rollback, was $2.97 · online Dec 31"
+    },
+    {
+      "c": "dairy",
+      "n": "Great Value Evaporated Milk, 12 fl oz",
+      "p": "$1.00",
+      "s": "Walmart",
+      "x": "Rollback, was $1.22 · online Dec 31"
+    },
+    {
+      "c": "snacks",
+      "n": "Lay's Barbecue Potato Chips, 7.75 oz Bag",
+      "p": "$2.50",
+      "s": "Walmart",
+      "x": "Rollback, was $2.97 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Pepsi Cola Soda, 12 fl oz, 24 Count",
+      "p": "$12.57",
+      "s": "Walmart",
+      "x": "Rollback, was $14.57 · online Dec 31"
+    },
+    {
+      "c": "frozen",
+      "n": "Great Value All Natural Boneless Skinless Chicken Breast, 8 lb (Frozen)",
+      "p": "$19.97",
+      "s": "Walmart",
+      "x": "Rollback, was $22.37 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Lipton Green Tea Citrus Zero Sugar Iced Tea, 16.9 fl oz, 12 pack",
+      "p": "$6.47",
+      "s": "Walmart",
+      "x": "Rollback, was $7.37 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Great Value Zero-Sugar Cranberry Cocktail, 64 fl oz",
+      "p": "$2.67",
+      "s": "Walmart",
+      "x": "Rollback, was $2.97 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Starbucks Frappuccino Iced Coffee, 13.7 oz Bottle",
+      "p": "$2.94",
+      "s": "Walmart",
+      "x": "Rollback, was $3.54 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Great Value Cranberry Pineapple Juice Cocktail, 64 fl oz",
+      "p": "$2.67",
+      "s": "Walmart",
+      "x": "Rollback, was $2.97 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Michelob Ultra ZERO Non-alcoholic Beer, 12 pack 12 fl oz Cans",
+      "p": "$12.67",
+      "s": "Walmart",
+      "x": "Rollback, was $14.12 · online Dec 31"
+    },
+    {
+      "c": "snacks",
+      "n": "Welch's Probiotic Yogofruits, Strawberry, 0.7 oz, 10 Count",
+      "p": "$5.78",
+      "s": "Walmart",
+      "x": "Rollback, was $6.48 · online Dec 31"
+    },
+    {
+      "c": "snacks",
+      "n": "Chomps Grass-Fed Original Beef Jerky Sticks, 8 Count",
+      "p": "$16.44",
+      "s": "Walmart",
+      "x": "Rollback, was $18.27 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Mountain Dew Citrus Soda, 12 fl oz 24 Pack Cans",
+      "p": "$12.57",
+      "s": "Walmart",
+      "x": "Rollback, was $14.47 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Busch Non Alcoholic Beer, 12 pack 12 fl oz Cans",
+      "p": "$8.87",
+      "s": "Walmart",
+      "x": "Rollback, was $10.57 · online Dec 31"
+    },
+    {
+      "c": "bakery",
+      "n": "Nature's Own Perfectly Crafted Multigrain Bread, 22 oz Loaf",
+      "p": "$3.44",
+      "s": "Walmart",
+      "x": "Rollback, was $3.86 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Budweiser Zero Alcohol Free Beer, 12 pack 12 fl oz Cans",
+      "p": "$10.62",
+      "s": "Walmart",
+      "x": "Rollback, was $11.82 · online Dec 31"
+    },
+    {
+      "c": "frozen",
+      "n": "Birds Eye Steamfresh Long Grain White Rice with Mixed Vegetables, 10 oz Bag",
+      "p": "$1.06",
+      "s": "Walmart",
+      "x": "Rollback, was $1.33 · online Dec 31"
+    },
+    {
+      "c": "bakery",
+      "n": "Nature's Own Perfectly Crafted Brioche Style Hamburger Buns, 8 Count",
+      "p": "$3.44",
+      "s": "Walmart",
+      "x": "Rollback, was $3.97 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Diet Pepsi Soda, 12 fl oz, 24 Pack Cans",
+      "p": "$12.57",
+      "s": "Walmart",
+      "x": "Rollback, was $14.62 · online Dec 31"
+    },
+    {
+      "c": "snacks",
+      "n": "Doritos Simply NKD Nacho Cheese Tortilla Chips, 14.5 oz",
+      "p": "$4.94",
+      "s": "Walmart",
+      "x": "Rollback, was $5.94 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Green Mountain Caramel Vanilla Cream K-Cup Coffee Pods, 24 Count",
+      "p": "$13.97",
+      "s": "Walmart",
+      "x": "Rollback, was $15.74 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "7UP Zero Sugar Lemon Lime Soda, 16.9 fl oz, 6 Pack Bottles",
+      "p": "$3.87",
+      "s": "Walmart",
+      "x": "Rollback, was $7.12 · online Dec 31"
+    },
+    {
+      "c": "snacks",
+      "n": "GoMacro MacroBar Peanut Butter Chocolate Chip Protein Bars, 4 Count",
+      "p": "$7.88",
+      "s": "Walmart",
+      "x": "Rollback, was $8.76 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Dunkin' Original Blend Medium Roast K-Cup Pods, 22 Count",
+      "p": "$15.97",
+      "s": "Walmart",
+      "x": "Rollback, was $17.97 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Monster Energy Rehab Tea + Lemonade, 15.5 oz, 4 Pack",
+      "p": "$7.97",
+      "s": "Walmart",
+      "x": "Rollback, was $9.48 · online Dec 31"
+    },
+    {
+      "c": "pantry",
+      "n": "Kellogg's Frosted Mini-Wheats Original Cereal, Mega Size, 32 oz",
+      "p": "$5.74",
+      "s": "Walmart",
+      "x": "Rollback, was $6.84 · online Dec 31"
+    },
+    {
+      "c": "snacks",
+      "n": "Chomps Grass-Fed Jalapeño Beef Jerky Sticks, 8 Count",
+      "p": "$16.44",
+      "s": "Walmart",
+      "x": "Rollback, was $18.27 · online Dec 31"
+    },
+    {
+      "c": "snacks",
+      "n": "Doritos Nacho Cheese Tortilla Chips, Party Size, 14.5 oz",
+      "p": "$4.94",
+      "s": "Walmart",
+      "x": "Rollback, was $5.94 · online Dec 31"
+    },
+    {
+      "c": "pantry",
+      "n": "Premium Original Saltine Crackers, 16 oz",
+      "p": "$2.94",
+      "s": "Walmart",
+      "x": "Rollback, was $3.68 · online Dec 31"
+    },
+    {
+      "c": "pantry",
+      "n": "Great Value Sweetened Condensed Milk, 14 oz",
+      "p": "$1.97",
+      "s": "Walmart",
+      "x": "Rollback, was $2.47 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Mountain Dew Baja Blast Soda, 12 oz 24 pack Cans",
+      "p": "$12.57",
+      "s": "Walmart",
+      "x": "Rollback, was $14.62 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Lipton Zero Sugar Peach Iced Tea, 16.9 fl oz, 12 pack",
+      "p": "$6.47",
+      "s": "Walmart",
+      "x": "Rollback, was $7.37 · online Dec 31"
+    },
+    {
+      "c": "frozen",
+      "n": "Birds Eye Steamfresh Broccoli Cuts, 10.8 oz Bag",
+      "p": "$1.00",
+      "s": "Walmart",
+      "x": "Rollback, was $1.27 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Starbucks Pike Place Roast Ground Coffee, 18 oz",
+      "p": "$14.97",
+      "s": "Walmart",
+      "x": "Rollback, was $17.13 · online Dec 31"
+    },
+    {
+      "c": "snacks",
+      "n": "Chomps Grass-Fed Smoky BBQ Beef Jerky Sticks, 8 Count",
+      "p": "$16.44",
+      "s": "Walmart",
+      "x": "Rollback, was $18.27 · online Dec 31"
+    },
+    {
+      "c": "snacks",
+      "n": "Chomps Original Turkey Sticks, 1.15 oz, 8 Count",
+      "p": "$16.44",
+      "s": "Walmart",
+      "x": "Rollback, was $18.27 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Black Rifle Coffee Tactisquatch K-Cup Pods, Dark Roast, 22 Ct",
+      "p": "$16.12",
+      "s": "Walmart",
+      "x": "Rollback, was $17.88 · online Dec 31"
+    },
+    {
+      "c": "pantry",
+      "n": "Great Value Buttery Smooth Club Crackers, 13.7 oz",
+      "p": "$2.88",
+      "s": "Walmart",
+      "x": "Rollback, was $3.22 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Great Value 100% Arabica Colombian Coffee Pods, 100 Count",
+      "p": "$29.94",
+      "s": "Walmart",
+      "x": "Rollback, was $33.54 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Java Monster Loca Moca, 11 fl oz, 4 Pack",
+      "p": "$7.97",
+      "s": "Walmart",
+      "x": "Rollback, was $9.27 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Café Bustelo Espresso Style Dark Roast Pods, 24 Count",
+      "p": "$13.66",
+      "s": "Walmart",
+      "x": "Rollback, was $15.18 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Dunkin' Original Blend Ground Coffee, 12 oz Bag",
+      "p": "$8.97",
+      "s": "Walmart",
+      "x": "Rollback, was $9.97 · online Dec 31"
+    },
+    {
+      "c": "snacks",
+      "n": "Ruffles Original Potato Chips, Party Size, 13 oz",
+      "p": "$4.94",
+      "s": "Walmart",
+      "x": "Rollback, was $5.94 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Peet's Major Dickason's Blend K-Cup Pods, 22 Count",
+      "p": "$14.97",
+      "s": "Walmart",
+      "x": "Rollback, was $16.72 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Starbucks Holiday Blend Ground Coffee, 1.063 lb",
+      "p": "$14.97",
+      "s": "Walmart",
+      "x": "Rollback, was $17.13 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Peet's Major Dickason's Blend Ground Coffee, 10.5 oz",
+      "p": "$9.97",
+      "s": "Walmart",
+      "x": "Rollback, was $11.56 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Nescafé Clásico Dark Roast Instant Coffee, 7 oz",
+      "p": "$9.42",
+      "s": "Walmart",
+      "x": "Rollback, was $10.63 · online Dec 31"
+    },
+    {
+      "c": "snacks",
+      "n": "RITZ Fresh Stacks Original Crackers, Family Size, 17.8 oz",
+      "p": "$4.67",
+      "s": "Walmart",
+      "x": "Rollback, was $5.23 · online Dec 31"
+    },
+    {
+      "c": "dairy",
+      "n": "Great Value Original Coffee Creamer, 35.3 oz",
+      "p": "$5.74",
+      "s": "Walmart",
+      "x": "Rollback, was $6.64 · online Dec 31"
+    },
+    {
+      "c": "snacks",
+      "n": "Planters Lightly Salted Deluxe Mixed Nuts, 15.25 oz Can",
+      "p": "$10.98",
+      "s": "Walmart",
+      "x": "Rollback, was $12.22 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Yogi Elderberry Lemon Balm Immune + Stress Tea, 16 Count",
+      "p": "$4.17",
+      "s": "Walmart",
+      "x": "Rollback, was $4.68 · online Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Peet's Big Bang Medium Roast Whole Bean Coffee, 10.5 oz",
+      "p": "$9.97",
+      "s": "Walmart",
+      "x": "Rollback, was $11.56 · online Dec 31"
+    },
+    {
+      "c": "snacks",
+      "n": "Tostitos Hint of Lime Tortilla Chips, 17 oz",
+      "p": "$4.94",
+      "s": "Walmart",
+      "x": "Rollback, was $5.94 · online Dec 31"
+    },
+    {
+      "c": "meat",
+      "n": "Great Value Naturally Hickory Smoked Sliced Bacon, 12 oz",
+      "p": "$3.77",
+      "s": "Walmart",
+      "x": "Rollback, was $4.24 · Plainwell Dec 31"
     }
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
 }

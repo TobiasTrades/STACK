@@ -34,14 +34,6 @@
     },
     {
       "c": "household",
-      "n": "Scott ComfortPlus Toilet Paper, 12 Mega Rolls",
-      "p": "$7.47",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 30 · walmart.com (Rollback)"
-    },
-    {
-      "c": "household",
       "n": "Hefty Ultra Strong 13 Gallon Trash Bags, 40 ct",
       "p": "$9.48",
       "r": 1,
@@ -52,14 +44,6 @@
       "c": "household",
       "n": "Swiffer Hair Magnet Heavy Duty Dry Sweeping Cloth Refills, 32 ct",
       "p": "$12.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 30 · walmart.com (Rollback)"
-    },
-    {
-      "c": "household",
-      "n": "Clorox ToiletWand All in One Toilet Cleaning System",
-      "p": "$12.12",
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Dec 30 · walmart.com (Rollback)"
@@ -434,214 +418,6 @@
     },
     {
       "c": "household",
-      "n": "Bounty Paper Towels Select-A-Size White, 10 Triple Rolls",
-      "p": "$26.12",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 25 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Tide Free & Gentle Liquid Laundry Detergent, 166 fl oz, 126 Loads",
-      "p": "$24.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Tide PODS Laundry Detergent Pacs, Spring Meadow, 76 Count",
-      "p": "$19.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Tide Liquid Laundry Detergent 6X Boosted Cleaning Power, Original, 158 fl oz, 126 Loads",
-      "p": "$24.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Tide PODS Laundry Detergent Pacs, Original, 102 Count",
-      "p": "$24.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Tide Liquid Laundry Detergent, Original, 125 fl oz, 100 Loads",
-      "p": "$20.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Tide PODS Laundry Detergent Pacs, Ultra OXI, 57 Count",
-      "p": "$19.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Gain Plus Liquid Laundry Detergent, Moonlight Breeze, 170 fl oz, 129 Loads",
-      "p": "$21.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Downy Unstopables In-Wash Scent Booster Beads, Fresh, 18.2 oz",
-      "p": "$12.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Dawn Ultra Dish Soap, Original Scent, 18 fl oz",
-      "p": "$2.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Dawn Platinum EZ-Squeeze Dish Soap, Fresh Rain, 18 oz",
-      "p": "$3.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Dawn Powerwash Dish Spray Starter Kit, Fresh, 16 fl oz",
-      "p": "$4.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Bounty Select-A-Size Paper Towels, 6 Triple Rolls",
-      "p": "$17.82",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Bounty Essentials Select-A-Size Paper Towels, 2 Triple Rolls",
-      "p": "$5.12",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Charmin Toilet Paper Ultra Strong, 12 Mega Rolls",
-      "p": "$14.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Febreze Odor-Fighting Air Freshener Spray, Crisp Fall Breeze, 8.1 oz",
-      "p": "$3.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Kleenex On-The-Go 3-Ply Travel Tissues, 3 Pack",
-      "p": "$1.50",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Softsoap Antibacterial Liquid Hand Soap, Crisp Clean, 11.25 fl oz",
-      "p": "$3.12",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Swiffer Dusters Heavy Duty Refills, Unscented, 11 Count",
-      "p": "$14.44",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Clorox ToiletWand Toilet Cleaning Refills, 10 Count",
-      "p": "$7.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Woolite Damage Defense Liquid Laundry Detergent, 40 fl oz",
-      "p": "$6.43",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "ARM & HAMMER Plus OxiClean Odor Blasters Liquid Detergent, 96.2 fl oz, 74 Loads",
-      "p": "$9.12",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Suavitel Complete Liquid Fabric Softener, Field Flowers, 100 fl oz",
-      "p": "$8.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Palmolive Ultra Oxy Boost Liquid Dish Soap, 70 fl oz",
-      "p": "$7.98",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Mr. Clean Clean Freak All Purpose Cleaner Spray, 16 fl oz",
-      "p": "$5.18",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 23 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Kleenex Ultra Soft 3-Ply Cube Box Facial Tissues, 4 Pack (240 Total)",
-      "p": "$5.88",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 24 (Rollback)"
-    },
-    {
-      "c": "household",
       "n": "Kleenex Lotion with Coconut Oil 3-Ply Cube Box Facial Tissues, 4 Pack (240 Total)",
       "p": "$5.88",
       "r": 1,
@@ -652,14 +428,6 @@
       "c": "household",
       "n": "Kleenex Lotion Facial Tissues, 4 Flat Boxes (320 Total)",
       "p": "$5.88",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 24 (Rollback)"
-    },
-    {
-      "c": "household",
-      "n": "Finish Power Dishwasher Pods Deep Clean 84 Tabs",
-      "p": "$17.94",
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Dec 24 (Rollback)"
@@ -698,43 +466,11 @@
     },
     {
       "c": "household",
-      "n": "Glade Automatic Spray Air Freshener Starter Kit Cashmere Woods",
-      "p": "$11.98",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 24 (Rollback)"
-    },
-    {
-      "c": "household",
-      "n": "Kleenex Ultra Soft 3-Ply Cube Box Facial Tissues, 4 Pack",
-      "p": "$5.88",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 26 (Rollback, was $6.98)"
-    },
-    {
-      "c": "household",
       "n": "Kleenex Lotion Facial Tissues, 4 Flat Boxes, 80 per Box",
       "p": "$5.88",
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Dec 26 (Rollback, was $6.58)"
-    },
-    {
-      "c": "household",
-      "n": "Glade Automatic Spray Air Freshener Starter Kit, Clean Linen, 6.2 oz",
-      "p": "$11.98",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 26 (Rollback, was $14.97)"
-    },
-    {
-      "c": "household",
-      "n": "Pine-Sol Multi-Surface Cleaner, Original, 80 fl oz",
-      "p": "$11.84",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 26 (Rollback, was $13.62)"
     },
     {
       "c": "household",
@@ -818,14 +554,6 @@
     },
     {
       "c": "household",
-      "n": "Charmin Ultra Strong Toilet Paper, 12 Mega XL Rolls",
-      "p": "$17.96",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 29 · walmart.com · Rollback, was $21.56"
-    },
-    {
-      "c": "household",
       "n": "Swiffer Sweeper 2-in-1 Dry and Wet Floor Cleaner Starter Kit",
       "p": "$14.98",
       "r": 1,
@@ -855,7 +583,175 @@
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Dec 29 · walmart.com · Rollback, was $13.48"
+    },
+    {
+      "c": "household",
+      "n": "Puffs Plus Lotion Facial Tissue, 4 Mega Cube Boxes, 72 Tissues Per Box",
+      "p": "$5.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 31 · walmart.com · Rollback, was $6.98"
+    },
+    {
+      "c": "household",
+      "n": "Vicks DayQuil & NyQuil Severe Cold & Flu Liquid Medicine, Berry Flavor, 2x12 fl oz",
+      "p": "$21.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 31 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Head & Shoulders 2 in 1 Dandruff Shampoo and Conditioner, Dry Scalp Care, 12.5 oz",
+      "p": "$6.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 31 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Oral-B Essential Clean Fresh Toothbrushes, Soft, 6 count",
+      "p": "$3.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 31 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Oral-B Pro-Clean CrossAction Manual Toothbrush, Soft, 4 Count",
+      "p": "$12.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 31 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Crest Pro-Health Advanced Deep Clean Mint Fluoride Toothpaste, 5.1 oz",
+      "p": "$4.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 31 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Crest Premium Plus Scope Outlast Fluoride Toothpaste, Mint, 5.2 oz, 3 pack",
+      "p": "$8.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 31 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Paper Towels Select-A-Size White, 10 Triple Rolls, 123 Sheets Per Roll",
+      "p": "$26.12",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 31 · walmart.com · Rollback, was $29.00"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Ultra Strong Toilet Paper, 12 Mega XL Rolls",
+      "p": "$17.96",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 31 · walmart.com · Rollback, was $21.56"
+    },
+    {
+      "c": "household",
+      "n": "Finish Power Dishwasher Pods, Deep Clean, 84 Tabs",
+      "p": "$17.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 31 · walmart.com · Rollback, was $19.94"
+    },
+    {
+      "c": "household",
+      "n": "Finish Quantum Dishwasher Pods, Advanced Clean, 70 Count",
+      "p": "$17.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 31 · walmart.com · Rollback, was $35.97"
+    },
+    {
+      "c": "household",
+      "n": "Kleenex Ultra Soft 3-Ply Cube Box Facial Tissues, 4 Pack (240 Total)",
+      "p": "$5.88",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 31 · walmart.com · Rollback, was $6.98"
+    },
+    {
+      "c": "household",
+      "n": "Pine-Sol Multi-Surface Cleaner, Original, 80 fl oz",
+      "p": "$11.84",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 31 · walmart.com · Rollback, was $13.62"
+    },
+    {
+      "c": "household",
+      "n": "Suavitel Complete Liquid Fabric Softener, Morning Sun, 46 fl oz",
+      "p": "$3.98",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 31 · walmart.com · Rollback, was $4.47"
+    },
+    {
+      "c": "household",
+      "n": "Swiffer Unscented Multi-Surface Duster Refills, 18 Count",
+      "p": "$10.50",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 31 · walmart.com · Rollback, was $14.94"
+    },
+    {
+      "c": "household",
+      "n": "Glade Automatic Spray Air Freshener Holder, Unscented, 1 Count",
+      "p": "$6.27",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 31 · walmart.com · Rollback, was $7.96"
+    },
+    {
+      "c": "household",
+      "n": "Hefty Ultra Strong 13 Gallon Tall Kitchen Trash Bags, 40 Bags",
+      "p": "$9.48",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 31 · walmart.com · Rollback, was $11.12"
+    },
+    {
+      "c": "household",
+      "n": "Scott ComfortPlus Toilet Paper, 12 Mega Rolls",
+      "p": "$7.47",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 31 · walmart.com · Rollback, was $8.47"
+    },
+    {
+      "c": "household",
+      "n": "Clorox ToiletWand All in One Toilet Cleaning System, Caddy and 6 Refills",
+      "p": "$12.12",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 31 · walmart.com · Rollback, was $13.48"
+    },
+    {
+      "c": "household",
+      "n": "Rejuvenate PowerMax Floor Cleaner, Bamboo & Eucalyptus, 30 fl oz Cartridge",
+      "p": "$4.44",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 31 · walmart.com · Rollback, was $4.94"
+    },
+    {
+      "c": "household",
+      "n": "Kandoo Kids Sensitive Flushable Wet Wipes, 240 Wipes",
+      "p": "$7.96",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Dec 31 · walmart.com · Rollback, was $8.98"
     }
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
 }

@@ -3,7 +3,7 @@
     "Sam's Club": {
       "from": "2026-12-30",
       "note": "Instant Savings come off automatically at the register — no coupon needed. Membership required. Sam's Club doesn't take manufacturer coupons.",
-      "src": "Krazy Coupon Lady January book list (Dec 30–Jan 24); samsclub.com Instant Savings page (checked Dec 30); parade.com January preview (items ending Jan 25)",
+      "src": "Krazy Coupon Lady January book list (Dec 30–Jan 24); samsclub.com Instant Savings page (checked Dec 30); parade.com January preview (items ending Jan 25); samsclub.com savings page (checked Dec 31)",
       "to": "2027-01-24"
     }
   },
@@ -273,7 +273,70 @@
       "p": "$13.46",
       "s": "Sam's Club",
       "x": "reg. $16.46 · Instant Savings, January book Dec 30–Jan 25"
+    },
+    {
+      "c": "household",
+      "n": "Tampax Pearl Tampons, Unscented Trio Pack, 82 ct",
+      "p": "$12.98",
+      "s": "Sam's Club",
+      "x": "reg. $16.98 · Instant Savings, ends Jan 24"
+    },
+    {
+      "c": "household",
+      "n": "Venus Comfortglide Women's Razor, 12 cartridges",
+      "p": "$24.98",
+      "s": "Sam's Club",
+      "x": "reg. $29.98 · Instant Savings, ends Jan 24"
+    },
+    {
+      "c": "household",
+      "n": "CeraVe Daily Moisturizing Lotion, 12 fl oz, 2 pk",
+      "p": "$15.86",
+      "s": "Sam's Club",
+      "x": "reg. $19.86 · Instant Savings, ends Jan 24"
+    },
+    {
+      "c": "household",
+      "n": "Head & Shoulders Shampoo, 38.8 oz",
+      "p": "$10.98",
+      "s": "Sam's Club",
+      "x": "reg. $12.98 · Instant Savings, ends Jan 24"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Select-A-Size Paper Towels, 12 ct",
+      "p": "$5 off",
+      "s": "Sam's Club",
+      "x": "reg. $34.68 · Instant Savings $5 off in P&G mix-and-match deal, ends Jan 24"
+    },
+    {
+      "c": "household",
+      "n": "Downy Fabric Softener, April Fresh, 150 fl oz",
+      "p": "$3 off",
+      "s": "Sam's Club",
+      "x": "reg. $13.98 · Instant Savings $3 off in P&G mix-and-match deal, ends Jan 24"
+    },
+    {
+      "c": "pantry",
+      "n": "Campbell's Condensed Chicken Noodle Soup, 10.75 oz., 12 ct.",
+      "p": "$10.98",
+      "s": "Sam's Club",
+      "x": "reg. $13.88 · Instant Savings, ends Feb 28"
+    },
+    {
+      "c": "drinks",
+      "n": "Folgers 100% Colombian Medium Roast Ground Coffee, 40.3 oz.",
+      "p": "$19.66",
+      "s": "Sam's Club",
+      "x": "reg. $20.98 · Instant Savings · checked Dec 31"
+    },
+    {
+      "c": "drinks",
+      "n": "Folgers Black Silk Dark Roast Ground Coffee, 40.3 oz.",
+      "p": "$19.66",
+      "s": "Sam's Club",
+      "x": "reg. $20.98 · Instant Savings · checked Dec 31"
     }
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
 }
