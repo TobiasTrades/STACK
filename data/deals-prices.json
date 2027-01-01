@@ -418,54 +418,6 @@
     },
     {
       "c": "household",
-      "n": "Kleenex Lotion with Coconut Oil 3-Ply Cube Box Facial Tissues, 4 Pack (240 Total)",
-      "p": "$5.88",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 24 (Rollback)"
-    },
-    {
-      "c": "household",
-      "n": "Kleenex Lotion Facial Tissues, 4 Flat Boxes (320 Total)",
-      "p": "$5.88",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 24 (Rollback)"
-    },
-    {
-      "c": "household",
-      "n": "Windex Fast Shine Foam Glass Cleaner Aerosol 19 oz",
-      "p": "$3.12",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 24 (Rollback)"
-    },
-    {
-      "c": "household",
-      "n": "Swiffer WetJet Spray Mop Starter Kit (1 Mop, 1 Cleaner, 5 Pads)",
-      "p": "$19.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 24 (Rollback)"
-    },
-    {
-      "c": "household",
-      "n": "Swiffer PowerMop Floor Cleaning Solution Lavender 3x 25.3 fl oz",
-      "p": "$12.94",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 24 (Rollback)"
-    },
-    {
-      "c": "household",
-      "n": "Clorox ToiletWand Toilet Cleaning System with Caddy and 6 Refills",
-      "p": "$12.12",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 24 (Rollback)"
-    },
-    {
-      "c": "household",
       "n": "Kleenex Lotion Facial Tissues, 4 Flat Boxes, 80 per Box",
       "p": "$5.88",
       "r": 1,
@@ -751,7 +703,31 @@
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Dec 31 · walmart.com · Rollback, was $8.98"
+    },
+    {
+      "c": "household",
+      "n": "Febreze PLUG Scent Booster Starter Kit, Oil Diffuser + HawAloha Refill",
+      "p": "$12.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Jan 1"
+    },
+    {
+      "c": "household",
+      "n": "Downy Unstopables Unlimited Collection In-Wash Scent Booster Beads, N.26 Scent, 21.1 oz",
+      "p": "$15.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Jan 1"
+    },
+    {
+      "c": "household",
+      "n": "Tide Power PODS with Febreze Laundry Detergent Pacs, Sport Odor Defense, 18 Count",
+      "p": "$9.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Jan 1"
     }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
 }

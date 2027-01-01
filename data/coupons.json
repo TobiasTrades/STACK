@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "b": "ThermaCare",
-      "c": "household",
-      "exp": "2026-12-31",
-      "n": "ThermaCare heatwrap product",
-      "t": "Newspaper · Save insert (Nov 1 paper)",
-      "u": "https://www.iheartcoupons.net/2026/11/save-11-01-2026.html",
-      "v": "$3 off"
-    },
-    {
       "b": "Califia Farms",
       "c": "dairy",
       "exp": "",
@@ -2996,8 +2987,89 @@
       "t": "Printable · LOZO",
       "u": "https://lozo.com/grocery-coupons/toilet-cleaner-coupons",
       "v": "$0.75 off 2"
+    },
+    {
+      "b": "Dreft",
+      "c": "household",
+      "exp": "2027-01-31",
+      "n": "Power PODS 18 ct",
+      "t": "Digital · P&G brandSAVER",
+      "u": "https://pgbrandsaver.com/coupons",
+      "v": "$2 off"
+    },
+    {
+      "b": "Dreft Blissfuls",
+      "c": "household",
+      "exp": "2027-01-31",
+      "n": "Blissfuls In-Wash Scent Boosters 24.0 oz",
+      "t": "Digital · P&G brandSAVER",
+      "u": "https://pgbrandsaver.com/coupons",
+      "v": "$3 off"
+    },
+    {
+      "b": "Dreft Blissfuls",
+      "c": "household",
+      "exp": "2027-01-31",
+      "n": "Blissfuls In-Wash Scent Boosters 18.2 oz, 12.2 oz or 5.0 oz",
+      "t": "Digital · P&G brandSAVER",
+      "u": "https://pgbrandsaver.com/coupons",
+      "v": "$2 off"
+    },
+    {
+      "b": "Febreze Plug",
+      "c": "household",
+      "exp": "2027-01-31",
+      "n": "Plug Scent Booster or Scent Booster Starter Kit",
+      "t": "Digital · P&G brandSAVER",
+      "u": "https://pgbrandsaver.com/coupons",
+      "v": "$5 off"
+    },
+    {
+      "b": "Gillette",
+      "c": "household",
+      "exp": "2027-01-31",
+      "n": "SkinShield Clear Gel 3.8 oz",
+      "t": "Digital · P&G brandSAVER",
+      "u": "https://pgbrandsaver.com/coupons",
+      "v": "$2 off"
+    },
+    {
+      "b": "Downy",
+      "c": "household",
+      "exp": "2027-01-31",
+      "n": "In-Wash Scent Boosters Unlimited 26.5 oz or Botanicals 26.5 oz",
+      "t": "Digital · P&G brandSAVER",
+      "u": "https://pgbrandsaver.com/coupons",
+      "v": "$3 off"
+    },
+    {
+      "b": "Downy",
+      "c": "household",
+      "exp": "2027-01-31",
+      "n": "In-Wash Scent Boosters Boutique Botanicals 21.1 oz or Unlimited 21.1 oz",
+      "t": "Digital · P&G brandSAVER",
+      "u": "https://pgbrandsaver.com/coupons",
+      "v": "$2 off"
+    },
+    {
+      "b": "Downy",
+      "c": "household",
+      "exp": "2027-01-31",
+      "n": "In-Wash Scent Boosters Boutique Botanicals 10.7 oz",
+      "t": "Digital · P&G brandSAVER",
+      "u": "https://pgbrandsaver.com/coupons",
+      "v": "$2 off"
+    },
+    {
+      "b": "Downy",
+      "c": "household",
+      "exp": "2027-01-31",
+      "n": "Unstopables Unlimited Sheets 40 ct or Botanicals Sheets 40 ct",
+      "t": "Digital · P&G brandSAVER",
+      "u": "https://pgbrandsaver.com/coupons",
+      "v": "$2 off"
     }
   ],
   "note": "Manufacturer coupons from free sites. Digital P&G coupons: clip at pgbrandsaver.com. Newspaper coupons: Sunday paper. Printable: print from the linked page (expiration is printed on the coupon). Expired coupons hide automatically.",
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
 }
