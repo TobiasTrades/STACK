@@ -2,22 +2,6 @@
   "items": [
     {
       "c": "household",
-      "n": "Charmin Ultra Soft Toilet Paper, 12 Mega XL Rolls",
-      "p": "$17.96",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 30 · walmart.com (Rollback)"
-    },
-    {
-      "c": "household",
-      "n": "Bounty Paper Towels Select-A-Size, 10 Triple Rolls",
-      "p": "$26.12",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 30 · walmart.com (Rollback)"
-    },
-    {
-      "c": "household",
       "n": "Dawn Platinum Plus Liquid Dish Soap, 51.5 oz",
       "p": "$9.94",
       "r": 1,
@@ -378,46 +362,6 @@
     },
     {
       "c": "household",
-      "n": "Secret Invisible Solid Antiperspirant Deodorant, Shower Fresh, 2.6 oz",
-      "p": "$4.47",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 25 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Secret Outlast Invisible Solid Antiperspirant Deodorant, Completely Clean, 2.6 oz",
-      "p": "$7.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 25 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Ivory Gentle Bar Soap, Original Scent, 4 oz, 4 count",
-      "p": "$4.47",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 25 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Bounce Dryer Sheets, Outdoor Fresh Scent, 240 Count",
-      "p": "$9.97",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 25 · walmart.com"
-    },
-    {
-      "c": "household",
-      "n": "Dawn Ultra Liquid Dish Soap, Original, 5.8 oz",
-      "p": "$1.00",
-      "r": 1,
-      "s": "Walmart",
-      "x": "shelf price checked Dec 25 · walmart.com"
-    },
-    {
-      "c": "household",
       "n": "Kleenex Lotion Facial Tissues, 4 Flat Boxes, 80 per Box",
       "p": "$5.88",
       "r": 1,
@@ -727,7 +671,111 @@
       "r": 1,
       "s": "Walmart",
       "x": "shelf price checked Jan 1"
+    },
+    {
+      "c": "household",
+      "n": "Tide Original HE Liquid Laundry Detergent, 40 fl oz, 25 Loads",
+      "p": "$4.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Jan 2 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Gain Liquid Laundry Detergent, Moonlight Breeze, 39 fl oz, 29 Loads",
+      "p": "$4.97",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Jan 2 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Tide Purclean Liquid Laundry Detergent, Honey Lavender, 63 fl oz, 48 Loads",
+      "p": "$10.68",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Jan 2 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Tide Ultra Hygienic Clean Liquid Laundry Detergent, Original, 55 fl oz, 39 Loads",
+      "p": "$10.35",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Jan 2 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Gain Liquid Laundry Detergent, Island Fresh, 81 fl oz, 61 Loads",
+      "p": "$10.47",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Jan 2 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Gain Liquid Laundry Detergent, Odor Defense, Original, 132 fl oz, 100 Loads",
+      "p": "$15.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Jan 2 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Mr. Clean Magic Eraser Original Cleaning Pads, 2 ct",
+      "p": "$8.66",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Jan 2 · walmart.com · out of stock"
+    },
+    {
+      "c": "household",
+      "n": "Mr. Clean Magic Eraser Extra Durable Whole Home Sponge, 2 ct",
+      "p": "$2.94",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Jan 2 · walmart.com"
+    },
+    {
+      "c": "household",
+      "n": "Mr. Clean Original Magic Eraser Cleaning Pads, 3 ct",
+      "p": "$9.00",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Jan 2 · walmart.com · was $12.00"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Ultra Soft Toilet Paper, 12 Mega XL Rolls",
+      "p": "$17.96",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Jan 2 · walmart.com · Rollback, was $21.56"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Paper Towels Select-A-Size, 10 Triple Rolls",
+      "p": "$26.12",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Jan 2 · walmart.com · Rollback, was $29.00"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Select-a-Size Paper Towels, 12 Double Rolls",
+      "p": "$31.50",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Jan 2 · walmart.com · was $44.95"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Ultra Liquid Dish Soap, Original Scent, 70 fl oz",
+      "p": "$20.52",
+      "r": 1,
+      "s": "Walmart",
+      "x": "shelf price checked Jan 2 · walmart.com · was $24.00"
     }
   ],
-  "updated": "2027-01-01"
+  "updated": "2027-01-02"
 }

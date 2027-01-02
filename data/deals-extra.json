@@ -14,9 +14,9 @@
     },
     "Target": {
       "from": "2026-12-27",
-      "note": "Target weekly ad Sun Dec 27–Sat Jan 2. The text listing shows discounts only (no prices or sizes).",
+      "note": "Target weekly ad Sun Dec 27–Sat Jan 2 (ends today) plus next week's Jan 3–9 ad; each item shows its dates. Featured items only (the rest of the ad is images); no regular prices.",
       "src": "weeklyadhunters.com/target-weekly-ad/",
-      "to": "2027-01-02"
+      "to": "2027-01-09"
     }
   },
   "items": [
@@ -621,7 +621,63 @@
       "p": "BOGO",
       "s": "Target",
       "x": "Dec 27–Jan 2 · prices vary by store"
+    },
+    {
+      "c": "drinks",
+      "n": "Select Single Drinks",
+      "p": "2 for $5",
+      "s": "Target",
+      "x": "when you buy 2 · Jan 3–9"
+    },
+    {
+      "c": "household",
+      "n": "Wipes, select",
+      "p": "Buy 1 Get 1 25% Off",
+      "s": "Target",
+      "x": "Jan 3–9"
+    },
+    {
+      "c": "household",
+      "n": "Diapers, select",
+      "p": "Buy 1 Get 1 25% Off",
+      "s": "Target",
+      "x": "Jan 3–9"
+    },
+    {
+      "c": "household",
+      "n": "Molly's Suds All-Purpose Cleaner, 16.9 oz",
+      "p": "$5.99",
+      "s": "Target",
+      "x": "Jan 3–9"
+    },
+    {
+      "c": "household",
+      "n": "Hefty Ultra Strong Tall Kitchen Trash Bags, 13 gal, 50 ct",
+      "p": "$13.49",
+      "s": "Target",
+      "x": "Jan 3–9"
+    },
+    {
+      "c": "household",
+      "n": "CleanSmart All-Purpose Cleaner Spray, 3.4 oz",
+      "p": "$5.99",
+      "s": "Target",
+      "x": "Jan 3–9"
+    },
+    {
+      "c": "household",
+      "n": "Blueland Toilet Bowl Cleaning Tablets, 10 ct",
+      "p": "$13.99",
+      "s": "Target",
+      "x": "Jan 3–9"
+    },
+    {
+      "c": "household",
+      "n": "Pipette Baby Shampoo & Wash, 11.8 oz",
+      "p": "$9.39",
+      "s": "Target",
+      "x": "Jan 3–9"
     }
   ],
-  "updated": "2026-12-27"
+  "updated": "2027-01-02"
 }

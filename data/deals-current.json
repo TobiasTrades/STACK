@@ -8,9 +8,9 @@
     },
     "Family Fare": {
       "from": "2026-12-27",
-      "note": "Michigan ad Dec 27–Jan 2, featured items only (the full ad is in images). Regular prices not listed.",
+      "note": "Michigan ad Dec 27–Jan 2 (ends today) plus next week's Jan 3–9 ad; each item shows its dates. Featured items only (the full ad is in images). Regular prices not listed.",
       "src": "weeklyadhunters.com/family-fare-weekly-ad-sales/",
-      "to": "2027-01-02"
+      "to": "2027-01-09"
     },
     "Harding's": {
       "from": "2027-01-01",
@@ -25,27 +25,13 @@
       "to": "2027-01-05"
     },
     "Walmart": {
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "note": "Walmart doesn't publish a weekly ad. These are rollbacks its store pages (Hastings #2620, Plainwell #2061) and walmart.com showed on the date checked (each item says when); prices change without notice.",
       "src": "walmart.com store pages",
       "to": ""
     }
   },
   "items": [
-    {
-      "c": "household",
-      "n": "Charmin Ultra Soft Toilet Paper, 12 Mega XL Rolls",
-      "p": "$17.96",
-      "s": "Walmart",
-      "x": "Rollback, was $21.56 · online Dec 30"
-    },
-    {
-      "c": "household",
-      "n": "Weiman Stainless Steel Cleaner & Polish Spray, 12 oz",
-      "p": "$4.72",
-      "s": "Walmart",
-      "x": "Rollback, was $11.44 · online Dec 30"
-    },
     {
       "c": "produce",
       "n": "Fresh Hass Avocados, Each",
@@ -178,20 +164,6 @@
       "p": "$18.75",
       "s": "Walmart",
       "x": "Rollback, was $23.51 · online Dec 29"
-    },
-    {
-      "c": "drinks",
-      "n": "Great Value Purified Drinking Water, 16.9 fl oz Bottles, 40 Count Pack",
-      "p": "$5.37",
-      "s": "Walmart",
-      "x": "Rollback, was $5.97 · online Dec 29"
-    },
-    {
-      "c": "meat",
-      "n": "Jimmy Dean Premium Pork Regular Sausage Roll, 16 oz",
-      "p": "$3.50",
-      "s": "Walmart",
-      "x": "Rollback, was $4.97 · online Dec 29"
     },
     {
       "c": "household",
@@ -530,111 +502,6 @@
       "x": "Rollback, was $4.94 · online Dec 28"
     },
     {
-      "c": "produce",
-      "n": "Fresh Whole Sweet Potato",
-      "p": "$0.72",
-      "s": "Walmart",
-      "x": "was $2.03 · online Dec 25"
-    },
-    {
-      "c": "pantry",
-      "n": "Maruchan Ramen Noodle Soup, Beef Flavor, 3 oz, 12 Count",
-      "p": "$3.58",
-      "s": "Walmart",
-      "x": "Rollback, was $3.98 · online Dec 25"
-    },
-    {
-      "c": "frozen",
-      "n": "Birds Eye Steamfresh Super Sweet Corn, Frozen Vegetables, 10 oz. Bag",
-      "p": "$1.00",
-      "s": "Walmart",
-      "x": "Rollback · online Dec 25"
-    },
-    {
-      "c": "pantry",
-      "n": "Campbell's Chunky Healthy Request Chicken Noodle Soup, 18.6 oz Can",
-      "p": "$2.08",
-      "s": "Walmart",
-      "x": "Rollback, was $2.48 · online Dec 25"
-    },
-    {
-      "c": "pantry",
-      "n": "Great Value Spaghetti, 16 oz",
-      "p": "$1.00",
-      "s": "Walmart",
-      "x": "was $1.36 · online Dec 25"
-    },
-    {
-      "c": "pantry",
-      "n": "Campbell's Condensed Cream of Chicken Soup, 10.5 oz Can",
-      "p": "$0.50",
-      "s": "Walmart",
-      "x": "was $1.28 · online Dec 25"
-    },
-    {
-      "c": "produce",
-      "n": "Fresh Honeycrisp Apples, 3 lb Bag",
-      "p": "$4.75",
-      "s": "Walmart",
-      "x": "was $5.34 · online Dec 25"
-    },
-    {
-      "c": "drinks",
-      "n": "Core Power Chocolate Protein Shake Bottle, 14 fl oz",
-      "p": "$3.50",
-      "s": "Walmart",
-      "x": "was $4.12 · online Dec 25"
-    },
-    {
-      "c": "drinks",
-      "n": "Core Power Vanilla Protein Shake Bottle, 14 fl oz",
-      "p": "$3.50",
-      "s": "Walmart",
-      "x": "was $4.12 · online Dec 25"
-    },
-    {
-      "c": "snacks",
-      "n": "Graza Sea Salt & Vinegar Potato Chips, 5.5 oz Bag",
-      "p": "$5.00",
-      "s": "Walmart",
-      "x": "was $5.47 · online Dec 25"
-    },
-    {
-      "c": "produce",
-      "n": "Fresh Whole Yellow Onion, Each",
-      "p": "$0.51",
-      "s": "Walmart",
-      "x": "was $0.71 · online Dec 25"
-    },
-    {
-      "c": "household",
-      "n": "Puffs Plus Lotion Facial Tissue, 4 Mega Cube Boxes, 72 Tissues Per Box",
-      "p": "$5.97",
-      "s": "Walmart",
-      "x": "Rollback, was $6.98 · online Dec 25"
-    },
-    {
-      "c": "household",
-      "n": "Equate Flushable Cleansing Cloths, Fresh Scent, 240 Wipes, 5 Packs",
-      "p": "$6.50",
-      "s": "Walmart",
-      "x": "was $6.98 · online Dec 25"
-    },
-    {
-      "c": "household",
-      "n": "Weiman Stainless Steel Cleaner & Polish Spray, 12 oz, Floral Scent",
-      "p": "$4.72",
-      "s": "Walmart",
-      "x": "was $11.44 · online Dec 25"
-    },
-    {
-      "c": "household",
-      "n": "Downy Wrinkle Releaser Fabric Spray, Crisp Linen, Travel Size, 3 fl oz",
-      "p": "$1.50",
-      "s": "Walmart",
-      "x": "was $4.92 · online Dec 25"
-    },
-    {
       "c": "pantry",
       "n": "Swanson Beef Broth, 32 oz Carton",
       "p": "$1.98",
@@ -787,13 +654,6 @@
       "p": "$1.00",
       "s": "Walmart",
       "x": "Rollback, was $1.96 · online Dec 27"
-    },
-    {
-      "c": "snacks",
-      "n": "Chomps Original Turkey Sticks 1.15 oz, 8 Count Pouch",
-      "p": "$16.44",
-      "s": "Walmart",
-      "x": "Rollback, was $18.27 · online Dec 27"
     },
     {
       "c": "snacks",
@@ -1295,13 +1155,6 @@
       "p": "2 for $7",
       "s": "Family Fare",
       "x": "Dec 27–Jan 2"
-    },
-    {
-      "c": "household",
-      "n": "Bounty Paper Towels Select-A-Size White, 10 Triple Rolls, 123 Sheets Per Roll",
-      "p": "$26.12",
-      "s": "Walmart",
-      "x": "Rollback, was $29.00 · online Dec 31"
     },
     {
       "c": "household",
@@ -2602,94 +2455,10 @@
     },
     {
       "c": "snacks",
-      "n": "Lay's Classic Potato Chips, 8 oz Bag",
-      "p": "$2.50",
-      "s": "Walmart",
-      "x": "Rollback, was $2.97 · online Jan 1"
-    },
-    {
-      "c": "snacks",
-      "n": "HOT TAMALES Cinnamon Apple 4.25 Ounce Theater Box",
-      "p": "$1.00",
-      "s": "Walmart",
-      "x": "Rollback, was $1.48 · online Jan 1"
-    },
-    {
-      "c": "produce",
-      "n": "Fresh Mandarin Oranges, 3 lb Bag",
-      "p": "$4.33",
-      "s": "Walmart",
-      "x": "Rollback, was $4.97 · online Jan 1"
-    },
-    {
-      "c": "snacks",
-      "n": "WILDE Protein Chips Buffalo, 4.0 Oz",
-      "p": "$5.97",
-      "s": "Walmart",
-      "x": "Rollback, was $6.97 · online Jan 1"
-    },
-    {
-      "c": "snacks",
-      "n": "WILDE Protein Chips Himalayan Pink Salt, 4.0 Oz",
-      "p": "$5.97",
-      "s": "Walmart",
-      "x": "Rollback, was $19.75 · online Jan 1"
-    },
-    {
-      "c": "snacks",
       "n": "Chomps Original Turkey Sticks 1.15oz, 8 Count Pouch",
       "p": "$16.44",
       "s": "Walmart",
       "x": "Rollback, was $18.27 · online Jan 1"
-    },
-    {
-      "c": "snacks",
-      "n": "Chomps Grass-Fed Jalapeño Beef Jerky Snack Sticks, 8 Count",
-      "p": "$16.44",
-      "s": "Walmart",
-      "x": "Rollback, was $18.27 · online Jan 1"
-    },
-    {
-      "c": "dairy",
-      "n": "Oikos Pro 20g Protein Vanilla Yogurt Cups, 5.3 oz, 4 Count",
-      "p": "$5.78",
-      "s": "Walmart",
-      "x": "Rollback, was $6.48 · online Jan 1"
-    },
-    {
-      "c": "dairy",
-      "n": "Oikos Pro 23g Protein Strawberry Banana Dairy Drink, 7 fl oz, 8 Count",
-      "p": "$15.12",
-      "s": "Walmart",
-      "x": "Rollback, was $16.77 · online Jan 1"
-    },
-    {
-      "c": "snacks",
-      "n": "Siete Tortilla Chips, Hint of Lime, 5 oz Bag",
-      "p": "$4.17",
-      "s": "Walmart",
-      "x": "Rollback, was $4.66 · online Jan 1"
-    },
-    {
-      "c": "pantry",
-      "n": "McCormick Chili Seasoning Mix, 1.25 oz Packet",
-      "p": "$1.53",
-      "s": "Walmart",
-      "x": "Rollback, was $1.74 · online Jan 1"
-    },
-    {
-      "c": "pantry",
-      "n": "Maruchan Chicken Flavor Ramen Noodle Soup, 3 oz, 12 Count",
-      "p": "$3.58",
-      "s": "Walmart",
-      "x": "Rollback, was $3.98 · online Jan 1"
-    },
-    {
-      "c": "drinks",
-      "n": "Coca-Cola Soda Pop Bottle, 2 Liters",
-      "p": "$1.97",
-      "s": "Walmart",
-      "x": "Rollback, was $2.97 · online Jan 1"
     },
     {
       "c": "produce",
@@ -2756,18 +2525,347 @@
     },
     {
       "c": "pantry",
-      "n": "Great Value Golden Sweet Whole Kernel Corn, 15.25 oz",
+      "n": "Great Value Cut Green Beans, 14.5 oz Can",
       "p": "$0.69",
       "s": "Walmart",
       "x": "was $0.82 · online Jan 1"
     },
     {
+      "c": "dairy",
+      "n": "Chunk Cheese, 16 oz",
+      "p": "$3.99",
+      "s": "Family Fare",
+      "x": "with card · Jan 3–9"
+    },
+    {
+      "c": "dairy",
+      "n": "String Cheese, 12 oz",
+      "p": "2 for $6",
+      "s": "Family Fare",
+      "x": "with card · Jan 3–9"
+    },
+    {
+      "c": "dairy",
+      "n": "Dairy Pure Protein Milk, 48 oz",
+      "p": "$3.99",
+      "s": "Family Fare",
+      "x": "with card · Jan 3–9"
+    },
+    {
+      "c": "dairy",
+      "n": "Cream Cheese, 8 oz",
+      "p": "$1.99",
+      "s": "Family Fare",
+      "x": "with card · Jan 3–9"
+    },
+    {
+      "c": "frozen",
+      "n": "Talenti Layers, 10.2–16 oz",
+      "p": "2 for $9",
+      "s": "Family Fare",
+      "x": "with card · Jan 3–9 · when you buy 2"
+    },
+    {
+      "c": "frozen",
+      "n": "Yasso Ice Cream, 1 pt",
+      "p": "2 for $9",
+      "s": "Family Fare",
+      "x": "with card · Jan 3–9 · when you buy 2"
+    },
+    {
+      "c": "household",
+      "n": "NyQuil, 48 ct",
+      "p": "$18.99",
+      "s": "Family Fare",
+      "x": "with card · Jan 3–9"
+    },
+    {
+      "c": "household",
+      "n": "PainQuil, 100 ct",
+      "p": "$1 off",
+      "s": "Family Fare",
+      "x": "with card · Jan 3–9"
+    },
+    {
+      "c": "household",
+      "n": "Downy Laundry Scent Booster, 5–5.9 oz",
+      "p": "$5.99",
+      "s": "Family Fare",
+      "x": "with card · Jan 3–9"
+    },
+    {
+      "c": "household",
+      "n": "Snuggle Fabric Softener, 66.1–74.8 oz",
+      "p": "$8.99",
+      "s": "Family Fare",
+      "x": "with card · Jan 3–9"
+    },
+    {
+      "c": "snacks",
+      "n": "Maruchan Chicken Flavor Ramen Noodle Soup, 3 oz, 12 Count",
+      "p": "$3.58",
+      "s": "Walmart",
+      "x": "Rollback, was $3.98 · online Jan 2"
+    },
+    {
+      "c": "drinks",
+      "n": "Great Value Purified Drinking Water, 16.9 fl oz Bottles, 40 Count Pack",
+      "p": "$5.37",
+      "s": "Walmart",
+      "x": "Rollback, was $5.97 · online Jan 2"
+    },
+    {
+      "c": "drinks",
+      "n": "Coca-Cola Soda Pop Bottle, 2 Liters",
+      "p": "$1.97",
+      "s": "Walmart",
+      "x": "Rollback, was $2.97 · online Jan 2"
+    },
+    {
+      "c": "snacks",
+      "n": "Lay's Classic Potato Chips, 8 oz Bag",
+      "p": "$2.50",
+      "s": "Walmart",
+      "x": "Rollback, was $2.97 · online Jan 2"
+    },
+    {
+      "c": "snacks",
+      "n": "HOT TAMALES Cinnamon Apple 4.25 Ounce Theater Box",
+      "p": "$1.00",
+      "s": "Walmart",
+      "x": "Rollback, was $1.48 · online Jan 2"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Mandarin Oranges, 3 lb Bag",
+      "p": "$4.33",
+      "s": "Walmart",
+      "x": "Rollback, was $4.97 · online Jan 2"
+    },
+    {
+      "c": "snacks",
+      "n": "WILDE Protein Chips Buffalo, 4.0 oz",
+      "p": "$5.97",
+      "s": "Walmart",
+      "x": "Rollback, was $6.97 · online Jan 2"
+    },
+    {
+      "c": "snacks",
+      "n": "Chomps Original Turkey Sticks 1.15 oz, 8 Count Pouch",
+      "p": "$16.44",
+      "s": "Walmart",
+      "x": "Rollback, was $18.27 · online Jan 2"
+    },
+    {
+      "c": "dairy",
+      "n": "Oikos Pro 20g Protein Vanilla Yogurt Cups, 5.3 oz, 4 Count",
+      "p": "$5.78",
+      "s": "Walmart",
+      "x": "Rollback, was $6.48 · online Jan 2"
+    },
+    {
+      "c": "snacks",
+      "n": "WILDE Protein Chips Himalayan Pink Salt, 4.0 oz",
+      "p": "$5.97",
+      "s": "Walmart",
+      "x": "Rollback, was $19.75 · online Jan 2"
+    },
+    {
+      "c": "snacks",
+      "n": "Chomps Grass-Fed Jalapeño Beef Jerky Snack Sticks, 8 Count",
+      "p": "$16.44",
+      "s": "Walmart",
+      "x": "Rollback, was $18.27 · online Jan 2"
+    },
+    {
+      "c": "dairy",
+      "n": "Oikos Pro 23g Protein Strawberry Banana Dairy Drink, 7 fl oz, 8 Count",
+      "p": "$15.12",
+      "s": "Walmart",
+      "x": "Rollback, was $16.77 · online Jan 2"
+    },
+    {
+      "c": "snacks",
+      "n": "Siete Tortilla Chips, Hint of Lime, 5 oz Bag",
+      "p": "$4.17",
+      "s": "Walmart",
+      "x": "Rollback, was $4.66 · online Jan 2"
+    },
+    {
       "c": "pantry",
-      "n": "Great Value Cut Green Beans, 14.5 oz Can",
+      "n": "McCormick Chili Seasoning Mix, 1.25 oz Packet",
+      "p": "$1.53",
+      "s": "Walmart",
+      "x": "Rollback, was $1.74 · online Jan 2"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Paper Towels Select-A-Size White, 10 Triple Rolls, 123 Sheets Per Roll",
+      "p": "$26.12",
+      "s": "Walmart",
+      "x": "Rollback, was $29.00 · online Jan 2"
+    },
+    {
+      "c": "household",
+      "n": "Charmin Ultra Soft Toilet Paper, 12 Mega XL Rolls",
+      "p": "$17.96",
+      "s": "Walmart",
+      "x": "Rollback, was $21.56 · online Jan 2"
+    },
+    {
+      "c": "household",
+      "n": "Weiman Stainless Steel Cleaner & Polish Spray, 12 oz, Floral Scent",
+      "p": "$4.46",
+      "s": "Walmart",
+      "x": "Rollback, was $11.44 · online Jan 2"
+    },
+    {
+      "c": "household",
+      "n": "Bounty Select-a-Size Paper Towels, 12 Double Rolls, White",
+      "p": "$31.50",
+      "s": "Walmart",
+      "x": "was $44.95 · online Jan 2"
+    },
+    {
+      "c": "household",
+      "n": "Dawn Ultra Liquid Dish Soap, Original Scent, 70 fl oz",
+      "p": "$20.52",
+      "s": "Walmart",
+      "x": "was $24.00 · online Jan 2"
+    },
+    {
+      "c": "frozen",
+      "n": "Birds Eye Steamfresh Super Sweet Corn, 10 oz Bag",
+      "p": "$0.75",
+      "s": "Walmart",
+      "x": "Rollback, was $1.27 · online Jan 2"
+    },
+    {
+      "c": "pantry",
+      "n": "Great Value Golden Sweet Whole Kernel Corn, 15.25 oz",
       "p": "$0.69",
       "s": "Walmart",
-      "x": "was $0.82 · online Jan 1"
+      "x": "Rollback, was $0.82 · online Jan 2"
+    },
+    {
+      "c": "meat",
+      "n": "Jimmy Dean Premium Pork Regular Sausage Roll, 16 oz",
+      "p": "$3.50",
+      "s": "Walmart",
+      "x": "Rollback, was $4.97 · online Jan 2"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Honeycrisp Apples, 3 lb Bag",
+      "p": "$4.75",
+      "s": "Walmart",
+      "x": "Rollback, was $5.34 · online Jan 2"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Whole Sweet Potato, Each",
+      "p": "$1.89",
+      "s": "Walmart",
+      "x": "Rollback, was $2.03 · online Jan 2"
+    },
+    {
+      "c": "drinks",
+      "n": "Core Power Chocolate Protein Shake, 14 fl oz",
+      "p": "$3.50",
+      "s": "Walmart",
+      "x": "Rollback, was $4.12 · online Jan 2"
+    },
+    {
+      "c": "drinks",
+      "n": "Core Power Vanilla Protein Shake, 14 fl oz",
+      "p": "$3.50",
+      "s": "Walmart",
+      "x": "Rollback, was $4.12 · online Jan 2"
+    },
+    {
+      "c": "snacks",
+      "n": "Graza Sea Salt & Vinegar Potato Chips, 5.5 oz Bag",
+      "p": "$5.00",
+      "s": "Walmart",
+      "x": "Rollback, was $5.47 · online Jan 2"
+    },
+    {
+      "c": "produce",
+      "n": "Fresh Whole Yellow Onion, Each",
+      "p": "$0.51",
+      "s": "Walmart",
+      "x": "Rollback, was $0.71 · online Jan 2"
+    },
+    {
+      "c": "pantry",
+      "n": "Great Value Chunk Light Tuna in Water, 5 oz, 4 Pack (6 pack)",
+      "p": "$19.58",
+      "s": "Walmart",
+      "x": "Rollback, was $23.04 · online Jan 2"
+    },
+    {
+      "c": "pantry",
+      "n": "Honey Nut Cheerios Cereal with Ziploc PantrySeal Bag, 14.4 oz",
+      "p": "$4.50",
+      "s": "Walmart",
+      "x": "Rollback, was $4.97 · online Jan 2"
+    },
+    {
+      "c": "pantry",
+      "n": "Cheerios Cereal with Ziploc PantrySeal Bag, 11.2 oz",
+      "p": "$4.50",
+      "s": "Walmart",
+      "x": "Rollback, was $4.97 · online Jan 2"
+    },
+    {
+      "c": "pantry",
+      "n": "Honey Nut Cheerios Protein Gluten Free Cereal, Family Size, 14 oz",
+      "p": "$4.47",
+      "s": "Walmart",
+      "x": "Rollback, was $4.97 · online Jan 2"
+    },
+    {
+      "c": "pantry",
+      "n": "Magic Spoon Dark Chocolate Protein Granola, 8 oz",
+      "p": "$7.32",
+      "s": "Walmart",
+      "x": "Rollback, was $8.88 · online Jan 2"
+    },
+    {
+      "c": "pantry",
+      "n": "Kellogg's Tony's Power Pops Vanilla Crunch Cereal, Family Size, 18.5 oz",
+      "p": "$4.50",
+      "s": "Walmart",
+      "x": "Rollback, was $4.98 · online Jan 2"
+    },
+    {
+      "c": "pantry",
+      "n": "Kellogg's Tony's Power Pops Cinnamon Crunch Cereal, Family Size, 18.5 oz",
+      "p": "$4.50",
+      "s": "Walmart",
+      "x": "Rollback, was $4.98 · online Jan 2"
+    },
+    {
+      "c": "pantry",
+      "n": "Sun-Maid California Golden Raisins, 12 oz",
+      "p": "$4.87",
+      "s": "Walmart",
+      "x": "Rollback, was $10.49 · online Jan 2"
+    },
+    {
+      "c": "pantry",
+      "n": "Quaker Instant Oatmeal, Maple Brown Sugar, 12.1 oz, 8 Packets",
+      "p": "$3.00",
+      "s": "Walmart",
+      "x": "Rollback, was $3.42 · online Jan 2"
+    },
+    {
+      "c": "pantry",
+      "n": "Cinnamon Toast Crunch Cereal, Family Size, 18.8 oz",
+      "p": "$4.47",
+      "s": "Walmart",
+      "x": "Rollback, was $4.97 · online Jan 2"
     }
   ],
-  "updated": "2027-01-01"
+  "updated": "2027-01-02"
 }
